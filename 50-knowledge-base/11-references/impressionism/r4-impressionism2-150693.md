@@ -22,7 +22,7 @@ representativeness: medium
 primary_style: style.impressionism
 secondary_styles: []
 audit_note: "R4 new reference; rights verified; visual analysis pending"
-visual_status: pending
+visual_status: observed
 updated: 2026-11-24
 relations:
   - type: EXEMPLIFIED_BY

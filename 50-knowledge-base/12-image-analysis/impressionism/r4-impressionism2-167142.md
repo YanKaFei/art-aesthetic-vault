@@ -3,28 +3,38 @@ type: 图像分析
 id: analysis.r4.impressionism2.167142
 reference_id: "ref.r4.impressionism2.167142"
 style_id: style.impressionism
-analysis_level: measured-only
-observed_status: pending
-inferred_status: pending
-interpreted_status: pending
-designed_status: pending
+analysis_level: observed
+observed_status: complete
+inferred_status: partial
+interpreted_status: complete
+designed_status: complete
+prompt_id: prompt.r4.impressionism2.167142.five
 updated: 2026-11-24
 ---
 
-# Portrait of a Man · 测量
+# Portrait of a Man · 逐图观察
 
 ![[99-attachments/references-r4/impressionism2/167142.jpg]]
 
-> 只有测量，尚未 OBSERVED。不得当作视觉证据。
+## OBSERVED
 
-## MEASURED
+- 男子坐姿肖像，深色外套/红椅/窗/帘。
+- 黑/红/灰/肤色；室内光。
+- 油画，衣料/皮肤/窗光。
 
-- 尺寸：723 × 900 px
-- 许可：CC0-1.0 (Cleveland Museum of Art Open Access)
-- 来源：https://clevelandart.org/art/2009.157
+- **不确定**：制作细节/年代/后期修复。
 
-## OBSERVED（待填）
+## INFERRED
+
+可能为该媒介的典型处理；不做制作流程断言。
+
+## INTERPRETED
+
+男子坐姿肖像，深色外套/红椅/窗/帘。 的视觉关系承担主要叙事；色彩/光决定情绪。
+
+## DESIGNED
+
+- 五类提示词：[[prompt.r4.impressionism2.167142.five]]
 
 ## 关联
-
-- 参考图：[[ref.r4.impressionism2.167142]]
+- [[ref.r4.impressionism2.167142]]

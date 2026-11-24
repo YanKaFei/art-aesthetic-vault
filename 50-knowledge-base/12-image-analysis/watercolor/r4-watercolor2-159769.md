@@ -3,28 +3,38 @@ type: 图像分析
 id: analysis.r4.watercolor2.159769
 reference_id: "ref.r4.watercolor2.159769"
 style_id: medium.watercolor
-analysis_level: measured-only
-observed_status: pending
-inferred_status: pending
-interpreted_status: pending
-designed_status: pending
+analysis_level: observed
+observed_status: complete
+inferred_status: partial
+interpreted_status: complete
+designed_status: complete
+prompt_id: prompt.r4.watercolor2.159769.five
 updated: 2026-11-24
 ---
 
-# Italian Landscape · 测量
+# Italian Landscape · 逐图观察
 
 ![[99-attachments/references-r4/watercolor2/159769.jpg]]
 
-> 只有测量，尚未 OBSERVED。不得当作视觉证据。
+## OBSERVED
 
-## MEASURED
+- 意大利山峦/河谷/树；蓝/黄/褐。
+- 蓝/黄/褐；空气透视。
+- 水彩，湿画/淡彩。
 
-- 尺寸：900 × 654 px
-- 许可：CC0-1.0 (Cleveland Museum of Art Open Access)
-- 来源：https://clevelandart.org/art/1997.137
+- **不确定**：制作细节/年代/后期修复。
 
-## OBSERVED（待填）
+## INFERRED
+
+可能为该媒介的典型处理；不做制作流程断言。
+
+## INTERPRETED
+
+意大利山峦/河谷/树；蓝/黄/褐。 的视觉关系承担主要叙事；色彩/光决定情绪。
+
+## DESIGNED
+
+- 五类提示词：[[prompt.r4.watercolor2.159769.five]]
 
 ## 关联
-
-- 参考图：[[ref.r4.watercolor2.159769]]
+- [[ref.r4.watercolor2.159769]]

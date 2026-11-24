@@ -2,15 +2,15 @@
  "stats": {
   "elements": 60,
   "comparisons": 20,
-  "methods": 10,
-  "references": 140,
+  "methods": 11,
+  "references": 136,
   "mediums": 5,
   "techniques": 4,
   "composites": 4,
   "narratives": 35,
-  "styles": 7,
-  "prompts": 71,
-  "analyses": 140
+  "styles": 13,
+  "prompts": 105,
+  "analyses": 136
  },
  "items": {
   "elements": [
@@ -1764,6 +1764,21 @@
     "text": " # 提示词撰写方法 > [!abstract] 这一页解决什么 > 把知识转成可执行指令，不靠名字和形容词。 ## 一、七层 主体/风格/光照/色彩/构图/媒介/情绪；视频再加时间线/运动/声音/限制。 ## 二、具体化 不写“戏剧性光”，写“画外左上方 45° 硬光，暗部占 60%，无补光”；不写“高级灰”，写色相/明度/面积。 ## 三、去名字测试 删掉艺术家/导演/电影/流派名，提示词仍能生成近似效果；否则重写。 ## 四、跨主体测试 同风格换人物/动物/建筑/风景；核心特征仍成立。 ## 五、负向词 只写该风格真实失败模式，3–8 条；不用通用垃圾词。 ## 六、可追溯 每条关键描述对应 analysis_id/参考图；Prompt Card 引用分析卡，不引用“我感觉”。 ## 七、双语 中文给执行者，英文给模型；两边语义一致，不是机翻。 ## 相关 - [[AI_KNOWLEDGE_GUIDE]] - [[STYLE_TAXONOMY]] - [[视觉元素索引]] - [[叙事需求索引]] "
    },
    {
+    "id": "50-knowledge-base/16-composites/COMPOSITE_15_R6.md",
+    "type": "方法",
+    "title": "15 个复合视觉方向（R6）",
+    "title_en": null,
+    "path": "50-knowledge-base/16-composites/COMPOSITE_15_R6.md",
+    "style_type": null,
+    "style_id": null,
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # 15 个复合视觉方向 > 全部 `COMPOSITE_DESIGNED`：组成知识各自有证据，不等于组合效果已验证。 > 每行说明：造型/线/色/材质/光/空间/动态由谁负责，以及冲突。 | # | 方向 | 分工 | 提示词 | 冲突 | |---:|---|---|---|---| | 1 | 水彩+漫画线 | 线=漫画；色/材质=水彩；光=纸白 | `comic linework + transparent watercolour, off-register colour, paper white` | 线被水彩盖住 | | 2 | 水彩+颜料颗粒 | 色=水彩；材质=矿物沉积 | `watercolour with mineral granulation, paper tooth, settled pigment` | 颗粒变数字噪点 | | 3 | 水彩+流体 | 色=水彩；动态=流体 | `watercolour blooms advected by fluid, paper fibre retained` | 流体发光/变CGI | | 4 | 水墨+剪影 | 线/墨=水墨；形=剪影 | `ink wash silhouette, flying white, negative space` | 剪影丢墨韵 | | 5 | 水墨+空间解构 | 墨=水墨；空间=解构 | `ink wash space fracturing, broken contour, void` | 变成随机碎片 | | 6 | 拼贴+摄影 | 图=照片；边缘=拼贴 | `photomontage, torn photo edges, glue, mismatched scale` | 无缝合成 | | 7 | 拼贴+纸偶 | 材料=纸；形=纸偶 | `paper puppet in collage set, cut edges, real shadow` | 失去关节 | | 8 | 厚涂+手绘动画 | 材质=厚涂；运动=逐帧 | `impasto frame-by-frame, paint ridges, boiling line` | 厚涂变滤镜 | | 9 | 厚涂+3D | 材质=厚涂；几何=3D | `3D form with impasto surface, visible brush ridges` | 塑料3D | | 10 | 漫画+非写实渲染 | 线=漫画；着色=色阶 | `comic line + cel-shaded 3D, hard tonal steps` | 光滑PBR | | 11 | 版画+动态色域 | 线=版画；色=色域 | `woodcut line + shifting colour field` | 线被色域吞 | | 12 "
+   },
+   {
     "id": "method.style-taxonomy",
     "type": "方法",
     "title": "艺术风格分类体系 2.0",
@@ -1780,48 +1795,6 @@
    }
   ],
   "references": [
-   {
-    "id": "ref.r4.artnouveau2.74625",
-    "type": "参考图",
-    "title": "Study for a Decoration for the Salle des Fêtes of the Town Hall of Paris's 11th arrondissement",
-    "title_en": null,
-    "path": "50-knowledge-base/11-references/art-nouveau/r4-artnouveau2-74625.md",
-    "style_type": null,
-    "style_id": "style.art-nouveau",
-    "evidence": null,
-    "status": null,
-    "grade": null,
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "EXEMPLIFIED_BY",
-      "target": "style.art-nouveau",
-      "note": "R4 new reference"
-     }
-    ],
-    "text": " # Study for a Decoration for the Salle des Fêtes of the Town Hall of Paris's 11th arrondissement ![[99-attachments/references-r4/artnouveau2/74625.jpg]] - 来源：https://clevelandart.org/art/2015.453 - 分析：[[analysis.r4.artnouveau2.74625]] "
-   },
-   {
-    "id": "ref.r4.artnouveau2.155939",
-    "type": "参考图",
-    "title": "Young Woman Reading",
-    "title_en": null,
-    "path": "50-knowledge-base/11-references/art-nouveau/r4-artnouveau2-155939.md",
-    "style_type": null,
-    "style_id": "style.art-nouveau",
-    "evidence": null,
-    "status": null,
-    "grade": null,
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "EXEMPLIFIED_BY",
-      "target": "style.art-nouveau",
-      "note": "R4 new reference"
-     }
-    ],
-    "text": " # Young Woman Reading ![[99-attachments/references-r4/artnouveau2/155939.jpg]] - 来源：https://clevelandart.org/art/1991.228 - 分析：[[analysis.r4.artnouveau2.155939]] "
-   },
    {
     "id": "ref.art-nouveau.155939",
     "type": "参考图",
@@ -1863,27 +1836,6 @@
      }
     ],
     "text": " # Study for a Decoration for the Salle des Fêtes of the Town Hall of Paris's 11th arrondissement ![[99-attachments/references-v2/art-nouveau/74625.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Victor Emile Prouvé (French, 1858–1943) | | 年代 | 1897 | | 类型/技法 | Drawing · watercolor with black chalk framing lines on beige wove paper | | 尺寸 | 900 × 630 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2015.453 | | 原图 | https://openaccess-cdn.clevelandart.org/2015.453/2015.453_web.jpg | | SHA-256 | `65b9a642de785628…` | ## 为什么收进「新艺术运动」 - 入选依据：馆藏元数据中的 `q=art-nouveau` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.art-nouveau.74625`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.art-nouveau` - 图像分析：[[analysis.art-nouveau.74625]] "
-   },
-   {
-    "id": "ref.r4.artnouveau2.162557",
-    "type": "参考图",
-    "title": "The Deluge",
-    "title_en": null,
-    "path": "50-knowledge-base/11-references/art-nouveau/r4-artnouveau2-162557.md",
-    "style_type": null,
-    "style_id": "style.art-nouveau",
-    "evidence": null,
-    "status": null,
-    "grade": null,
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "EXEMPLIFIED_BY",
-      "target": "style.art-nouveau",
-      "note": "R4 new reference"
-     }
-    ],
-    "text": " # The Deluge ![[99-attachments/references-r4/artnouveau2/162557.jpg]] - 来源：https://clevelandart.org/art/2003.19 - 分析：[[analysis.r4.artnouveau2.162557]] "
    },
    {
     "id": "ref.art-nouveau.129371",
@@ -1947,27 +1899,6 @@
      }
     ],
     "text": " # The Deluge ![[99-attachments/references-v2/art-nouveau/162557.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Charles Guilloux (French, 1866–1946) | | 年代 | 1893 | | 类型/技法 | Print · color lithograph | | 尺寸 | 1243 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2003.19 | | 原图 | https://openaccess-cdn.clevelandart.org/2003.19/2003.19_web.jpg | | SHA-256 | `9a79ac8cc940d0a4…` | ## 为什么收进「新艺术运动」 - 入选依据：馆藏元数据中的 `q=art-nouveau` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.art-nouveau.162557`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.art-nouveau` - 图像分析：[[analysis.art-nouveau.162557]] "
-   },
-   {
-    "id": "ref.r4.artnouveau2.129371",
-    "type": "参考图",
-    "title": "The Promenade (Landscape with Cypresses)",
-    "title_en": null,
-    "path": "50-knowledge-base/11-references/art-nouveau/r4-artnouveau2-129371.md",
-    "style_type": null,
-    "style_id": "style.art-nouveau",
-    "evidence": null,
-    "status": null,
-    "grade": null,
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "EXEMPLIFIED_BY",
-      "target": "style.art-nouveau",
-      "note": "R4 new reference"
-     }
-    ],
-    "text": " # The Promenade (Landscape with Cypresses) ![[99-attachments/references-r4/artnouveau2/129371.jpg]] - 来源：https://clevelandart.org/art/1952.209 - 分析：[[analysis.r4.artnouveau2.129371]] "
    },
    {
     "id": "ref.ukiyo-e.168953",
@@ -5830,6 +5761,27 @@
     "text": " # 拜占庭艺术 · Byzantine Art > [!abstract] 识别签名 > 不看名字，先看：**金底/金色背景 + 正面或四分之三圣像 + 拉长比例 + 杏仁眼/小嘴 + > 反透视/平面空间 + 金线勾衣 + 蛋彩龟裂**。 > 如果画面有统一消失点、自然皮肤高光、真实解剖，它就不是拜占庭。 ## 1. 识别签名 1. **金底**：金箔/金色背景压平空间；光不是从某处来，而是“神圣的光”。 2. **正面/程式化**：圣像正面或四分之三，目光直视/略偏；手势固定（祝福/指认）。 3. **拉长比例**：手指、鼻子、身体、脖子被拉长；不是解剖写实。 4. **杏仁眼/小嘴**：眼睛大而长，嘴小；面部表情克制。 5. **反透视/平面**：建筑/宝座向观者展开，不收敛到消失点。 6. **金线**：衣褶/光环/边缘用金线勾；不是油画明暗。 7. **矿物色**：朱红、群青、金、赭、白；色块平，少量 modeling。 8. **材质**：木板蛋彩、金箔、马赛克、壁画；龟裂/磨损可见。 ## 2. 历史来源 - 330 年君士坦丁堡建都；东罗马帝国基督教图像体系； - 726–843 圣像破坏运动后，圣像神学确立：图像是“窗户”，不是偶像； - 马赛克/壁画/木板圣像/象牙/珐琅；扩散到希腊、巴尔干、俄罗斯、意大利； - 1453 年君士坦丁堡陷落后，克里特/希腊/俄罗斯继续圣像传统。 ## 3. 代表作品（本库 4 张，CC0） | # | 作品 | 作者 | 年代 | 角色 | |---:|---|---|---|---| | 1 | Icon of the Mother of God and Infant Christ (Virgin Eleousa) | Angelos Akotantos | c.1425–50 | **代表**（已观察） | | 2 | Icon of the New Testament Trinity | 佚名 | c.1450 | 代表 | | 3 | Altar Front | 佚名 | c.540–600 | 代表（雕刻/装饰） | | 4 | Mold for a Eulogia Bread | 佚名 | 600s–900s | 技法/器物（非风格图） | > 只有 3 张代表；第 4 张是器物模具，标 `technique`，不计入风格特征统计。 ## 4. 核心视觉特征 1. 金底/金色光环；空间被压平。 2. 人物正面/程式化，目光与手势指向神圣。 3. 比例拉长（手指/鼻/身），解剖不写实。 4. 杏仁眼、小嘴、长鼻；表情克制。 5. 衣褶用金线/深线勾，色块平。 6. 反透视/多视点：建筑/宝座向观者打开。 7. 光象征化：面部有柔和 modeling，但没有统一光源。 8. 材质：蛋彩+金箔，龟"
    },
    {
+    "id": "style.expressionism",
+    "type": "风格深度卡",
+    "title": "表现主义",
+    "title_en": "Expressionism",
+    "path": "50-knowledge-base/03-style-dossiers/expressionism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.surrealism",
+      "note": "表现主义重情绪扭曲/社会呐喊；超现实重梦逻辑/物体并置"
+     }
+    ],
+    "text": " # 表现主义 · Expressionism > **0 张本库代表图；E1/D。** 只有定义/方法，不冒充视觉证据。 ## 识别签名 - 形体扭曲/拉长/角状，比例不稳。 - 色彩刺目、不自然、冲突。 - 笔触粗/木刻线/黑块。 - 空间压缩/透视扭曲。 - 情绪：焦虑/愤怒/社会压迫。 ## 提示词 `expressionist painting, angular distorted figures, jarring non-naturalistic colour, rough woodcut-like line, compressed space, psychological pressure` ## 限制 `photoreal 3D, smooth academic finish, pastel, generic fantasy` ## 状态 E1/D：0 图、0 观察；下一批从 Kirchner/Munch/Schiele 等开放/授权图入手。 "
+   },
+   {
     "id": "style.impressionism",
     "type": "风格深度卡",
     "title": "印象派",
@@ -5863,6 +5815,32 @@
      }
     ],
     "text": " # 印象派 · Impressionism > [!abstract] 识别签名 > 不看名字，先看：**笔触是断开的、颜色是并置的、轮廓是溶解的、阴影是有颜色的、 > 光是某一天的某一刻**。如果所有边缘都清楚、阴影是黑/灰、颜色是调匀的， > 它更可能是学院派/写实主义。 ## 1. 识别签名 1. **断笔/碎笔**：短促、可见、方向不一的笔触；不是平滑过渡。 2. **光学混色**：纯色并置，让眼睛在远处混；不是先在调色板调匀。 3. **轮廓溶解**：形体边缘被光/空气吃掉；没有硬勾线。 4. **彩色阴影**：阴影用蓝/紫/绿，不是黑；暗部透明。 5. **外光**：天光/水面/雪地的高-key 色彩；阴影也亮。 6. **日常瞬间**：散步、划船、洗衣、咖啡馆、窗外一瞥。 7. **裁切/偏心**：像摄影一样切掉边缘，主体不一定在中心。 ## 2. 历史来源 - 1860s 法国，莫奈、雷诺阿、毕沙罗、西斯莱、德加、莫里索等； - 反对学院派的棕色调、平滑完成度、历史/神话题材； - 受外光写生、日本浮世绘的平面/裁切、摄影的瞬间影响； - 1874 年首次独立展览，评论家借莫奈《印象·日出》讥称“印象派”。 ## 3. 代表作品（本库 8 张，CC0） | # | 作品 | 作者 | 年代 | 角色 | |---:|---|---|---|---| | 1 | The Red Kerchief | Claude Monet | c.1868–73 | **代表**（已观察） | | 2 | Romaine Lacaux | Pierre-Auguste Renoir | 1864 | 代表 | | 3 | Frieze of Dancers | Edgar Degas | c.1895 | 代表 | | 4 | Edge of the Woods Near L'Hermitage | Camille Pissarro | 1879 | 代表 | | 5 | Banks of the Oise at Dawn | Louis Hayet | 1888 | 相邻（新印象派） | | 6 | Adeline Ravoux | Vincent van Gogh | 1890 | 相邻（后印象派） | | 7 | The Call | Paul Gauguin | 1902 | 相邻（后印象派） | | 8 | The Pigeon Tower at Bellevue | Paul Cézanne | 1890 | 相邻（后印象派） | > 8 张里只有 4 张是代表；另外 4 张保留作“印象派 vs 后印象派”比较。 > 这是 R2-B 修复后的诚实口径。 ## 4. 核心视觉特征 1. 笔触断开、可见、方向随形体/光走。 2. 颜色并置而非完全调"
+   },
+   {
+    "id": "style.realism",
+    "type": "风格深度卡",
+    "title": "现实主义",
+    "title_en": "Realism",
+    "path": "50-knowledge-base/03-style-dossiers/realism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E3",
+    "status": "image-verified",
+    "grade": "B",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.impressionism",
+      "note": "现实主义重社会观察/叙事清楚；印象派重瞬时色光/轮廓溶解"
+     },
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.ashcan-school",
+      "note": "都画城市/劳动/日常；阿什坎更粗粝/新闻速写"
+     }
+    ],
+    "text": " # 现实主义 · Realism ## 识别签名 1. 可辨认的劳动/日常/社会场景，不是神话/历史伪装。 2. 身体/衣物/工具具体，材料有使用痕迹。 3. 色彩偏土色/低饱和，但不等于灰暗。 4. 构图常是“被看见的一刻”，人物不一定摆拍。 5. 叙事清楚：谁在做什么、和谁、在什么空间。 ## 内部变体 - 美国现实主义：Eakins 划船/拳击、Sloan 城市晾衣、Bellows 拳台（151904/92937/140161）。 - 室内/风俗：Mount 的谷仓拉琴（155783）。 - 社会肖像：Chase/Sargent 的服饰/身份（102578/160289）。 - 诗意风景：Inness 秋日（134072）。 - 暗色象征：Ryder 的死亡骑士（110180）。 ## 共性 vs 可变 **共性**：具体场景、土色/自然光、身体/材料、社会观察。 **可变**：城市/乡村、明亮/暗调、群像/单人、油画/水彩/版画。 **排除**：理想化裸体/神话、平滑学院完成度、纯装饰。 ## 提示词（去名字） `observational oil painting, ordinary labour or social scene, specific bodies and worn tools, earthy low-saturation palette, natural daylight, clear narrative, no idealisation, no mythological costume` ## 三组 **人物**：`a rower in a wooden boat, sweat and fabric, natural light, earthy palette` **场景**：`a city back alley with laundry, brick wall, daylight, observed detail` **道具**：`worn tools on a wooden table, paint and use marks, soft daylight` ## 限制 `idealised nude, mythological costume, academic brown varnish, glossy 3D, HDR` ## 状态 E3/B：8 张 R4 图 OBSERVED；未做跨主体/生成验证。 "
    },
    {
     "id": "style.baroque",
@@ -5916,6 +5894,48 @@
     "text": " # 巴洛克 · Baroque > [!abstract] 识别签名 > 不看名字，先看五件事： > **一束从画外打来的硬光**、**大片被压死的暗部**、**身体在扭/布在飞**、 > **对角线或螺旋把画面推向前**、**材料（肉、丝绒、金属、大理石）被光摸得很具体**。 > 如果画面均匀明亮、所有角落都清楚，它大概率不是巴洛克。 ## 1. 识别签名 1. **定向光**：一个主导光源从画外斜上方/侧面进入，方向可判断；不是环境漫射。 2. **暗部是结构**：暗不是“没画”，而是把次要信息压掉，只留下事件核心。 3. **运动**：身体扭转、手臂伸出、布褶翻卷、云/烟/水在动；静物也像刚被放下。 4. **对角线**：从左上到右下、或从右下到左上的主势；很少用文艺复兴式稳定三角。 5. **材料感**：皮肤有油润的高光，丝绒吸光，金属有窄高光，石头有重量。 6. **观看者位置**：人物常向画外伸手/看一眼，画面像舞台，观者像被点名。 7. **尺度与戏剧**：宗教/神话事件被放大到接近真人；日常题材也有“事件感”。 ## 2. 历史来源 - 约 1600 年起于罗马，回应宗教改革后的天主教图像需求：图像要**感动人、震慑人**， 而不只是“正确地叙述”。 - 两条主线： - **卡拉瓦乔式**：单一硬光、深暗背景、街头模特演圣徒，强调真实与暴力； - **卡拉奇/学院式**：古典构图、理想化人体、清晰叙事，强调可读与宏大。 - 17 世纪扩散到佛兰德斯（鲁本斯、凡·戴克）、荷兰（伦勃朗、维米尔）、 西班牙（委拉斯开兹）、法国（普桑、拉图尔），并与宫廷绝对主义、反宗教改革、 艺术市场一起变形。 - 18 世纪被洛可可的轻盈趣味取代；19 世纪又作为“戏剧性/材料性”的资源被浪漫主义重取。 ## 3. 代表作品与来源 本卡首选 8 张，全部来自 Cleveland Museum of Art Open Access（CC0）： | # | 作品 | 作者 | 年代 | 类型 | 本卡用途 | |---:|---|---|---|---|---| | 1 | The Crucifixion of Saint Andrew | Caravaggio | 1606–7 | 油画 | 硬光/深暗/对角线/暴力 | | 2 | Saint Peter Repentant | Georges de La Tour | 1645 | 油画 | 单烛光/静物/内省 | | 3 | Diana and Her Nymphs Departing for the Hunt | Peter Paul Rubens | c. 1615 | 油画 | 肉体/红布/运动/神话 | | 4 | A Genoese Lady with Her Child | Anthony van"
    },
    {
+    "id": "style.tonalism",
+    "type": "风格深度卡",
+    "title": "色调主义",
+    "title_en": "Tonalism",
+    "path": "50-knowledge-base/03-style-dossiers/tonalism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.luminism",
+      "note": "都重空气/光；色调主义更暮色/低对比，发光主义更清晰/高光"
+     }
+    ],
+    "text": " # 色调主义 · Tonalism > **0 张本库代表图；E1/D。** ## 识别签名 - 统一低饱和色调（褐/灰/绿/紫）。 - 暮色/雾/空气，轮廓柔。 - 低对比、弱叙事、静。 - 常是风景/海岸/树林。 ## 提示词 `tonalist landscape, unified muted brown/grey/green palette, twilight mist, soft dissolved contours, low contrast, quiet atmosphere` ## 状态 E1/D：0 图；需补 3–6 张 Inness/Whistler 等开放图。 "
+   },
+   {
+    "id": "style.art-nouveau",
+    "type": "风格深度卡",
+    "title": "新艺术运动",
+    "title_en": "Art Nouveau",
+    "path": "50-knowledge-base/03-style-dossiers/art-nouveau-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E3",
+    "status": "image-verified",
+    "grade": "B",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.arts-and-crafts",
+      "note": "工艺美术更中世纪/手工艺/结构；新艺术更曲线/植物/平面装饰"
+     }
+    ],
+    "text": " # 新艺术运动 · Art Nouveau ## 识别签名 1. 连续、鞭状/植物曲线（whiplash）。 2. 平涂装饰色 + 清晰轮廓；不追求油画体积。 3. 植物/花卉/女性身体母题，常与结构融合。 4. 整体艺术：海报/家具/建筑/字体同一语言。 5. 留白/边框/装饰带参与构图。 ## 内部变体 - 海报/版画：Prouvé 装饰研究、Charpentier 阅读女子（74625/155939）。 - 象征/风景：Guilloux 蓝色洪水（162557）。 - 跨文化/公司画派：162495 是相邻，不是核心。 - 新印象派：129371 是相邻，不是新艺术。 ## 提示词 `art nouveau print, continuous whiplash curves, flat decorative colour, clear contour, botanical ornament, female figure integrated with ornament, poster composition, no oil volume` ## 限制 `oil impasto, photoreal 3D, generic floral wallpaper, heavy shadow, HDR` ## 状态 E3/B：5 张 OBSERVED；未做跨主体/生成验证。 "
+   },
+   {
     "id": "style.metaphysical-art",
     "type": "风格深度卡",
     "title": "形而上绘画",
@@ -5963,6 +5983,27 @@
     "text": " # 超现实主义 · Surrealism > [!warning] 本卡 0 张本库参考图 > E1/D：有定义/方法，没有本库逐图证据。不得标 A/B 或 S3。 ## 1. 识别签名 1. 精确/写实的局部 + 不可能的总体逻辑。 2. 物体并置/尺度突变/悬浮/变形。 3. 梦的空间：没有出口、透视错、光源不对。 4. 身体碎片/面具/镜像/替身。 5. 偶然技法：拓印、移印、拼贴、自动书写。 6. 情欲/恐惧/无意识，但不解释。 ## 2. 与形而上绘画 | 维度 | 超现实主义 | 形而上绘画 | |---|---|---| | 空间 | 梦/变形/不可能并置 | 空广场/拱廊/长影 | | 情绪 | 欲望/怪诞/无意识 | 寂静/不安/等待 | | 物体 | 变形/悬浮/碎片 | 静止/不合逻辑但完整 | | 光 | 可戏剧/可平 | 黄昏长影 | ## 3. 视觉模块 - 色彩：写实局部色 + 不合理整体；可冷灰/土色。 - 光：精确但无源；长影/舞台光。 - 形：写实解剖 + 变形/悬浮/拼接。 - 空间：非连续/错透视/无出口。 - 材质：油画/摄影/拼贴/物体。 ## 4. 提示词（去名字） `precise realistic rendering of an impossible scene, uncanny object juxtaposition, scale shift, levitation, dream logic with consistent internal rule, sourceless light, no explanation, no generic fantasy` ## 5. 限制词 `generic fantasy, random chaos, glowing magic, photoreal 3D, HDR, anime, no internal logic` ## 6. 状态 E1/D；0 图、0 观察、0 Prompt 验证。下一批从开放/授权超现实主义作品取 6–12 张。 "
    },
    {
+    "id": "style.post-impressionism",
+    "type": "风格深度卡",
+    "title": "后印象派",
+    "title_en": "Post-Impressionism",
+    "path": "50-knowledge-base/03-style-dossiers/post-impressionism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.impressionism",
+      "note": "印象派让形体溶解在光里；后印象派用结构/象征/主观色重建形体"
+     }
+    ],
+    "text": " # 后印象派 · Post-Impressionism ## 识别签名 1. 轮廓/形体被重新强化，不再完全溶解。 2. 主观色/任意色，不追求光学真实。 3. 方向性笔触/色块构造画面。 4. 平面化/多视角/象征空间。 ## 证据与变体 - Van Gogh 135299：蓝绿脸/黄发/粗笔触/互补色。 - Gauguin 123168：红地/粉树/平面装饰/象征。 - Cezanne 115405：几何色块/方向笔触/不闭合轮廓。 - Hayet 320778：点彩相邻（新印象派）。 ## 提示词 `post-impressionist oil, strong contour rebuilt, arbitrary/subjective colour, directional brushwork, flattened planes, symbolic space, not optical realism` ## 限制 `optical colour mixture only, dissolved contour, black shadows, photoreal 3D` ## 状态 E2/C：4 张相邻/代表图 OBSERVED；未做独立综合卡（本卡是初步）。 "
+   },
+   {
     "id": "style.film-noir",
     "type": "风格深度卡",
     "title": "黑色电影",
@@ -5986,6 +6027,27 @@
      }
     ],
     "text": " # 黑色电影 · Film Noir > [!warning] 本卡尚未建立本库参考图集 > 电影剧照版权复杂；本卡目前 E1/D，只有可靠文本/电影研究，不得标 A/B 或 S3。 > 下一步只用公共领域/明确授权剧照，或建立外链索引而不下载。 ## 1. 识别签名 1. 黑白、低调、硬光；暗部大面积。 2. 百叶窗/栏杆/窗框投影切过人物/墙。 3. 城市夜景、雨、霓虹（后期彩色 noir）、烟雾。 4. 低角度/荷兰角/深焦；人物被框在门/窗/镜中。 5. 道德暧昧、宿命、旁白、蛇蝎美人/侦探。 6. 服装：风衣、软呢帽、香烟、枪。 7. 空间：办公室/公寓/酒吧/码头/车站；夜与雨。 ## 2. 光影参数 - 主光：硬、侧/顶，画外；大面积负补光。 - 暗部：60–90%，但保留轮廓/眼神光。 - 图案光：百叶窗/栅栏/树影投在人物/墙。 - 高光：烟/玻璃/湿路面/金属；小面积。 - 镜头：35–50mm，深焦；低角度。 ## 3. 色彩（黑白/彩色） - 黑白：银灰层次，黑不死、白不过曝。 - 彩色 neo-noir：青蓝/品红/钠黄，湿面反射；仍保留硬光/暗部。 ## 4. 适合 / 不适合 **适合**：犯罪、悬疑、背叛、宿命、城市孤独、调查、蛇蝎美人。 **不适合**：儿童、明亮喜剧、田园、纯抽象、需要全信息可读的广告。 ## 5. 综合提示词（去名字） **中文** ```text 黑白犯罪电影画面：低调硬光，暗部占 70%，百叶窗影切过人物与墙； 低角度/荷兰角，深焦，人物被门框/窗框/镜子框住；风衣/软呢帽/烟雾/湿路面； 高光只在烟、玻璃、金属上；银灰层次，黑不死白不过曝；城市夜景、雨、宿命感。 ``` **English** ```text black-and-white crime film still, low-key hard lighting, 70% shadow, venetian-blind shadows cutting across face and wall, low angle/dutch tilt, deep focus, figure framed by door/window/mirror, trench coat/fedora/smoke/wet street, highlights only on smoke, glass and metal, silver-grey tonality, night city, rain, fatalistic ``` ## 6. 限制词 ```text flat even lighting, high-key, pastel, sunny, clean digital, no shadow, HDR, full-colour neon everywhere, a"
+   },
+   {
+    "id": "style.romanticism",
+    "type": "风格深度卡",
+    "title": "浪漫主义",
+    "title_en": "Romanticism",
+    "path": "50-knowledge-base/03-style-dossiers/romanticism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.neoclassicism",
+      "note": "新古典重秩序/清晰；浪漫重情绪/风暴/个体"
+     }
+    ],
+    "text": " # 浪漫主义 · Romanticism > **只有 2 张本地参考，低于 3 张门槛；D 级，不冒充完成。** ## 初步特征 - 戏剧光/风暴/废墟/夜景；尺度差（人小自然大）。 - 历史/英雄/誓言/死亡；情绪高于秩序。 - 笔触较自由，色温偏暖/暗。 ## 证据 - 161708《七首领誓言》：烟雾/废墟/举剑/戏剧光。 - 150851 少女肖像：柔和/暗背景，是**相邻**，不是核心浪漫主义。 ## 提示词 `romantic history painting, storm/ruins, dramatic light, small figures against vast nature, oath/death/heroic gesture, loose brushwork` ## 状态 E1/D：2 张（1 核心 +1 相邻）；需要补 3–6 张风暴/废墟/崇高风景。 "
    },
    {
     "id": "style.ukiyo-e",
@@ -6161,6 +6223,21 @@
     "text": " # The Moon-Viewing Promontory, from One Hundred Views of Famous Places in Edo · 五类反推 ## A. 完整画面 **中文**：`室内廊外海与月，蓝绿黄灰，平光，木版` **English**：`interior veranda facing sea and moon, blue/green/yellow/grey, flat light, woodblock` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 室内/廊/月/远处海；人物/榻榻米。 - 蓝/绿/黄/灰；平光。 - 木版，平涂/线；透视浅。 ## D. 跨主体 **人物**：`same medium/light/colour/material, single figure, no photoreal 3D.` **环境**：`same language for a space/landscape, keep colour steps, brushwork and light.` **道具**：`same language for an object, keep material response and edge.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
    },
    {
+    "id": "prompt.r4.ukiyo2.106962.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.ukiyo2.106962.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/ukiyo-e/r4-ukiyo2-106962-five.md",
+    "style_type": null,
+    "style_id": "style.ukiyo-e",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Eight Views of Kanazawa at Night · 五类反推 ## A. 完整画面 **中文**：`夜景海/岛/月/船，蓝黑白，木版` **English**：`night sea/island/moon/boat, blue/black/white, woodblock` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 夜景/海/岛/月/船；蓝黑。 - 蓝/黑/白；低明度。 - 木版，平涂/晕染。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
     "id": "prompt.ukiyo-e.168953.five",
     "type": "提示词卡",
     "title": "prompt.ukiyo-e.168953.five",
@@ -6189,6 +6266,21 @@
     "synonyms": [],
     "relations": [],
     "text": " # The Jockey · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`赛马骑手从背后看，马匹占前景，另一骑手/旗/远景在左，地面淡绿；棕/白/淡绿/灰蓝；深线轮廓，平涂，纸纹，无方向光` **English**：`jockeys seen from behind, horse filling the foreground, another rider/flag/distance at left, pale green ground, brown/white/pale green/grey-blue, dark contours, flat colour, paper texture, no directional light` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 赛马/骑手从背后看，马匹占据前景，另一骑手/旗/远景在左侧；地面淡绿。 - 空间：前景马/人，远景地平线；平面/浅。 - 色彩：棕马/白衬衫/淡绿/灰蓝；平涂，少量纹理。 - 线条：马/人轮廓用深线；马身有排线/笔触。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
+   },
+   {
+    "id": "prompt.r4.ukiyo2.152505.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.ukiyo2.152505.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/ukiyo-e/r4-ukiyo2-152505-five.md",
+    "style_type": null,
+    "style_id": "style.ukiyo-e",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Poem by Emperor Sanjo, from the series One Hundred Poems by One Hundred Poets Explained by an Old Nurse · 五类反推 ## A. 完整画面 **中文**：`室内人物/月/屏风/绿地，平光，木版` **English**：`interior figures/moon/screens/green floor, flat light, woodblock` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 室内人物/月/屏风/绿地面；平面。 - 绿/蓝/黄/灰。 - 木版，平涂/线。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
    },
    {
     "id": "prompt.ukiyo-e.136225.five",
@@ -6236,6 +6328,21 @@
     "text": " # The Strange Occurrence of Ukiyo Matahei and his Famous Paintings · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`歌舞伎故事场景，多人物，红衣/蓝绿衣，动作夸张，室内/道具，上方题签；红/蓝绿/黄/黑/米白；墨线清楚，平光，锦绘纸纹` **English**：`kabuki story scene, multiple figures, red/blue-green robes, exaggerated action, interior/props, title cartouche above, red/blue-green/yellow/black/cream, clear ink lines, flat light, brocade-print paper texture` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 歌舞伎/故事场景：多名人物，红衣/蓝绿衣，动作夸张；背景室内/道具；上方题签。 - 空间：平面/浅，人物重叠；无透视。 - 色彩：红/蓝绿/黄/黑/米白；高饱和色块。 - 线条：墨线清楚，衣纹/头发/道具；粗细有变化。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
    },
    {
+    "id": "prompt.r4.ukiyo2.152506.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.ukiyo2.152506.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/ukiyo-e/r4-ukiyo2-152506-five.md",
+    "style_type": null,
+    "style_id": "style.ukiyo-e",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Poem by Minamoto no Muneyuki from the series One Hundred Poems by One Hundred Poets Explained by the Nurse · 五类反推 ## A. 完整画面 **中文**：`雪景人物树山，灰白蓝黑，木版` **English**：`snow scene, figures/trees/mountain, grey/white/blue/black, woodblock` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 雪景/人物/树/山；灰白/蓝。 - 灰/白/蓝/黑；低饱和。 - 木版，平涂/晕染/雪。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
     "id": "prompt.r4.ukiyo2.111654.five",
     "type": "提示词卡",
     "title": "prompt.r4.ukiyo2.111654.five",
@@ -6279,6 +6386,21 @@
     "synonyms": [],
     "relations": [],
     "text": " # In the Omnibus · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`公共马车内两位女性与婴儿，左侧持伞/杖，右侧抱婴儿，窗外桥/城市；棕/粉/灰/白/淡绿；平光，细线，平面色块，版画纸纹` **English**：`two women and a baby inside an omnibus, one holding a parasol/stick, one holding the baby, bridge/city outside, brown/pink/grey/white/pale green, flat light, fine line, flat colour blocks, print paper texture` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 两位女性与一个婴儿坐在公共马车里；左侧女性持伞/杖，右侧女性抱婴儿；窗外是桥/城市。 - 空间：车厢内前景，窗外中景；平面/浅空间。 - 色彩：棕/粉/灰/白/淡绿；低饱和，色块柔。 - 线条：人物/衣褶/窗框有细线；轮廓清楚但不硬。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
+   },
+   {
+    "id": "prompt.r4.ukiyo2.160078.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.ukiyo2.160078.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/ukiyo-e/r4-ukiyo2-160078-five.md",
+    "style_type": null,
+    "style_id": "style.ukiyo-e",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Wave · 五类反推 ## A. 完整画面 **中文**：`黑白木刻海浪与人物，粗黑线，高对比` **English**：`black-and-white woodcut wave and figure, thick line, high contrast` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 黑白/木刻海浪与人物；粗黑线。 - 黑/白/灰；高对比。 - 木刻/版画，粗线。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
    },
    {
     "id": "prompt.ink-wash.143462.five",
@@ -6401,6 +6523,156 @@
     "text": " # Madonna Nursing the Christ Child · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`棕墨/淡彩圣母抱哺乳圣婴，衣褶大，线条松；棕/褐/米白；浅空间，留白，纸纹，柔和光` **English**：`brown ink/wash Madonna nursing the Christ child, large drapery, loose lines, brown/cream, shallow space, blank ground, paper texture, soft light` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 棕墨/淡彩：圣母抱/哺乳圣婴，衣褶大，线条松；背景留白。 - 空间：人物占满，浅空间；无背景。 - 色彩：棕/褐/米白；单色淡彩。 - 线条：松散、快速；衣褶/人体。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
    },
    {
+    "id": "prompt.r4.realism2.155783.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.realism2.155783.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/realism/r4-realism2-155783-five.md",
+    "style_type": null,
+    "style_id": "style.realism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # The Power of Music · 五类反推 ## A. 完整画面 **中文**：`木屋老人拉琴，男孩/男人听，干草工具，暖褐，油画` **English**：`old man playing fiddle in barn, boy/men listening, hay/tools, warm brown, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 木屋/谷仓内，老人拉琴，男孩/男人听；干草/工具。 - 褐/黄/灰；暖光。 - 油画，木/布/皮肤质感。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.realism2.140161.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.realism2.140161.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/realism/r4-realism2-140161-five.md",
+    "style_type": null,
+    "style_id": "style.realism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # A Woman's Work · 五类反推 ## A. 完整画面 **中文**：`城市后巷女子晾衣，砖墙白床单，日光，油画` **English**：`city back alley, woman hanging laundry, brick/white sheets, daylight, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 城市后巷，女子在防火梯晾衣；砖墙/白床单/窗。 - 砖红/白/灰/蓝；日光。 - 油画，布/砖/金属梯。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.realism2.151904.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.realism2.151904.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/realism/r4-realism2-151904-five.md",
+    "style_type": null,
+    "style_id": "style.realism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # The Biglin Brothers Turning the Stake · 五类反推 ## A. 完整画面 **中文**：`两名划船手在河上，船桨旗，观众/树，自然光，油画` **English**：`two rowers on river, boat/oars/flag, crowd/trees, natural light, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 两名划船手在河上，船/桨/旗；观众/树/建筑远景。 - 蓝/绿/褐/白；自然光。 - 油画，水面/肌肉/木船质感。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.realism2.102578.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.realism2.102578.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/realism/r4-realism2-102578-five.md",
+    "style_type": null,
+    "style_id": "style.realism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Portrait of Dora Wheeler · 五类反推 ## A. 完整画面 **中文**：`女子坐姿肖像，黄墙蓝绿长裙，花/扇，油画` **English**：`seated woman portrait, yellow wall/teal dress, flowers/fan, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 女子坐姿肖像，黄墙/蓝绿长裙/花/扇；装饰背景。 - 黄/蓝绿/褐；高饱和局部。 - 油画，丝绸/墙纸/花质感。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.realism2.134072.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.realism2.134072.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/realism/r4-realism2-134072-five.md",
+    "style_type": null,
+    "style_id": "style.realism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Sunny Autumn Day · 五类反推 ## A. 完整画面 **中文**：`秋日树林草地远山，黄绿橙蓝，油画` **English**：`autumn trees/meadow/distant hills, yellow/green/orange/blue, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 秋日树林/草地/远山；黄绿/橙。 - 黄/绿/橙/蓝；柔和。 - 油画，树叶/草地笔触。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.realism2.92937.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.realism2.92937.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/realism/r4-realism2-92937-five.md",
+    "style_type": null,
+    "style_id": "style.realism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Stag at Sharkey's · 五类反推 ## A. 完整画面 **中文**：`拳击台两名拳手搏斗，台下观众暗处，红褐黑白，油画` **English**：`two boxers in ring, crowd in shadow, red/brown/black/white, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 拳击台，两名拳手近距离搏斗；台下观众暗处。 - 红/褐/黑/白；强光。 - 油画，肌肉/汗/绳/观众。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.realism2.110180.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.realism2.110180.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/realism/r4-realism2-110180-five.md",
+    "style_type": null,
+    "style_id": "style.realism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # The Race Track (Death on a Pale Horse) · 五类反推 ## A. 完整画面 **中文**：`黑暗赛马场，骑马者/死亡骑士，月亮云，低明度，油画` **English**：`dark race track, rider/death on pale horse, moon/clouds, low-key, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 黑暗赛马场，骑马者/死亡骑士；月亮/云/栏杆。 - 黑/绿/褐/月白；低明度。 - 油画，暗部厚/云层。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.realism2.160289.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.realism2.160289.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/realism/r4-realism2-160289-five.md",
+    "style_type": null,
+    "style_id": "style.realism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Portrait of Lisa Colt Curtis · 五类反推 ## A. 完整画面 **中文**：`女子全身白缎长裙肖像，暗背景，油画` **English**：`full-length woman in white satin, dark ground, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 女子全身肖像，白缎长裙/暗背景；站姿。 - 白/黑/褐/肤色；高完成度。 - 油画，缎面/皮肤/暗背景。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.romanticism2.150851.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.romanticism2.150851.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/romanticism/r4-romanticism2-150851-five.md",
+    "style_type": null,
+    "style_id": "style.romanticism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Marie-Yolande de Fitz-James · 五类反推 ## A. 完整画面 **中文**：`少女半身肖像，深褐背景白裙粉带，柔光，油画` **English**：`girl half-length portrait, dark brown ground/white dress/pink ribbon, soft light, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 少女半身肖像，深褐背景/白裙/粉带；正面。 - 褐/白/粉/肤色；柔光。 - 油画，皮肤/布/暗背景。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.romanticism2.161708.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.romanticism2.161708.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/romanticism/r4-romanticism2-161708-five.md",
+    "style_type": null,
+    "style_id": "style.romanticism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # The Oath of the Seven Chiefs against Thebes · 五类反推 ## A. 完整画面 **中文**：`七位首领举剑宣誓，烟雾废墟尸体，褐灰黑，戏剧光，油画` **English**：`seven chiefs swearing oath with swords, smoke/ruins/bodies, brown/grey/black, dramatic light, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 黑暗历史场景：七位首领举剑宣誓；烟雾/废墟/尸体。 - 褐/灰/黑/少量红；戏剧光。 - 油画/素描，烟雾/肌肉/布。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
     "id": "prompt.r4.surrealism-eu.e058c2940c6d.five",
     "type": "提示词卡",
     "title": "prompt.r4.surrealism-eu.e058c2940c6d.five",
@@ -6491,6 +6763,36 @@
     "text": " # From what is happening in the seabed · 五类反推 ## A. 完整画面 **中文**：`黑白绿褐生物形态蔓延，厚肌理，超现实` **English**：`biomorphic black/white/green-brown forms spreading over a pale ground, thick texture, surreal` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 黑白/绿褐的生物形态在浅色地面蔓延；像内脏/植物。 - 黑白/绿/褐；低饱和。 - 综合材料/油画，肌理厚。 ## D. 跨主体 **人物**：`same medium/light/colour/material, single figure, no photoreal 3D.` **环境**：`same language for a space/landscape, keep colour steps, brushwork and light.` **道具**：`same language for an object, keep material response and edge.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
    },
    {
+    "id": "prompt.r4.impressionism2.136510.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.impressionism2.136510.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/impressionism/r4-impressionism2-136510-five.md",
+    "style_type": null,
+    "style_id": "style.impressionism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Water Lilies (Agapanthus) · 五类反推 ## A. 完整画面 **中文**：`睡莲池塘占满画面，紫绿蓝粉，短笔厚涂，油画` **English**：`water-lily pond filling frame, violet/green/blue/pink, short impasto strokes, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 池塘几乎占满画面，睡莲/水草漂浮；无地平线。 - 紫/绿/蓝/粉；高-key，水面反光。 - 油画，短笔/厚涂；边缘溶解。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.impressionism2.95287.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.impressionism2.95287.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/impressionism/r4-impressionism2-95287-five.md",
+    "style_type": null,
+    "style_id": "style.impressionism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Summer · 五类反推 ## A. 完整画面 **中文**：`河边树林浴女，淡蓝绿肤色，壁画感，油画` **English**：`bathers by river and trees, pale blue/green/flesh, mural-like, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 多位裸身/半裸女性在河边/树林；淡蓝/绿。 - 淡蓝/绿/肤色；壁画感。 - 油画，平涂/柔和轮廓。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
     "id": "prompt.impressionism.115405.five",
     "type": "提示词卡",
     "title": "prompt.impressionism.115405.five",
@@ -6536,6 +6838,21 @@
     "text": " # Romaine Lacaux · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`小女孩坐姿肖像，白蕾丝领/灰裙，手拿红花；灰/白/黑/红/绿；轮廓柔，笔触轻，柔光，油画` **English**：`young girl seated portrait, white lace collar/grey dress, red flower in hand, grey/white/black/red/green, soft contours, light brushwork, soft light, oil` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 小女孩坐姿肖像，白色蕾丝领/灰裙，手拿红花；背景灰绿/花。 - 空间：肖像，浅背景；人物占满。 - 色彩：灰/白/黑/红/绿；柔和，低饱和。 - 线条：轮廓柔，边缘融进背景；笔触轻。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
    },
    {
+    "id": "prompt.r4.impressionism2.135173.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.impressionism2.135173.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/impressionism/r4-impressionism2-135173-five.md",
+    "style_type": null,
+    "style_id": "style.impressionism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # The Brook · 五类反推 ## A. 完整画面 **中文**：`溪流岩石树林，绿蓝赭，方向性方块笔触，油画` **English**：`stream, rocks and trees, green/blue/ochre, directional block brushwork, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 溪流/岩石/树，绿色与蓝色；笔触方块。 - 绿/蓝/赭；自然光。 - 油画，方向性笔触；形体几何化。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
     "id": "prompt.impressionism.135382.five",
     "type": "提示词卡",
     "title": "prompt.impressionism.135382.five",
@@ -6549,6 +6866,51 @@
     "synonyms": [],
     "relations": [],
     "text": " # The Red Kerchief · 五类反推 ## A. 完整画面 **中文**：`女子穿红色连帽斗篷站在窗外雪地，隔灰色木框玻璃窗看进来；窗内白色窗帘半掩；灰蓝/灰白/冷白，红斗篷唯一高饱和；无轮廓线，窗框硬直线；油画笔触可见，阴天漫射光。` **English**：`woman in a red hooded cape standing outside in snow, seen through a grey wooden window frame; white curtains half-drawn inside; grey-blue/white/cold snow, red cape the only saturated accent; no outline, hard window-frame lines; visible oil brushwork, overcast diffuse light.` ## B. 纯风格 `grey-blue window frame as repoussoir, flat snow light, one warm saturated accent, broken brushwork, no hard outline, overcast diffuse light, shallow interior/exterior space` ## C. 元素 - 窗框/窗帘前景遮挡 - 红斗篷唯一强调色 - 冷灰/雪白/灰蓝 - 阴天漫射光，无硬影 - 油画断笔/薄厚变化 ## D. 跨主体 **人物**：`a figure in a single warm accent colour behind a cold grey frame, broken brushwork` **环境**：`a snow-covered yard seen through a grey window, one warm red object, diffuse light` **道具**：`a red scarf on a grey chair, snow light, broken brushwork, no outline` ## E. 限制词 `black shadows, hard uniform outline, smooth gradient, studio light, photoreal 3D, HDR, anime` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.impressionism2.167142.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.impressionism2.167142.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/impressionism/r4-impressionism2-167142-five.md",
+    "style_type": null,
+    "style_id": "style.impressionism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Portrait of a Man · 五类反推 ## A. 完整画面 **中文**：`男子坐姿肖像，深色外套红椅，窗/帘，油画` **English**：`seated man portrait, dark coat/red chair, window/curtain, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 男子坐姿肖像，深色外套/红椅/窗/帘。 - 黑/红/灰/肤色；室内光。 - 油画，衣料/皮肤/窗光。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.impressionism2.135512.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.impressionism2.135512.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/impressionism/r4-impressionism2-135512-five.md",
+    "style_type": null,
+    "style_id": "style.impressionism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Study for \"Bathers at Asnières\" · 五类反推 ## A. 完整画面 **中文**：`河边浴者/船/树，蓝绿橙，点彩，油画` **English**：`bathers/boat/trees by river, blue/green/orange, pointillist, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 河边浴者/船/树；点彩/短笔。 - 蓝/绿/橙；外光。 - 油画/草图，点彩。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.impressionism2.150693.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.impressionism2.150693.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/impressionism/r4-impressionism2-150693-five.md",
+    "style_type": null,
+    "style_id": "style.impressionism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Pine Tree · 五类反推 ## A. 完整画面 **中文**：`松树山景，绿蓝黄，点彩分割，油画` **English**：`pine tree and mountains, green/blue/yellow, divisionist dots, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 松树/山/天空；点彩/分割笔触。 - 绿/蓝/黄；明亮。 - 油画，细密点/线。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
    },
    {
     "id": "prompt.impressionism.135299.five",
@@ -6579,6 +6941,36 @@
     "synonyms": [],
     "relations": [],
     "text": " # Frieze of Dancers · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`横向舞者frieze，人物连续/重叠，浅舞台；粉/灰/蓝/褐；轮廓柔断，色块，哑光干笔，柔光` **English**：`horizontal frieze of dancers, continuous overlapping figures, shallow stage, pink/grey/blue/brown, soft broken contours, colour blocks, matte dry surface, soft light` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 横向画面：一排舞者/人物在舞台/排练室，姿态连续；背景抽象/色块。 - 空间：浅舞台，横向展开；人物重叠。 - 色彩：粉/灰/蓝/褐；低饱和，粉笔感。 - 线条：轮廓柔/断；舞者身体用色块。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
+   },
+   {
+    "id": "prompt.r4.impressionism2.135310.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.impressionism2.135310.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/impressionism/r4-impressionism2-135310-five.md",
+    "style_type": null,
+    "style_id": "style.impressionism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Two Poplars in the Alpilles near Saint-Rémy · 五类反推 ## A. 完整画面 **中文**：`两棵高杨树，蓝天空，黄绿田野，厚涂，油画` **English**：`two tall poplars, blue sky, yellow-green fields, impasto, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 两棵高杨树/蓝天空/黄绿田野；粗笔触。 - 蓝/黄/绿；互补对比。 - 油画，厚涂/方向线。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.impressionism2.81391.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.impressionism2.81391.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/impressionism/r4-impressionism2-81391-five.md",
+    "style_type": null,
+    "style_id": "style.impressionism",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Drying the Linen, or Moonrise at the Priory · 五类反推 ## A. 完整画面 **中文**：`村庄月夜洗衣，黄月，绿黄蓝，平涂，油画` **English**：`village moonrise and laundry, yellow moon, green/yellow/blue, flat paint, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 村庄/月亮/洗衣/树，平面装饰；黄月。 - 绿/黄/蓝；Nabis 平涂。 - 油画/蛋彩，平涂/装饰线。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
    },
    {
     "id": "prompt.impressionism.320778.five",
@@ -6641,6 +7033,21 @@
     "text": " # 完整画面反推 · The Crucifixion of Saint Andrew > 这不是原作的真实提示词；是根据逐图分析重建的“可再生成描述”。 > 画面内容属于原作，风格描述可复用；使用时替换主体。 ## 中文 ```text 一幅暗调油画：一名蓄须男子被缚在 X 形木架上，身体向左倾斜，头下垂， 胸腹被左上方一束硬光照亮；左下方一名执行者仰头拉绳，右下方两三个围观者 的脸没入暗部；腰部一块暗红色布，绳索绕胸臂；背景几乎全黑，只有右下角 一线暗绿褐色地平线；肉色用赭石与铅白，亮部油润，暗部透明偏冷褐； X 形木架形成对角线，人物身体是第三条斜线；笔触在亮部可见，暗部经罩染； 情绪是殉道的重量、克制与旁观者的不安。 ``` ## English ```text a dark baroque oil painting: a bearded man bound to an X-shaped wooden cross, body tilted left, head drooping, chest and abdomen lit by a single hard light from the upper left; below left an executioner looks up and pulls a rope, two or three bystanders at lower right with faces lost in shadow; a dark red cloth at the waist, ropes around chest and arms; background almost entirely black with a faint dark green-brown horizon at lower right; flesh in ochre and lead white, oily in the lights, transparent cool brown in the darks; the X-shaped cross forms the diagonal, the body a third diagonal; visible brushwork in the lights, glazed translucency in the shadows; the mood is the weight of martyrdom, restraint, and the unease of the bystander ``` ## 可替换 / 不可替换 - 可替换：人物身份、时代、具体刑具、旁观者数量。 - 不可替换：单一硬光、X/对角线结构、暗部占大半、油润皮肤 vs 吸光布、低视角。 - 若替换掉“硬光/暗部”，就不是这张画的可识别结构。"
    },
    {
+    "id": "prompt.r4.baroque2.142293.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.baroque2.142293.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/baroque/r4-baroque2-142293-five.md",
+    "style_type": null,
+    "style_id": "style.baroque",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # The Virgin and Child Appearing to Saint Francis of Assisi · 五类反推 ## A. 完整画面 **中文**：`蓝衣圣母圣婴向圣方济各显现，云/天使，蓝红金褐，油画` **English**：`Virgin and Child in blue appearing to St Francis, clouds/angels, blue/red/gold/brown, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 蓝衣圣母抱圣婴向圣方济各显现；云/天使，右下圣徒。 - 蓝/红/金/褐；天光柔和。 - 油画，云/布/皮肤层次；大构图。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
     "id": "prompt.baroque.148758.negative",
     "type": "提示词卡",
     "title": "prompt.baroque.148758.negative",
@@ -6671,6 +7078,21 @@
     "text": " # 视觉元素提示词 · 分模块 ## 色彩模块 ```text warm black ground, deep umber, ochre flesh, lead white highlights, muted dark red accent, cool brown shadows, low overall saturation, small high-chroma warm lights, glazed transitions ``` ## 光影模块 ```text one hard raking light from upper left, deep layered shadows, narrow reflected light on the right side, no fill light, highlights on chest / knuckles / rope, background swallowed by dark ``` ## 材质模块 ```text oil on canvas, translucent glazes in shadows, slightly thicker paint in the lights, oily skin, matte rough wood, light-absorbing wool / linen, aged varnish warmth ``` ## 造型模块 ```text naturalistic anatomy, heavy body, drooping head, tense hands, shoulders pulled by rope, low viewpoint, body as a diagonal ``` ## 线条模块 ```text no contour line, edges from value contrast, soft shadow edges, hard highlight edges, broad visible brushwork in lights ``` ## 构图模块 ```text X-shaped diagonal armature, body as third diagonal, low viewpoint, figures cropped by bottom edge, visual weight on lit torso, dark repoussoir at lower corners ``` ## 空间模块 ```text shallow stage space, background flattened by darkness, faint horizon at lower right, no architectural detail, vie"
    },
    {
+    "id": "prompt.r4.baroque2.118679.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.baroque2.118679.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/baroque/r4-baroque2-118679-five.md",
+    "style_type": null,
+    "style_id": "style.baroque",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Lazarus and the Rich Man · 五类反推 ## A. 完整画面 **中文**：`户外宴饮与地上乞丐，狗舔伤口，暖褐红绿，油画` **English**：`outdoor banquet with beggar on the ground, dogs licking wounds, warm brown/red/green, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 户外树下餐桌，富人宴饮；前景乞丐/拉撒路躺地，狗舔伤口。 - 暖褐/红/绿；富人与穷人光区对比。 - 油画，桌布/狗/皮肤质感；空间分层。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
     "id": "prompt.baroque.128842.five",
     "type": "提示词卡",
     "title": "prompt.baroque.128842.five",
@@ -6699,6 +7121,21 @@
     "synonyms": [],
     "relations": [],
     "text": " # Interior of a Synagogue · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`深长会堂内部，拱顶柱列层层退远，地面散布微小人物；暖褐/灰金/暗绿；高处侧窗漏下灰光，大部分在阴影；油画，建筑干涩，人物速写式` **English**：`deep synagogue interior, receding arches and columns, tiny scattered figures on the floor, warm brown/grey-gold/dark green, grey light from high side windows, most of the space in shadow, dry oil paint, sketchy figures` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 深长的教堂/犹太会堂内部，拱顶/柱列一层层退远，地面/台阶上散布很小的人物。 - 空间：单点透视的深盒，暗部把两侧压掉，只留中央通道。 - 色彩：暖褐/灰金/暗绿，人物衣着有少量红蓝；整体低饱和、低明度。 - 线条：建筑直线清楚，人物是速写式小笔触；没有精细轮廓。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
+   },
+   {
+    "id": "prompt.r4.baroque2.149106.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.baroque2.149106.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/baroque/r4-baroque2-149106-five.md",
+    "style_type": null,
+    "style_id": "style.baroque",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Scenes of Witchcraft: Day · 五类反推 ## A. 完整画面 **中文**：`暗色夜景人物围火仪式，暖橙火光，油画` **English**：`dark outdoor ritual around a fire, warm orange light, trees/ruins, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 暗色外景/圆形画面，几个人物围火或做仪式；树/废墟剪影。 - 暖橙火光，周围冷黑；低明度。 - 油画，暗部透明，火光处厚；边缘靠明度。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
    },
    {
     "id": "prompt.baroque.148758.transfer",
@@ -6791,6 +7228,21 @@
     "text": " # Danaë · 五类反推 ## A. 完整画面 **中文**：`裸身女子斜卧，金色雨/小天使，深绿帷幔，暖金光，油画` **English**：`nude woman reclining, golden shower/putto, deep green curtain, warm gold light, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 裸身女子斜卧床上，右臂伸向金色雨/小天使；深绿帷幔/红金布。 - 暖金光照亮皮肤，背景暗；红/金/深绿。 - 油画，皮肤油润，布褶厚；空间浅。 ## D. 跨主体 **人物**：`same medium/light/colour/material, single figure, no photoreal 3D.` **环境**：`same language for a space/landscape, keep colour steps, brushwork and light.` **道具**：`same language for an object, keep material response and edge.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
    },
    {
+    "id": "prompt.r4.baroque2.145473.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.baroque2.145473.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/baroque/r4-baroque2-145473-five.md",
+    "style_type": null,
+    "style_id": "style.baroque",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # The Kiss of Peace and Justice · 五类反推 ## A. 完整画面 **中文**：`两位寓意女性在风景中拥抱，古典柱/树，蓝红金绿，油画` **English**：`two allegorical women embracing in landscape, classical column/trees, blue/red/gold/green, oil` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 两位寓意女性在风景中拥抱/交换和平吻；古典柱/树。 - 蓝/红/金/绿；柔光。 - 油画，布褶/云/树；舞台式。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
     "id": "prompt.baroque.117032.five",
     "type": "提示词卡",
     "title": "prompt.baroque.117032.five",
@@ -6851,6 +7303,36 @@
     "text": " # A Genoese Lady with Her Child · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`贵妇穿深红长裙、白色大领，身旁小孩抬头；暗红/黑帷幕；肤色/金饰；侧柔光，脸部/白领亮，暗部透明，油画` **English**：`aristocratic lady in deep red gown and large white collar, child looking up beside her, dark red/black curtain, flesh and gold accents, soft side light, bright face/collar, transparent shadows, oil` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 贵妇站立，穿深红/暗红长裙，白色大领；身旁一个小孩抬头看她；背景暗红/黑帷幕。 - 空间：人物占满，背景压暗；浅空间。 - 色彩：深红、黑、白领、肤色、少量金；低明度高饱和红。 - 线条：轮廓柔，布料边缘清楚；蕾丝/领子精细。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
    },
    {
+    "id": "prompt.r4.byzantine2.136862.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.byzantine2.136862.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/byzantine/r4-byzantine2-136862-five.md",
+    "style_type": null,
+    "style_id": "style.byzantine",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Portable Triptych Icon · 五类反推 ## A. 完整画面 **中文**：`三折圣像，中央/两翼多人物，金褐红蓝，蛋彩` **English**：`triptych icon, central/panels with figures, gold/brown/red/blue, tempera` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 三折圣像整体，中央/两翼多人物；银/金属框。 - 金/褐/红/蓝；暗。 - 蛋彩/木板，金线/金属框。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.byzantine2.136863.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.byzantine2.136863.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/byzantine/r4-byzantine2-136863-five.md",
+    "style_type": null,
+    "style_id": "style.byzantine",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Portable Triptych Icon: The Resurrection and Anastasis · 五类反推 ## A. 完整画面 **中文**：`复活/阿纳斯塔西斯，基督拉亚当夏娃，金红绿褐，蛋彩` **English**：`Resurrection/Anastasis, Christ raising Adam/Eve, gold/red/green/brown, tempera` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 复活/阿纳斯塔西斯：基督从冥界拉出亚当/夏娃；两侧圣徒。 - 金/红/绿/褐；暗背景。 - 蛋彩/木板，金线。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
     "id": "prompt.byzantine.126030.five",
     "type": "提示词卡",
     "title": "prompt.byzantine.126030.five",
@@ -6879,6 +7361,36 @@
     "synonyms": [],
     "relations": [],
     "text": " # Mold for a Eulogia (Blessing) Bread · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`圆形石/陶模具，刻建筑/拱/十字/几何纹，边缘纹饰；米黄/褐/灰；刻线深，表面粗糙，侧光突出刻痕` **English**：`circular stone/ceramic mould carved with architecture/arches/cross/geometric border, cream/brown/grey, deep incised lines, rough surface, raking light` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 圆形/圆盘状石/陶模具，表面刻有建筑/拱/十字/几何纹；边缘有一圈纹饰。 - 空间：平面圆盘；纹样同心/对称。 - 色彩：米黄/褐/灰；单色。 - 线条：刻线深，边缘磨损；几何/建筑图案。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
+   },
+   {
+    "id": "prompt.r4.byzantine2.136865.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.byzantine2.136865.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/byzantine/r4-byzantine2-136865-five.md",
+    "style_type": null,
+    "style_id": "style.byzantine",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Portable Triptych Icon: Adoration of the Miracle-Working Icon of the Vladimir Mother of God · 五类反推 ## A. 完整画面 **中文**：`弗拉基米尔圣母像中央，两侧圣徒/天使，金红褐蓝，蛋彩` **English**：`Vladimir Mother of God in center, saints/angels, gold/red/brown/blue, tempera` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 弗拉基米尔圣母像在中央，两侧圣徒/天使；银框。 - 金/红/褐/蓝。 - 蛋彩/木板，金线/银框。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.byzantine2.136864.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.byzantine2.136864.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/byzantine/r4-byzantine2-136864-five.md",
+    "style_type": null,
+    "style_id": "style.byzantine",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Portable Triptych Icon: The Crucifixion · 五类反推 ## A. 完整画面 **中文**：`钉十字架，圣母/约翰/百夫长，金红褐蓝，蛋彩` **English**：`Crucifixion, Virgin/John/centurion, gold/red/brown/blue, tempera` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 钉十字架：基督在十字架，圣母/约翰/百夫长两侧；金底暗。 - 金/红/褐/蓝；暗。 - 蛋彩/木板，金线/银框。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
    },
    {
     "id": "prompt.byzantine.168322.five",
@@ -6986,6 +7498,21 @@
     "text": " # The Sun Through the Trees · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`装饰性树/太阳/光晕，树冠放射线；黄/绿/蓝/白；湿画/留白，平面化，纸纹，太阳在树后` **English**：`decorative tree/sun/halo, radiating canopy, yellow/green/blue/white, wet wash/reserved white, flat, paper texture, sun behind tree` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 装饰性树/太阳/光晕，树冠像放射线；黄/绿/蓝，平面化。 - 空间：平面/装饰，树占中，光晕背景；无纵深。 - 色彩：黄/绿/蓝/白；明亮，装饰。 - 线条：树枝/光晕用线/放射；装饰性。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
    },
    {
+    "id": "prompt.r4.watercolor2.108452.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.watercolor2.108452.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/watercolor/r4-watercolor2-108452-five.md",
+    "style_type": null,
+    "style_id": "medium.watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # May Day, Central Park · 五类反推 ## A. 完整画面 **中文**：`中央公园人群/树/旗，绿红蓝黄，水彩点彩` **English**：`Central Park crowd/trees/flags, green/red/blue/yellow, watercolour dabs` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 中央公园人群/树/旗；彩色点/短笔。 - 绿/红/蓝/黄；明亮。 - 水彩，点彩/短笔。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
     "id": "prompt.watercolor.159770.five",
     "type": "提示词卡",
     "title": "prompt.watercolor.159770.five",
@@ -6999,6 +7526,36 @@
     "synonyms": [],
     "relations": [],
     "text": " # The Valley of the Tyne, My Native Country near Henshaw · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`暗色山谷/河/远山，天空乌云；棕/灰/蓝/黑；湿画/干刷，低明度，空气透视，纸纹` **English**：`dark valley/river/distant hills, storm clouds, brown/grey/blue/black, wet and dry brush, low-key, atmospheric depth, paper texture` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 暗色山谷/河/远山，天空乌云；棕/灰/蓝，气氛阴郁。 - 空间：前景山谷，远景山/天；空气透视。 - 色彩：棕/灰/蓝/黑；低明度。 - 线条：山/云用湿画/干刷；无硬轮廓。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
+   },
+   {
+    "id": "prompt.r4.watercolor2.119728.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.watercolor2.119728.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/watercolor/r4-watercolor2-119728-five.md",
+    "style_type": null,
+    "style_id": "medium.watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Descent into the Plain of Granada · 五类反推 ## A. 完整画面 **中文**：`格拉纳达平原/山/城，褐蓝黄，水彩` **English**：`plain of Granada, brown/blue/yellow, watercolour` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 从高处下望格拉纳达平原/山/城；暖褐/蓝。 - 褐/蓝/黄；空气透视。 - 水彩，细笔/淡彩。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.r4.watercolor2.447789.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.watercolor2.447789.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/watercolor/r4-watercolor2-447789-five.md",
+    "style_type": null,
+    "style_id": "medium.watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Footpath in the Woods · 五类反推 ## A. 完整画面 **中文**：`林间小路，淡绿蓝灰，水彩淡彩` **English**：`woodland path, pale green/blue/grey, watercolour wash` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 林间小路/树/淡色；笔触轻。 - 淡绿/蓝/灰；低饱和。 - 水彩，淡彩/留白。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
    },
    {
     "id": "prompt.r4.watercolor2.147393.five",
@@ -7044,6 +7601,21 @@
     "synonyms": [],
     "relations": [],
     "text": " # Amaryllis · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`红色孤挺花，花/茎/叶，纸白背景；红/粉/绿/米白；透明叠染，水痕，无轮廓，留白，纸纹` **English**：`red amaryllis, flower/stem/leaves, paper-white ground, red/pink/green/cream, transparent glazing, water marks, no outline, reserved white, paper texture` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、光/色组织、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, light/colour organisation, brushwork/material and spatial logic; remove the specific figure, place and props.` ## C. 视觉元素 - 红色孤挺花：花/茎/叶，纸白背景；颜色透明，边缘有水痕。 - 空间：平面/浅，花占中间；无背景。 - 色彩：红/粉/绿/米白；高饱和红，透明。 - 线条：无轮廓；花瓣/叶用色块/水痕。 ## D. 跨主体迁移 **人物**：`用同一媒介/光/色/材质画一个人物，不改成写实 3D。` **环境**：`用同一视觉语言画一个空间/风景，保留色阶、笔触与光。` **道具/动物**：`用同一视觉语言画一个物件/动物，保留材质反应与边缘。` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only` ## 验证状态 - 观察：OBSERVED - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
+   },
+   {
+    "id": "prompt.r4.watercolor2.159769.five",
+    "type": "提示词卡",
+    "title": "prompt.r4.watercolor2.159769.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/watercolor/r4-watercolor2-159769-five.md",
+    "style_type": null,
+    "style_id": "medium.watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Italian Landscape · 五类反推 ## A. 完整画面 **中文**：`意大利山峦河谷，蓝黄褐，水彩` **English**：`Italian mountains and valley, blue/yellow/brown, watercolour` ## B. 纯风格 `keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.` ## C. 元素 - 意大利山峦/河谷/树；蓝/黄/褐。 - 蓝/黄/褐；空气透视。 - 水彩，湿画/淡彩。 ## D. 跨主体 `same medium/light/colour/material for a figure, a space, an object; no photoreal 3D.` ## E. 限制词 `photoreal 3D, HDR, uniform digital gradient, plastic, generic concept art, artist name, director name, movie name` ## 验证 OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
    },
    {
     "id": "prompt.watercolor.173965.five",
@@ -7093,36 +7665,6 @@
   ],
   "analyses": [
    {
-    "id": "analysis.r4.artnouveau2.74625",
-    "type": "图像分析",
-    "title": "analysis.r4.artnouveau2.74625",
-    "title_en": null,
-    "path": "50-knowledge-base/12-image-analysis/art-nouveau/r4-artnouveau2-74625.md",
-    "style_type": null,
-    "style_id": "style.art-nouveau",
-    "evidence": null,
-    "status": null,
-    "grade": null,
-    "synonyms": [],
-    "relations": [],
-    "text": " # Study for a Decoration for the Salle des Fêtes of the Town Hall of Paris's 11th arrondissement · 测量 ![[99-attachments/references-r4/artnouveau2/74625.jpg]] 只有测量，尚未 OBSERVED。 ## 关联 - [[ref.r4.artnouveau2.74625]] "
-   },
-   {
-    "id": "analysis.r4.artnouveau2.155939",
-    "type": "图像分析",
-    "title": "analysis.r4.artnouveau2.155939",
-    "title_en": null,
-    "path": "50-knowledge-base/12-image-analysis/art-nouveau/r4-artnouveau2-155939.md",
-    "style_type": null,
-    "style_id": "style.art-nouveau",
-    "evidence": null,
-    "status": null,
-    "grade": null,
-    "synonyms": [],
-    "relations": [],
-    "text": " # Young Woman Reading · 测量 ![[99-attachments/references-r4/artnouveau2/155939.jpg]] 只有测量，尚未 OBSERVED。 ## 关联 - [[ref.r4.artnouveau2.155939]] "
-   },
-   {
     "id": "analysis.art-nouveau.155939",
     "type": "图像分析",
     "title": "analysis.art-nouveau.155939",
@@ -7151,21 +7693,6 @@
     "synonyms": [],
     "relations": [],
     "text": " # Study for a Decoration for the Salle des Fêtes · 逐图观察 ![[99-attachments/references-v2/art-nouveau/74625.jpg]] > Victor Emile Prouvé, 1897. OBSERVED 为直接看到的事实；INFERRED/INTERPRETED 明确标注。 ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 900 × 630 px（1.429:1） | | 平均明度 | 187.2 / 255 | | RMS 对比度 | 21.0 | | 平均饱和度 | 0.367 | | 暗部面积（<64） | 0.0% | | 中间调（64–192） | 44.8% | | 高光（≥192） | 55.2% | | 主色（量化） | `#E3C19B` 28.6% `#E1BF96` 22.4% `#BD9B5E` 17.7% `#D8B78E` 15.9% `#DEBA87` 11.0% `#E7CCAC` 4.3% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED - 三位穿长裙的女性在画面中横向展开，衣裙/身体形成连续曲线；背景米色留白。 - 空间：平面/装饰性，人物像浮雕带；没有纵深。 - 色彩：米色底、黄/橙/褐线、少量肤色；低对比。 - 线条：流畅、连续、粗细变化的曲线；衣褶/头发是主要线条。 - 材质：纸本素描/淡彩；线稿为主。 - 光影：几乎平光；靠线/淡色。 - **不确定**：具体场合/是否完成稿。 ## INFERRED Art Nouveau 装饰研究；whiplash 曲线；人物是装饰单元，不是肖像。 ## INTERPRETED 用连续曲线把三个人物连成一条“音乐/舞蹈”的节奏；留白让装饰呼吸。 ## DESIGNED - 五类提示词：[[prompt.art-nouveau.74625.five]] ## 关联 - 参考图：[[ref.art-nouveau.74625]] - 风格：`style.art-nouveau` "
-   },
-   {
-    "id": "analysis.r4.artnouveau2.162557",
-    "type": "图像分析",
-    "title": "analysis.r4.artnouveau2.162557",
-    "title_en": null,
-    "path": "50-knowledge-base/12-image-analysis/art-nouveau/r4-artnouveau2-162557.md",
-    "style_type": null,
-    "style_id": "style.art-nouveau",
-    "evidence": null,
-    "status": null,
-    "grade": null,
-    "synonyms": [],
-    "relations": [],
-    "text": " # The Deluge · 测量 ![[99-attachments/references-r4/artnouveau2/162557.jpg]] 只有测量，尚未 OBSERVED。 ## 关联 - [[ref.r4.artnouveau2.162557]] "
    },
    {
     "id": "analysis.art-nouveau.129371",
@@ -7211,21 +7738,6 @@
     "synonyms": [],
     "relations": [],
     "text": " # The Deluge · 逐图观察 ![[99-attachments/references-v2/art-nouveau/162557.jpg]] > Charles Guilloux, 1893. OBSERVED 为直接看到的事实；INFERRED/INTERPRETED 明确标注。 ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 1243 × 893 px（1.392:1） | | 平均明度 | 136.6 / 255 | | RMS 对比度 | 60.3 | | 平均饱和度 | 0.241 | | 暗部面积（<64） | 18.1% | | 中间调（64–192） | 51.9% | | 高光（≥192） | 30.1% | | 主色（量化） | `#D1C6AA` 22.9% `#25374B` 21.1% `#525F5F` 15.8% `#838183` 15.1% `#B7AE9D` 13.1% `#DBD0B5` 11.9% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED - 蓝色调风景：水面/岸/树/远处建筑，深色树影倒映；天空/水用平涂/纹理。 - 空间：平面化分层，水/岸/天横向；倒影拉长。 - 色彩：灰蓝、深蓝、淡紫、米白；冷调，低饱和。 - 线条：树/岸轮廓深色，水波用细线/纹理；装饰性。 - 材质：版画/石版；平涂+纹理，纸纹可见。 - 光影：无方向光；靠色阶/倒影。 - **不确定**：具体版种；是否系列之一。 ## INFERRED 象征主义/Art Nouveau 版画；洪水题材但画面安静；蓝色调+倒影。 ## INTERPRETED 用“静”表现灾难后的世界；倒影让空间加倍/虚幻。 ## DESIGNED - 五类提示词：[[prompt.art-nouveau.162557.five]] ## 关联 - 参考图：[[ref.art-nouveau.162557]] - 风格：`style.art-nouveau` "
-   },
-   {
-    "id": "analysis.r4.artnouveau2.129371",
-    "type": "图像分析",
-    "title": "analysis.r4.artnouveau2.129371",
-    "title_en": null,
-    "path": "50-knowledge-base/12-image-analysis/art-nouveau/r4-artnouveau2-129371.md",
-    "style_type": null,
-    "style_id": "style.art-nouveau",
-    "evidence": null,
-    "status": null,
-    "grade": null,
-    "synonyms": [],
-    "relations": [],
-    "text": " # The Promenade (Landscape with Cypresses) · 测量 ![[99-attachments/references-r4/artnouveau2/129371.jpg]] 只有测量，尚未 OBSERVED。 ## 关联 - [[ref.r4.artnouveau2.129371]] "
    },
    {
     "id": "analysis.ukiyo-e.168953",
@@ -7285,7 +7797,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Poem by Emperor Sanjo, from the series One Hundred Poems by One Hundred Poets Explained by an Old Nurse · 测量 ![[99-attachments/references-r4/ukiyo2/152505.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：900 × 613 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1985.326 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.ukiyo2.152505]] "
+    "text": " # Poem by Emperor Sanjo, from the series One Hundred Poems by One Hundred Poets Explained by an Old Nurse · 逐图观察 ![[99-attachments/references-r4/ukiyo2/152505.jpg]] ## OBSERVED - 室内人物/月/屏风/绿地面；平面。 - 绿/蓝/黄/灰。 - 木版，平涂/线。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 室内人物/月/屏风/绿地面；平面。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.ukiyo2.152505.five]] ## 关联 - [[ref.r4.ukiyo2.152505]] "
    },
    {
     "id": "analysis.r4.ukiyo2.106962",
@@ -7300,7 +7812,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Eight Views of Kanazawa at Night · 测量 ![[99-attachments/references-r4/ukiyo2/106962.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：900 × 445 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1924.967 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.ukiyo2.106962]] "
+    "text": " # Eight Views of Kanazawa at Night · 逐图观察 ![[99-attachments/references-r4/ukiyo2/106962.jpg]] ## OBSERVED - 夜景/海/岛/月/船；蓝黑。 - 蓝/黑/白；低明度。 - 木版，平涂/晕染。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 夜景/海/岛/月/船；蓝黑。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.ukiyo2.106962.five]] ## 关联 - [[ref.r4.ukiyo2.106962]] "
    },
    {
     "id": "analysis.r4.ukiyo2.126086",
@@ -7420,7 +7932,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Wave · 测量 ![[99-attachments/references-r4/ukiyo2/160078.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：900 × 749 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1997.5 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.ukiyo2.160078]] "
+    "text": " # Wave · 逐图观察 ![[99-attachments/references-r4/ukiyo2/160078.jpg]] ## OBSERVED - 黑白/木刻海浪与人物；粗黑线。 - 黑/白/灰；高对比。 - 木刻/版画，粗线。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 黑白/木刻海浪与人物；粗黑线。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.ukiyo2.160078.five]] ## 关联 - [[ref.r4.ukiyo2.160078]] "
    },
    {
     "id": "analysis.r4.ukiyo2.152506",
@@ -7435,7 +7947,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Poem by Minamoto no Muneyuki from the series One Hundred Poems by One Hundred Poets Explained by the Nurse · 测量 ![[99-attachments/references-r4/ukiyo2/152506.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：900 × 626 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1985.327 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.ukiyo2.152506]] "
+    "text": " # Poem by Minamoto no Muneyuki from the series One Hundred Poems by One Hundred Poets Explained by the Nurse · 逐图观察 ![[99-attachments/references-r4/ukiyo2/152506.jpg]] ## OBSERVED - 雪景/人物/树/山；灰白/蓝。 - 灰/白/蓝/黑；低饱和。 - 木版，平涂/晕染/雪。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 雪景/人物/树/山；灰白/蓝。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.ukiyo2.152506.five]] ## 关联 - [[ref.r4.ukiyo2.152506]] "
    },
    {
     "id": "analysis.r4.ukiyo2.111654",
@@ -7840,7 +8352,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # The Power of Music · 测量 ![[99-attachments/references-r4/realism2/155783.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：1106 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1991.110 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.realism2.155783]] "
+    "text": " # The Power of Music · 逐图观察 ![[99-attachments/references-r4/realism2/155783.jpg]] ## OBSERVED - 木屋/谷仓内，老人拉琴，男孩/男人听；干草/工具。 - 褐/黄/灰；暖光。 - 油画，木/布/皮肤质感。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 木屋/谷仓内，老人拉琴，男孩/男人听；干草/工具。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.realism2.155783.five]] ## 关联 - [[ref.r4.realism2.155783]] "
    },
    {
     "id": "analysis.r4.realism2.160289",
@@ -7855,7 +8367,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Portrait of Lisa Colt Curtis · 测量 ![[99-attachments/references-r4/realism2/160289.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：425 × 900 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1998.168 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.realism2.160289]] "
+    "text": " # Portrait of Lisa Colt Curtis · 逐图观察 ![[99-attachments/references-r4/realism2/160289.jpg]] ## OBSERVED - 女子全身肖像，白缎长裙/暗背景；站姿。 - 白/黑/褐/肤色；高完成度。 - 油画，缎面/皮肤/暗背景。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 女子全身肖像，白缎长裙/暗背景；站姿。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.realism2.160289.five]] ## 关联 - [[ref.r4.realism2.160289]] "
    },
    {
     "id": "analysis.r4.realism2.92937",
@@ -7870,7 +8382,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Stag at Sharkey's · 测量 ![[99-attachments/references-r4/realism2/92937.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：1194 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1922.1133 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.realism2.92937]] "
+    "text": " # Stag at Sharkey's · 逐图观察 ![[99-attachments/references-r4/realism2/92937.jpg]] ## OBSERVED - 拳击台，两名拳手近距离搏斗；台下观众暗处。 - 红/褐/黑/白；强光。 - 油画，肌肉/汗/绳/观众。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 拳击台，两名拳手近距离搏斗；台下观众暗处。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.realism2.92937.five]] ## 关联 - [[ref.r4.realism2.92937]] "
    },
    {
     "id": "analysis.r4.realism2.151904",
@@ -7885,7 +8397,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # The Biglin Brothers Turning the Stake · 测量 ![[99-attachments/references-r4/realism2/151904.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：1263 × 835 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1927.1984 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.realism2.151904]] "
+    "text": " # The Biglin Brothers Turning the Stake · 逐图观察 ![[99-attachments/references-r4/realism2/151904.jpg]] ## OBSERVED - 两名划船手在河上，船/桨/旗；观众/树/建筑远景。 - 蓝/绿/褐/白；自然光。 - 油画，水面/肌肉/木船质感。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 两名划船手在河上，船/桨/旗；观众/树/建筑远景。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.realism2.151904.five]] ## 关联 - [[ref.r4.realism2.151904]] "
    },
    {
     "id": "analysis.r4.realism2.102578",
@@ -7900,7 +8412,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Portrait of Dora Wheeler · 测量 ![[99-attachments/references-r4/realism2/102578.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：939 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1921.1239 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.realism2.102578]] "
+    "text": " # Portrait of Dora Wheeler · 逐图观察 ![[99-attachments/references-r4/realism2/102578.jpg]] ## OBSERVED - 女子坐姿肖像，黄墙/蓝绿长裙/花/扇；装饰背景。 - 黄/蓝绿/褐；高饱和局部。 - 油画，丝绸/墙纸/花质感。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 女子坐姿肖像，黄墙/蓝绿长裙/花/扇；装饰背景。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.realism2.102578.five]] ## 关联 - [[ref.r4.realism2.102578]] "
    },
    {
     "id": "analysis.r4.realism2.140161",
@@ -7915,7 +8427,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # A Woman's Work · 测量 ![[99-attachments/references-r4/realism2/140161.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：730 × 900 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1964.160 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.realism2.140161]] "
+    "text": " # A Woman's Work · 逐图观察 ![[99-attachments/references-r4/realism2/140161.jpg]] ## OBSERVED - 城市后巷，女子在防火梯晾衣；砖墙/白床单/窗。 - 砖红/白/灰/蓝；日光。 - 油画，布/砖/金属梯。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 城市后巷，女子在防火梯晾衣；砖墙/白床单/窗。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.realism2.140161.five]] ## 关联 - [[ref.r4.realism2.140161]] "
    },
    {
     "id": "analysis.r4.realism2.110180",
@@ -7930,7 +8442,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # The Race Track (Death on a Pale Horse) · 测量 ![[99-attachments/references-r4/realism2/110180.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：900 × 711 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1928.8 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.realism2.110180]] "
+    "text": " # The Race Track (Death on a Pale Horse) · 逐图观察 ![[99-attachments/references-r4/realism2/110180.jpg]] ## OBSERVED - 黑暗赛马场，骑马者/死亡骑士；月亮/云/栏杆。 - 黑/绿/褐/月白；低明度。 - 油画，暗部厚/云层。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 黑暗赛马场，骑马者/死亡骑士；月亮/云/栏杆。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.realism2.110180.five]] ## 关联 - [[ref.r4.realism2.110180]] "
    },
    {
     "id": "analysis.r4.realism2.134072",
@@ -7945,7 +8457,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Sunny Autumn Day · 测量 ![[99-attachments/references-r4/realism2/134072.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：1179 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1956.578 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.realism2.134072]] "
+    "text": " # Sunny Autumn Day · 逐图观察 ![[99-attachments/references-r4/realism2/134072.jpg]] ## OBSERVED - 秋日树林/草地/远山；黄绿/橙。 - 黄/绿/橙/蓝；柔和。 - 油画，树叶/草地笔触。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 秋日树林/草地/远山；黄绿/橙。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.realism2.134072.five]] ## 关联 - [[ref.r4.realism2.134072]] "
    },
    {
     "id": "analysis.r4.romanticism2.161708",
@@ -7960,7 +8472,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # The Oath of the Seven Chiefs against Thebes · 测量 ![[99-attachments/references-r4/romanticism2/161708.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：900 × 613 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/2000.71 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.romanticism2.161708]] "
+    "text": " # The Oath of the Seven Chiefs against Thebes · 逐图观察 ![[99-attachments/references-r4/romanticism2/161708.jpg]] ## OBSERVED - 黑暗历史场景：七位首领举剑宣誓；烟雾/废墟/尸体。 - 褐/灰/黑/少量红；戏剧光。 - 油画/素描，烟雾/肌肉/布。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 黑暗历史场景：七位首领举剑宣誓；烟雾/废墟/尸体。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.romanticism2.161708.five]] ## 关联 - [[ref.r4.romanticism2.161708]] "
    },
    {
     "id": "analysis.r4.romanticism2.150851",
@@ -7975,7 +8487,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Marie-Yolande de Fitz-James · 测量 ![[99-attachments/references-r4/romanticism2/150851.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：748 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1982.256 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.romanticism2.150851]] "
+    "text": " # Marie-Yolande de Fitz-James · 逐图观察 ![[99-attachments/references-r4/romanticism2/150851.jpg]] ## OBSERVED - 少女半身肖像，深褐背景/白裙/粉带；正面。 - 褐/白/粉/肤色；柔光。 - 油画，皮肤/布/暗背景。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 少女半身肖像，深褐背景/白裙/粉带；正面。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.romanticism2.150851.five]] ## 关联 - [[ref.r4.romanticism2.150851]] "
    },
    {
     "id": "analysis.r4.surrealism-eu.58b277a00067",
@@ -8140,7 +8652,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Study for \"Bathers at Asnières\" · 测量 ![[99-attachments/references-r4/impressionism2/135512.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：1263 × 796 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1958.51 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.impressionism2.135512]] "
+    "text": " # Study for \"Bathers at Asnières\" · 逐图观察 ![[99-attachments/references-r4/impressionism2/135512.jpg]] ## OBSERVED - 河边浴者/船/树；点彩/短笔。 - 蓝/绿/橙；外光。 - 油画/草图，点彩。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 河边浴者/船/树；点彩/短笔。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.impressionism2.135512.five]] ## 关联 - [[ref.r4.impressionism2.135512]] "
    },
    {
     "id": "analysis.r4.impressionism2.150693",
@@ -8155,7 +8667,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Pine Tree · 测量 ![[99-attachments/references-r4/impressionism2/150693.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：456 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1982.124 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.impressionism2.150693]] "
+    "text": " # Pine Tree · 逐图观察 ![[99-attachments/references-r4/impressionism2/150693.jpg]] ## OBSERVED - 松树/山/天空；点彩/分割笔触。 - 绿/蓝/黄；明亮。 - 油画，细密点/线。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 松树/山/天空；点彩/分割笔触。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.impressionism2.150693.five]] ## 关联 - [[ref.r4.impressionism2.150693]] "
    },
    {
     "id": "analysis.r4.impressionism2.167142",
@@ -8170,7 +8682,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Portrait of a Man · 测量 ![[99-attachments/references-r4/impressionism2/167142.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：723 × 900 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/2009.157 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.impressionism2.167142]] "
+    "text": " # Portrait of a Man · 逐图观察 ![[99-attachments/references-r4/impressionism2/167142.jpg]] ## OBSERVED - 男子坐姿肖像，深色外套/红椅/窗/帘。 - 黑/红/灰/肤色；室内光。 - 油画，衣料/皮肤/窗光。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 男子坐姿肖像，深色外套/红椅/窗/帘。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.impressionism2.167142.five]] ## 关联 - [[ref.r4.impressionism2.167142]] "
    },
    {
     "id": "analysis.impressionism.320778",
@@ -8200,7 +8712,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # The Brook · 测量 ![[99-attachments/references-r4/impressionism2/135173.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：900 × 651 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1958.20 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.impressionism2.135173]] "
+    "text": " # The Brook · 逐图观察 ![[99-attachments/references-r4/impressionism2/135173.jpg]] ## OBSERVED - 溪流/岩石/树，绿色与蓝色；笔触方块。 - 绿/蓝/赭；自然光。 - 油画，方向性笔触；形体几何化。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 溪流/岩石/树，绿色与蓝色；笔触方块。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.impressionism2.135173.five]] ## 关联 - [[ref.r4.impressionism2.135173]] "
    },
    {
     "id": "analysis.impressionism.125104",
@@ -8230,7 +8742,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Two Poplars in the Alpilles near Saint-Rémy · 测量 ![[99-attachments/references-r4/impressionism2/135310.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：673 × 900 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1958.32 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.impressionism2.135310]] "
+    "text": " # Two Poplars in the Alpilles near Saint-Rémy · 逐图观察 ![[99-attachments/references-r4/impressionism2/135310.jpg]] ## OBSERVED - 两棵高杨树/蓝天空/黄绿田野；粗笔触。 - 蓝/黄/绿；互补对比。 - 油画，厚涂/方向线。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 两棵高杨树/蓝天空/黄绿田野；粗笔触。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.impressionism2.135310.five]] ## 关联 - [[ref.r4.impressionism2.135310]] "
    },
    {
     "id": "analysis.r4.impressionism2.136510",
@@ -8245,7 +8757,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Water Lilies (Agapanthus) · 测量 ![[99-attachments/references-r4/impressionism2/136510.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：900 × 419 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1960.81 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.impressionism2.136510]] "
+    "text": " # Water Lilies (Agapanthus) · 逐图观察 ![[99-attachments/references-r4/impressionism2/136510.jpg]] ## OBSERVED - 池塘几乎占满画面，睡莲/水草漂浮；无地平线。 - 紫/绿/蓝/粉；高-key，水面反光。 - 油画，短笔/厚涂；边缘溶解。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 池塘几乎占满画面，睡莲/水草漂浮；无地平线。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.impressionism2.136510.five]] ## 关联 - [[ref.r4.impressionism2.136510]] "
    },
    {
     "id": "analysis.impressionism.135299",
@@ -8290,7 +8802,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Drying the Linen, or Moonrise at the Priory · 测量 ![[99-attachments/references-r4/impressionism2/81391.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：790 × 900 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/2020.109 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.impressionism2.81391]] "
+    "text": " # Drying the Linen, or Moonrise at the Priory · 逐图观察 ![[99-attachments/references-r4/impressionism2/81391.jpg]] ## OBSERVED - 村庄/月亮/洗衣/树，平面装饰；黄月。 - 绿/黄/蓝；Nabis 平涂。 - 油画/蛋彩，平涂/装饰线。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 村庄/月亮/洗衣/树，平面装饰；黄月。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.impressionism2.81391.five]] ## 关联 - [[ref.r4.impressionism2.81391]] "
    },
    {
     "id": "analysis.impressionism.135382",
@@ -8320,7 +8832,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Summer · 测量 ![[99-attachments/references-r4/impressionism2/95287.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：900 × 577 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1916.1056 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.impressionism2.95287]] "
+    "text": " # Summer · 逐图观察 ![[99-attachments/references-r4/impressionism2/95287.jpg]] ## OBSERVED - 多位裸身/半裸女性在河边/树林；淡蓝/绿。 - 淡蓝/绿/肤色；壁画感。 - 油画，平涂/柔和轮廓。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 多位裸身/半裸女性在河边/树林；淡蓝/绿。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.impressionism2.95287.five]] ## 关联 - [[ref.r4.impressionism2.95287]] "
    },
    {
     "id": "analysis.impressionism.128392",
@@ -8380,7 +8892,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # The Virgin and Child Appearing to Saint Francis of Assisi · 测量 ![[99-attachments/references-r4/baroque2/142293.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：730 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1966.125 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.baroque2.142293]] "
+    "text": " # The Virgin and Child Appearing to Saint Francis of Assisi · 逐图观察 ![[99-attachments/references-r4/baroque2/142293.jpg]] ## OBSERVED - 蓝衣圣母抱圣婴向圣方济各显现；云/天使，右下圣徒。 - 蓝/红/金/褐；天光柔和。 - 油画，云/布/皮肤层次；大构图。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 蓝衣圣母抱圣婴向圣方济各显现；云/天使，右下圣徒。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.baroque2.142293.five]] ## 关联 - [[ref.r4.baroque2.142293]] "
    },
    {
     "id": "analysis.r4.baroque2.118679",
@@ -8395,7 +8907,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Lazarus and the Rich Man · 测量 ![[99-attachments/references-r4/baroque2/118679.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：1263 × 830 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1939.68 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.baroque2.118679]] "
+    "text": " # Lazarus and the Rich Man · 逐图观察 ![[99-attachments/references-r4/baroque2/118679.jpg]] ## OBSERVED - 户外树下餐桌，富人宴饮；前景乞丐/拉撒路躺地，狗舔伤口。 - 暖褐/红/绿；富人与穷人光区对比。 - 油画，桌布/狗/皮肤质感；空间分层。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 户外树下餐桌，富人宴饮；前景乞丐/拉撒路躺地，狗舔伤口。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.baroque2.118679.five]] ## 关联 - [[ref.r4.baroque2.118679]] "
    },
    {
     "id": "analysis.baroque.131819",
@@ -8515,7 +9027,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Scenes of Witchcraft: Day · 测量 ![[99-attachments/references-r4/baroque2/149106.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：900 × 895 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1977.37.2 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.baroque2.149106]] "
+    "text": " # Scenes of Witchcraft: Day · 逐图观察 ![[99-attachments/references-r4/baroque2/149106.jpg]] ## OBSERVED - 暗色外景/圆形画面，几个人物围火或做仪式；树/废墟剪影。 - 暖橙火光，周围冷黑；低明度。 - 油画，暗部透明，火光处厚；边缘靠明度。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 暗色外景/圆形画面，几个人物围火或做仪式；树/废墟剪影。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.baroque2.149106.five]] ## 关联 - [[ref.r4.baroque2.149106]] "
    },
    {
     "id": "analysis.baroque.148758",
@@ -8545,7 +9057,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # The Kiss of Peace and Justice · 测量 ![[99-attachments/references-r4/baroque2/145473.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：1260 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1971.102 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.baroque2.145473]] "
+    "text": " # The Kiss of Peace and Justice · 逐图观察 ![[99-attachments/references-r4/baroque2/145473.jpg]] ## OBSERVED - 两位寓意女性在风景中拥抱/交换和平吻；古典柱/树。 - 蓝/红/金/绿；柔光。 - 油画，布褶/云/树；舞台式。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 两位寓意女性在风景中拥抱/交换和平吻；古典柱/树。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.baroque2.145473.five]] ## 关联 - [[ref.r4.baroque2.145473]] "
    },
    {
     "id": "analysis.r4.baroque2.145463",
@@ -8605,7 +9117,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Portable Triptych Icon: Adoration of the Miracle-Working Icon of the Vladimir Mother of God · 测量 ![[99-attachments/references-r4/byzantine2/136865.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：847 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1961.35.c ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.byzantine2.136865]] "
+    "text": " # Portable Triptych Icon: Adoration of the Miracle-Working Icon of the Vladimir Mother of God · 逐图观察 ![[99-attachments/references-r4/byzantine2/136865.jpg]] ## OBSERVED - 弗拉基米尔圣母像在中央，两侧圣徒/天使；银框。 - 金/红/褐/蓝。 - 蛋彩/木板，金线/银框。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 弗拉基米尔圣母像在中央，两侧圣徒/天使；银框。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.byzantine2.136865.five]] ## 关联 - [[ref.r4.byzantine2.136865]] "
    },
    {
     "id": "analysis.r4.byzantine2.136864",
@@ -8620,7 +9132,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Portable Triptych Icon: The Crucifixion · 测量 ![[99-attachments/references-r4/byzantine2/136864.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：824 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1961.35.b ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.byzantine2.136864]] "
+    "text": " # Portable Triptych Icon: The Crucifixion · 逐图观察 ![[99-attachments/references-r4/byzantine2/136864.jpg]] ## OBSERVED - 钉十字架：基督在十字架，圣母/约翰/百夫长两侧；金底暗。 - 金/红/褐/蓝；暗。 - 蛋彩/木板，金线/银框。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 钉十字架：基督在十字架，圣母/约翰/百夫长两侧；金底暗。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.byzantine2.136864.five]] ## 关联 - [[ref.r4.byzantine2.136864]] "
    },
    {
     "id": "analysis.byzantine.168322",
@@ -8680,7 +9192,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Portable Triptych Icon: The Resurrection and Anastasis · 测量 ![[99-attachments/references-r4/byzantine2/136863.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：841 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1961.35.a ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.byzantine2.136863]] "
+    "text": " # Portable Triptych Icon: The Resurrection and Anastasis · 逐图观察 ![[99-attachments/references-r4/byzantine2/136863.jpg]] ## OBSERVED - 复活/阿纳斯塔西斯：基督从冥界拉出亚当/夏娃；两侧圣徒。 - 金/红/绿/褐；暗背景。 - 蛋彩/木板，金线。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 复活/阿纳斯塔西斯：基督从冥界拉出亚当/夏娃；两侧圣徒。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.byzantine2.136863.five]] ## 关联 - [[ref.r4.byzantine2.136863]] "
    },
    {
     "id": "analysis.r4.byzantine2.136862",
@@ -8695,7 +9207,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Portable Triptych Icon · 测量 ![[99-attachments/references-r4/byzantine2/136862.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：1263 × 499 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1961.35 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.byzantine2.136862]] "
+    "text": " # Portable Triptych Icon · 逐图观察 ![[99-attachments/references-r4/byzantine2/136862.jpg]] ## OBSERVED - 三折圣像整体，中央/两翼多人物；银/金属框。 - 金/褐/红/蓝；暗。 - 蛋彩/木板，金线/金属框。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 三折圣像整体，中央/两翼多人物；银/金属框。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.byzantine2.136862.five]] ## 关联 - [[ref.r4.byzantine2.136862]] "
    },
    {
     "id": "analysis.byzantine.126030",
@@ -8830,7 +9342,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # May Day, Central Park · 测量 ![[99-attachments/references-r4/watercolor2/108452.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：1259 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1926.17 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.watercolor2.108452]] "
+    "text": " # May Day, Central Park · 逐图观察 ![[99-attachments/references-r4/watercolor2/108452.jpg]] ## OBSERVED - 中央公园人群/树/旗；彩色点/短笔。 - 绿/红/蓝/黄；明亮。 - 水彩，点彩/短笔。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 中央公园人群/树/旗；彩色点/短笔。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.watercolor2.108452.five]] ## 关联 - [[ref.r4.watercolor2.108452]] "
    },
    {
     "id": "analysis.r4.watercolor2.159769",
@@ -8845,7 +9357,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Italian Landscape · 测量 ![[99-attachments/references-r4/watercolor2/159769.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：900 × 654 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1997.137 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.watercolor2.159769]] "
+    "text": " # Italian Landscape · 逐图观察 ![[99-attachments/references-r4/watercolor2/159769.jpg]] ## OBSERVED - 意大利山峦/河谷/树；蓝/黄/褐。 - 蓝/黄/褐；空气透视。 - 水彩，湿画/淡彩。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 意大利山峦/河谷/树；蓝/黄/褐。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.watercolor2.159769.five]] ## 关联 - [[ref.r4.watercolor2.159769]] "
    },
    {
     "id": "analysis.r4.watercolor2.119728",
@@ -8860,7 +9372,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Descent into the Plain of Granada · 测量 ![[99-attachments/references-r4/watercolor2/119728.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：1237 × 893 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/1940.563 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.watercolor2.119728]] "
+    "text": " # Descent into the Plain of Granada · 逐图观察 ![[99-attachments/references-r4/watercolor2/119728.jpg]] ## OBSERVED - 从高处下望格拉纳达平原/山/城；暖褐/蓝。 - 褐/蓝/黄；空气透视。 - 水彩，细笔/淡彩。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 从高处下望格拉纳达平原/山/城；暖褐/蓝。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.watercolor2.119728.five]] ## 关联 - [[ref.r4.watercolor2.119728]] "
    },
    {
     "id": "analysis.watercolor.110565",
@@ -8905,7 +9417,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Footpath in the Woods · 测量 ![[99-attachments/references-r4/watercolor2/447789.jpg]] > 只有测量，尚未 OBSERVED。不得当作视觉证据。 ## MEASURED - 尺寸：595 × 900 px - 许可：CC0-1.0 (Cleveland Museum of Art Open Access) - 来源：https://clevelandart.org/art/2021.165 ## OBSERVED（待填） ## 关联 - 参考图：[[ref.r4.watercolor2.447789]] "
+    "text": " # Footpath in the Woods · 逐图观察 ![[99-attachments/references-r4/watercolor2/447789.jpg]] ## OBSERVED - 林间小路/树/淡色；笔触轻。 - 淡绿/蓝/灰；低饱和。 - 水彩，淡彩/留白。 - **不确定**：制作细节/年代/后期修复。 ## INFERRED 可能为该媒介的典型处理；不做制作流程断言。 ## INTERPRETED 林间小路/树/淡色；笔触轻。 的视觉关系承担主要叙事；色彩/光决定情绪。 ## DESIGNED - 五类提示词：[[prompt.r4.watercolor2.447789.five]] ## 关联 - [[ref.r4.watercolor2.447789]] "
    },
    {
     "id": "analysis.r4.watercolor2.150174",
