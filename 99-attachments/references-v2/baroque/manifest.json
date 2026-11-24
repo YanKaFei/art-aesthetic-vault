@@ -1,0 +1,458 @@
+[
+ {
+  "object_id": 148758,
+  "accession_number": "1976.2",
+  "title": "The Crucifixion of Saint Andrew",
+  "artist": "Caravaggio (Italian, 1571–1610)",
+  "date": "1606–7",
+  "type": "Painting",
+  "technique": "oil on canvas",
+  "department": "European Painting and Sculpture",
+  "culture": [
+   "Italy, Naples"
+  ],
+  "credit_line": "Leonard C. Hanna Jr. Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1976.2",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1976.2/1976.2_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/baroque/148758.jpg",
+  "sha256": "7e9481e7e2710076b8460aeb0811ceba127f737eff63f4335dfcb2bd16d16199",
+  "width": 678,
+  "height": 900,
+  "aspect": 0.753,
+  "mean_luma": 42.4,
+  "rms_contrast": 37.5,
+  "mean_saturation": 0.607,
+  "shadow_pct": 79.6,
+  "mid_pct": 20.3,
+  "highlight_pct": 0.1,
+  "palette": [
+   [
+    "#21140B",
+    24.0
+   ],
+   [
+    "#120A05",
+    22.3
+   ],
+   [
+    "#271E15",
+    16.2
+   ],
+   [
+    "#3A2314",
+    13.5
+   ],
+   [
+    "#977858",
+    12.1
+   ],
+   [
+    "#603F25",
+    11.9
+   ]
+  ]
+ },
+ {
+  "object_id": 111691,
+  "accession_number": "1930.22",
+  "title": "Interior of a Synagogue",
+  "artist": "Alessandro Magnasco (Italian, 1667–1749)",
+  "date": "c. 1725–35",
+  "type": "Painting",
+  "technique": "oil on canvas",
+  "department": "European Painting and Sculpture",
+  "culture": [
+   "Italy"
+  ],
+  "credit_line": "Purchase from the J. H. Wade Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1930.22",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1930.22/1930.22_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/baroque/111691.jpg",
+  "sha256": "654dd559f5ef43360c89f8f4bacaa67cd1ca20ff5a4e3e9e0bfa7bc293875b2f",
+  "width": 750,
+  "height": 613,
+  "aspect": 1.223,
+  "mean_luma": 64.3,
+  "rms_contrast": 19.0,
+  "mean_saturation": 0.181,
+  "shadow_pct": 58.7,
+  "mid_pct": 41.3,
+  "highlight_pct": 0.0,
+  "palette": [
+   [
+    "#2F2C28",
+    19.7
+   ],
+   [
+    "#48413A",
+    19.1
+   ],
+   [
+    "#3E3730",
+    16.8
+   ],
+   [
+    "#36322D",
+    16.4
+   ],
+   [
+    "#585047",
+    16.4
+   ],
+   [
+    "#6A6458",
+    11.5
+   ]
+  ]
+ },
+ {
+  "object_id": 117032,
+  "accession_number": "1937.577",
+  "title": "The Sacrifice of Isaac",
+  "artist": "Andrea del Sarto (Italian, 1486–1530)",
+  "date": "c. 1527",
+  "type": "Painting",
+  "technique": "oil on wood",
+  "department": "European Painting and Sculpture",
+  "culture": [
+   "Italy, Florence"
+  ],
+  "credit_line": "Delia E. Holden and L. E. Holden Funds",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1937.577",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1937.577/1937.577_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/baroque/117032.jpg",
+  "sha256": "0761a2b91cf2989818ae6328893d19fdc38c5b45801eba264b9e4a12b256a49d",
+  "width": 697,
+  "height": 900,
+  "aspect": 0.774,
+  "mean_luma": 76.3,
+  "rms_contrast": 27.6,
+  "mean_saturation": 0.492,
+  "shadow_pct": 37.9,
+  "mid_pct": 62.1,
+  "highlight_pct": 0.0,
+  "palette": [
+   [
+    "#513A22",
+    22.3
+   ],
+   [
+    "#625035",
+    21.4
+   ],
+   [
+    "#3A2C1C",
+    18.9
+   ],
+   [
+    "#706348",
+    15.1
+   ],
+   [
+    "#927C5E",
+    12.0
+   ],
+   [
+    "#68381F",
+    10.3
+   ]
+  ]
+ },
+ {
+  "object_id": 149107,
+  "accession_number": "1977.37.3",
+  "title": "Scenes of Witchcraft: Evening",
+  "artist": "Salvator Rosa (Italian, 1615–1673)",
+  "date": "c. 1645–49",
+  "type": "Painting",
+  "technique": "oil on canvas",
+  "department": "European Painting and Sculpture",
+  "culture": [
+   "Italy"
+  ],
+  "credit_line": "Purchase from the J. H. Wade Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1977.37.3",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1977.37.3/1977.37.3_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/baroque/149107.jpg",
+  "sha256": "6fac3656c9a87a31c5426f54b2f34550f26378446463d062b6f4a833572abe08",
+  "width": 900,
+  "height": 896,
+  "aspect": 1.004,
+  "mean_luma": 15.3,
+  "rms_contrast": 16.8,
+  "mean_saturation": 0.359,
+  "shadow_pct": 98.0,
+  "mid_pct": 2.0,
+  "highlight_pct": 0.0,
+  "palette": [
+   [
+    "#180F0D",
+    42.3
+   ],
+   [
+    "#000000",
+    28.6
+   ],
+   [
+    "#2E1D16",
+    14.0
+   ],
+   [
+    "#100A08",
+    13.8
+   ],
+   [
+    "#000100",
+    0.9
+   ],
+   [
+    "#000001",
+    0.3
+   ]
+  ]
+ },
+ {
+  "object_id": 150389,
+  "accession_number": "1981.18",
+  "title": "The Holy Family on the Steps",
+  "artist": "Nicolas Poussin (French, 1594–1665)",
+  "date": "1648",
+  "type": "Painting",
+  "technique": "oil on canvas",
+  "department": "European Painting and Sculpture",
+  "culture": [
+   "France"
+  ],
+  "credit_line": "Leonard C. Hanna Jr. Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1981.18",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1981.18/1981.18_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/baroque/150389.jpg",
+  "sha256": "75a2c31787736732fcd066c1799b74e139434b89ce331a72a395fef5c3d625ff",
+  "width": 1263,
+  "height": 867,
+  "aspect": 1.457,
+  "mean_luma": 65.4,
+  "rms_contrast": 29.3,
+  "mean_saturation": 0.322,
+  "shadow_pct": 58.2,
+  "mid_pct": 41.7,
+  "highlight_pct": 0.0,
+  "palette": [
+   [
+    "#423328",
+    21.0
+   ],
+   [
+    "#27211F",
+    20.0
+   ],
+   [
+    "#50453C",
+    16.4
+   ],
+   [
+    "#565B63",
+    16.1
+   ],
+   [
+    "#382C23",
+    15.8
+   ],
+   [
+    "#7D766E",
+    10.7
+   ]
+  ]
+ },
+ {
+  "object_id": 135661,
+  "accession_number": "1959.190",
+  "title": "Diana and Her Nymphs Departing for the Hunt",
+  "artist": "Peter Paul Rubens (Flemish, 1577–1640)",
+  "date": "c. 1615",
+  "type": "Painting",
+  "technique": "oil on canvas",
+  "department": "European Painting and Sculpture",
+  "culture": [
+   "Flanders"
+  ],
+  "credit_line": "Leonard C. Hanna Jr. Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1959.190",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1959.190/1959.190_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/baroque/135661.jpg",
+  "sha256": "ffd8d51f4cec68c41895bc26ff181bf57da6e3381c1525937c498919bb7c3444",
+  "width": 751,
+  "height": 900,
+  "aspect": 0.834,
+  "mean_luma": 107.8,
+  "rms_contrast": 54.7,
+  "mean_saturation": 0.351,
+  "shadow_pct": 30.2,
+  "mid_pct": 64.3,
+  "highlight_pct": 5.5,
+  "palette": [
+   [
+    "#382A21",
+    23.4
+   ],
+   [
+    "#967C6A",
+    18.7
+   ],
+   [
+    "#725139",
+    16.3
+   ],
+   [
+    "#B6A8A2",
+    15.6
+   ],
+   [
+    "#653524",
+    13.4
+   ],
+   [
+    "#CABFB9",
+    12.6
+   ]
+  ]
+ },
+ {
+  "object_id": 128842,
+  "accession_number": "1951.454",
+  "title": "Saint Peter Repentant",
+  "artist": "Georges de La Tour (French, 1593–1652)",
+  "date": "1645",
+  "type": "Painting",
+  "technique": "oil on canvas",
+  "department": "European Painting and Sculpture",
+  "culture": [
+   "France"
+  ],
+  "credit_line": "Gift of the Hanna Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1951.454",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1951.454/1951.454_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/baroque/128842.jpg",
+  "sha256": "68de76204b367e385099d56144c012c68c17feaf11e32639521c8ff51ac248a8",
+  "width": 727,
+  "height": 893,
+  "aspect": 0.814,
+  "mean_luma": 38.4,
+  "rms_contrast": 20.5,
+  "mean_saturation": 0.194,
+  "shadow_pct": 90.3,
+  "mid_pct": 9.5,
+  "highlight_pct": 0.1,
+  "palette": [
+   [
+    "#272520",
+    24.1
+   ],
+   [
+    "#151615",
+    16.9
+   ],
+   [
+    "#1E1D1A",
+    16.8
+   ],
+   [
+    "#191917",
+    16.3
+   ],
+   [
+    "#382E27",
+    15.7
+   ],
+   [
+    "#654B39",
+    10.1
+   ]
+  ]
+ },
+ {
+  "object_id": 131819,
+  "accession_number": "1954.392",
+  "title": "A Genoese Lady with Her Child",
+  "artist": "Anthony van Dyck (Flemish, 1599–1641)",
+  "date": "c. 1623–25",
+  "type": "Painting",
+  "technique": "oil on canvas",
+  "department": "European Painting and Sculpture",
+  "culture": [
+   "Flanders"
+  ],
+  "credit_line": "Gift of the Hanna Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1954.392",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1954.392/1954.392_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/baroque/131819.jpg",
+  "sha256": "7cfec7d7ea3c9046ea29754bcc22267b63b9ab72dff2532e3429e3858e51da4f",
+  "width": 595,
+  "height": 893,
+  "aspect": 0.666,
+  "mean_luma": 60.1,
+  "rms_contrast": 22.9,
+  "mean_saturation": 0.388,
+  "shadow_pct": 70.6,
+  "mid_pct": 29.3,
+  "highlight_pct": 0.1,
+  "palette": [
+   [
+    "#2C2721",
+    28.8
+   ],
+   [
+    "#633429",
+    17.7
+   ],
+   [
+    "#4B2922",
+    14.9
+   ],
+   [
+    "#3F352A",
+    14.7
+   ],
+   [
+    "#746956",
+    12.7
+   ],
+   [
+    "#604E3D",
+    11.3
+   ]
+  ]
+ }
+]

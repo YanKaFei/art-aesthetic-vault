@@ -1,0 +1,458 @@
+[
+ {
+  "object_id": 143462,
+  "accession_number": "1967.36",
+  "title": "Ink Flowers",
+  "artist": "Zhao Zhong (Chinese, second half of the 1300s)",
+  "date": "1361",
+  "type": "Painting",
+  "technique": "Handscroll; ink on paper",
+  "department": "Chinese Art",
+  "culture": [
+   "China, Yuan dynasty (1271–1368)"
+  ],
+  "credit_line": "John L. Severance Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1967.36",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1967.36/1967.36_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/ink-wash/143462.jpg",
+  "sha256": "a7ae0ea1a64dbb7678354684e33a42c669f590dd2e32e3ec996efdeb599ea512",
+  "width": 1263,
+  "height": 268,
+  "aspect": 4.713,
+  "mean_luma": 196.2,
+  "rms_contrast": 16.5,
+  "mean_saturation": 0.181,
+  "shadow_pct": 0.0,
+  "mid_pct": 42.3,
+  "highlight_pct": 57.7,
+  "palette": [
+   [
+    "#D5C4AC",
+    26.9
+   ],
+   [
+    "#C2AE92",
+    17.9
+   ],
+   [
+    "#CAB99F",
+    16.6
+   ],
+   [
+    "#E3E2D7",
+    15.9
+   ],
+   [
+    "#CFBDA4",
+    14.1
+   ],
+   [
+    "#D9D0BE",
+    8.6
+   ]
+  ]
+ },
+ {
+  "object_id": 145430,
+  "accession_number": "1970.80",
+  "title": "Ink Plum",
+  "artist": "Peng Xu (Chinese, active 1488–1521)",
+  "date": "late 1400s–early 1500s",
+  "type": "Painting",
+  "technique": "hanging scroll, ink on silk",
+  "department": "Chinese Art",
+  "culture": [
+   "China, Ming dynasty (1368–1644)"
+  ],
+  "credit_line": "John L. Severance Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1970.80",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1970.80/1970.80_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/ink-wash/145430.jpg",
+  "sha256": "7f0f8b9258f0481df9fb24cc7de004c26ad749bd57275119e1650f68c89f4a77",
+  "width": 467,
+  "height": 893,
+  "aspect": 0.523,
+  "mean_luma": 138.5,
+  "rms_contrast": 21.7,
+  "mean_saturation": 0.407,
+  "shadow_pct": 1.7,
+  "mid_pct": 95.6,
+  "highlight_pct": 2.7,
+  "palette": [
+   [
+    "#9D8358",
+    33.2
+   ],
+   [
+    "#A78C62",
+    20.8
+   ],
+   [
+    "#AD9267",
+    20.1
+   ],
+   [
+    "#826F4C",
+    13.6
+   ],
+   [
+    "#C4A87A",
+    8.0
+   ],
+   [
+    "#9E8B66",
+    4.5
+   ]
+  ]
+ },
+ {
+  "object_id": 329340,
+  "accession_number": "2019.11",
+  "title": "Nudes in a Landscape (possibly Diana and Callisto)",
+  "artist": "Cornelis van Poelenburch (Dutch, 1594/95–1667)",
+  "date": "c. 1642–67",
+  "type": "Drawing",
+  "technique": "black ink wash over graphite, and red chalk on cream antique laid paper",
+  "department": "Drawings",
+  "culture": [
+   "Netherlands"
+  ],
+  "credit_line": "John L. Severance Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/2019.11",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2019.11/2019.11_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/ink-wash/329340.jpg",
+  "sha256": "58b8b55338034b23c46be2078b0cabc853c35e893b28c9cbeaf02dc6f57987e5",
+  "width": 900,
+  "height": 710,
+  "aspect": 1.268,
+  "mean_luma": 190.3,
+  "rms_contrast": 25.2,
+  "mean_saturation": 0.139,
+  "shadow_pct": 0.0,
+  "mid_pct": 49.8,
+  "highlight_pct": 50.2,
+  "palette": [
+   [
+    "#E1D3C4",
+    23.0
+   ],
+   [
+    "#AC998E",
+    19.6
+   ],
+   [
+    "#BCAFA3",
+    16.4
+   ],
+   [
+    "#CAB8A9",
+    16.1
+   ],
+   [
+    "#D6C7B8",
+    15.8
+   ],
+   [
+    "#E8E1D6",
+    9.2
+   ]
+  ]
+ },
+ {
+  "object_id": 126219,
+  "accession_number": "1948.440",
+  "title": "Salome with the Head of St. John the Baptist",
+  "artist": "Albrecht Altdorfer (German, c. 1480–1538)",
+  "date": "c. 1517",
+  "type": "Drawing",
+  "technique": "pen and brown ink and brush and brown wash and white gouache; framing lines in pen and black ink",
+  "department": "Drawings",
+  "culture": [
+   "Germany"
+  ],
+  "credit_line": "John L. Severance Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1948.440",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1948.440/1948.440_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/ink-wash/126219.jpg",
+  "sha256": "62c4ace3a2a657ea105c0b7951dc156b03cf0a2df37789ed4ec87e14e0ac1239",
+  "width": 571,
+  "height": 900,
+  "aspect": 0.634,
+  "mean_luma": 95.1,
+  "rms_contrast": 30.7,
+  "mean_saturation": 0.32,
+  "shadow_pct": 5.7,
+  "mid_pct": 90.5,
+  "highlight_pct": 3.8,
+  "palette": [
+   [
+    "#6A5343",
+    32.0
+   ],
+   [
+    "#776150",
+    18.5
+   ],
+   [
+    "#544439",
+    16.4
+   ],
+   [
+    "#735A47",
+    14.7
+   ],
+   [
+    "#6D5848",
+    10.8
+   ],
+   [
+    "#A59589",
+    7.5
+   ]
+  ]
+ },
+ {
+  "object_id": 107189,
+  "accession_number": "1925.1188",
+  "title": "Venus and Cupid in a Chariot",
+  "artist": "Guercino (Italian, 1591–1666)",
+  "date": "1615–17",
+  "type": "Drawing",
+  "technique": "Pen and brown ink and brush and brown wash over red chalk",
+  "department": "Drawings",
+  "culture": [
+   "Italy, Bologna"
+  ],
+  "credit_line": "Dudley P. Allen Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1925.1188",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1925.1188/1925.1188_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/ink-wash/107189.jpg",
+  "sha256": "32c937980fea21daa94d0c4d22774e28d7e597e0e101008ec1addd43e89b6fee",
+  "width": 1263,
+  "height": 827,
+  "aspect": 1.527,
+  "mean_luma": 182.6,
+  "rms_contrast": 22.9,
+  "mean_saturation": 0.22,
+  "shadow_pct": 0.0,
+  "mid_pct": 53.8,
+  "highlight_pct": 46.2,
+  "palette": [
+   [
+    "#C7B49B",
+    23.2
+   ],
+   [
+    "#D2C6B2",
+    21.5
+   ],
+   [
+    "#AF9173",
+    20.5
+   ],
+   [
+    "#CCBFAB",
+    15.4
+   ],
+   [
+    "#D1C2AC",
+    12.4
+   ],
+   [
+    "#D8CFBB",
+    7.0
+   ]
+  ]
+ },
+ {
+  "object_id": 141931,
+  "accession_number": "1965.470",
+  "title": "Arm of Eve",
+  "artist": "Albrecht Dürer (German, 1471–1528)",
+  "date": "1507",
+  "type": "Drawing",
+  "technique": "point of brush and gray and black wash, brush and gray and black wash, heightened with white gouache",
+  "department": "Drawings",
+  "culture": [
+   "Germany, Nuremberg"
+  ],
+  "credit_line": "Gift of Alan Kennedy",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1965.470",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1965.470/1965.470_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/ink-wash/141931.jpg",
+  "sha256": "93e21c2c808abd8b456c283f9bde68cc694d174e355ba4365473f2c769067d85",
+  "width": 720,
+  "height": 900,
+  "aspect": 0.8,
+  "mean_luma": 169.9,
+  "rms_contrast": 26.7,
+  "mean_saturation": 0.052,
+  "shadow_pct": 0.0,
+  "mid_pct": 89.9,
+  "highlight_pct": 10.1,
+  "palette": [
+   [
+    "#9BA49E",
+    29.3
+   ],
+   [
+    "#A4AEAA",
+    17.1
+   ],
+   [
+    "#9EA8A4",
+    15.4
+   ],
+   [
+    "#8F958E",
+    14.4
+   ],
+   [
+    "#A1AAA4",
+    14.1
+   ],
+   [
+    "#DFE1DF",
+    9.7
+   ]
+  ]
+ },
+ {
+  "object_id": 153723,
+  "accession_number": "1987.31",
+  "title": "Three Studies of a Woman Wearing an Elaborate Headdress",
+  "artist": "Anonymous",
+  "date": "c. 1500",
+  "type": "Drawing",
+  "technique": "Pen and brown ink; retouched with brush and brown wash, lead white (partially oxidized)",
+  "department": "Drawings",
+  "culture": [
+   "Netherlands(?), 16th century"
+  ],
+  "credit_line": "John L. Severance Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1987.31",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1987.31/1987.31_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/ink-wash/153723.jpg",
+  "sha256": "fa7ae5508bf429e95684a09866f388ab364eca7ed553482a569a7fe638e83516",
+  "width": 878,
+  "height": 893,
+  "aspect": 0.983,
+  "mean_luma": 198.5,
+  "rms_contrast": 24.2,
+  "mean_saturation": 0.2,
+  "shadow_pct": 0.0,
+  "mid_pct": 24.1,
+  "highlight_pct": 75.9,
+  "palette": [
+   [
+    "#D5C5AB",
+    26.0
+   ],
+   [
+    "#DED4C0",
+    20.8
+   ],
+   [
+    "#D8CDB6",
+    17.1
+   ],
+   [
+    "#BCA17C",
+    16.9
+   ],
+   [
+    "#DCD0B9",
+    12.3
+   ],
+   [
+    "#E7E1CF",
+    7.0
+   ]
+  ]
+ },
+ {
+  "object_id": 144216,
+  "accession_number": "1968.66",
+  "title": "Madonna Nursing the Christ Child",
+  "artist": "Bartolomé Esteban Murillo (Spanish, 1617–1682)",
+  "date": "c. 1670–72",
+  "type": "Drawing",
+  "technique": "pen and brown ink and brush and brown wash over red and black chalk, with traces of white; framing lines in pen and brown ink",
+  "department": "Drawings",
+  "culture": [
+   "Spain"
+  ],
+  "credit_line": "Mr. and Mrs. Charles G. Prasse Collection",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1968.66",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1968.66/1968.66_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/ink-wash/144216.jpg",
+  "sha256": "b0ea22fe28aa88814e80fe28441a57a97c880b41b26dfe7479f1ba23e4699038",
+  "width": 648,
+  "height": 893,
+  "aspect": 0.726,
+  "mean_luma": 165.3,
+  "rms_contrast": 37.2,
+  "mean_saturation": 0.344,
+  "shadow_pct": 0.4,
+  "mid_pct": 76.0,
+  "highlight_pct": 23.6,
+  "palette": [
+   [
+    "#C8B18B",
+    19.8
+   ],
+   [
+    "#8F6E46",
+    18.8
+   ],
+   [
+    "#B3966E",
+    17.3
+   ],
+   [
+    "#D3C5A8",
+    17.1
+   ],
+   [
+    "#BF9E70",
+    16.0
+   ],
+   [
+    "#E3DBC3",
+    11.0
+   ]
+  ]
+ }
+]

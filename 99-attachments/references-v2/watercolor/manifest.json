@@ -1,0 +1,458 @@
+[
+ {
+  "object_id": 172894,
+  "accession_number": "1923.2490",
+  "title": "Amaryllis",
+  "artist": "Charles Demuth (American, 1883–1935)",
+  "date": "c. 1923",
+  "type": "Drawing",
+  "technique": "watercolor over graphite",
+  "department": "Drawings",
+  "culture": [
+   "America"
+  ],
+  "credit_line": "Hinman B. Hurlbut Collection",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1923.2490",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1923.2490/1923.2490_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/watercolor/172894.jpg",
+  "sha256": "13b562b63f802079d613ba88ae1e2689dde82eb28d2ddccd55f0162869e7e63d",
+  "width": 606,
+  "height": 893,
+  "aspect": 0.679,
+  "mean_luma": 187.8,
+  "rms_contrast": 36.6,
+  "mean_saturation": 0.291,
+  "shadow_pct": 0.0,
+  "mid_pct": 38.1,
+  "highlight_pct": 61.9,
+  "palette": [
+   [
+    "#F0D4B7",
+    21.5
+   ],
+   [
+    "#AA7C63",
+    21.1
+   ],
+   [
+    "#EBCDAE",
+    20.9
+   ],
+   [
+    "#CAAB8B",
+    14.1
+   ],
+   [
+    "#E5BF9E",
+    13.1
+   ],
+   [
+    "#F3DEC8",
+    9.4
+   ]
+  ]
+ },
+ {
+  "object_id": 110565,
+  "accession_number": "1929.13",
+  "title": "Fighting Horses",
+  "artist": "Théodore Géricault (French, 1791–1824)",
+  "date": "c. 1820",
+  "type": "Drawing",
+  "technique": "watercolor over graphite",
+  "department": "Drawings",
+  "culture": [
+   "France"
+  ],
+  "credit_line": "Charles W. Harkness Endowment Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1929.13",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1929.13/1929.13_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/watercolor/110565.jpg",
+  "sha256": "b4b9bcd74150dac299500a5aaa2af3d0dad143fd250f4f60d9e30d679faffe9f",
+  "width": 1212,
+  "height": 893,
+  "aspect": 1.357,
+  "mean_luma": 105.3,
+  "rms_contrast": 41.0,
+  "mean_saturation": 0.266,
+  "shadow_pct": 14.4,
+  "mid_pct": 83.2,
+  "highlight_pct": 2.4,
+  "palette": [
+   [
+    "#473A33",
+    19.7
+   ],
+   [
+    "#7E6C57",
+    19.3
+   ],
+   [
+    "#6B5241",
+    17.0
+   ],
+   [
+    "#584D42",
+    16.7
+   ],
+   [
+    "#A0927E",
+    15.0
+   ],
+   [
+    "#C0B4A3",
+    12.2
+   ]
+  ]
+ },
+ {
+  "object_id": 173965,
+  "accession_number": "1930.851",
+  "title": "Lighthouse Village (also known as Cape Elizabeth)",
+  "artist": "Edward Hopper (American, 1882–1967)",
+  "date": "1929",
+  "type": "Drawing",
+  "technique": "Watercolor with graphite and scraping on paper",
+  "department": "Drawings",
+  "culture": [
+   "America"
+  ],
+  "credit_line": "Hinman B. Hurlbut Collection",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1930.851",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1930.851/1930.851_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/watercolor/173965.jpg",
+  "sha256": "0d0667267136619ea32fa61e62dcb28bf8fb694c4ed4c7d6ba3944e887695c51",
+  "width": 900,
+  "height": 582,
+  "aspect": 1.546,
+  "mean_luma": 164.3,
+  "rms_contrast": 52.3,
+  "mean_saturation": 0.21,
+  "shadow_pct": 7.3,
+  "mid_pct": 47.3,
+  "highlight_pct": 45.4,
+  "palette": [
+   [
+    "#D6D0BD",
+    23.1
+   ],
+   [
+    "#CAC5B3",
+    22.0
+   ],
+   [
+    "#50584D",
+    19.4
+   ],
+   [
+    "#A09970",
+    17.3
+   ],
+   [
+    "#BDA471",
+    10.2
+   ],
+   [
+    "#E7DBC8",
+    7.9
+   ]
+  ]
+ },
+ {
+  "object_id": 131337,
+  "accession_number": "1954.128",
+  "title": "Boy with Anchor",
+  "artist": "Winslow Homer (American, 1836–1910)",
+  "date": "1873",
+  "type": "Drawing",
+  "technique": "Watercolor and graphite on paper",
+  "department": "Drawings",
+  "culture": [
+   "America"
+  ],
+  "credit_line": "Norman O. Stone and Ella A. Stone Memorial Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1954.128",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1954.128/1954.128_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/watercolor/131337.jpg",
+  "sha256": "058e92f626510d42ecaea4ab2bf4868fe08f568cf3df9fa1f416297fe6318067",
+  "width": 900,
+  "height": 511,
+  "aspect": 1.761,
+  "mean_luma": 156.5,
+  "rms_contrast": 40.5,
+  "mean_saturation": 0.184,
+  "shadow_pct": 1.2,
+  "mid_pct": 80.2,
+  "highlight_pct": 18.6,
+  "palette": [
+   [
+    "#8692AD",
+    22.4
+   ],
+   [
+    "#CABDAB",
+    22.1
+   ],
+   [
+    "#716462",
+    20.3
+   ],
+   [
+    "#9E9492",
+    15.0
+   ],
+   [
+    "#ADA8A8",
+    12.2
+   ],
+   [
+    "#E2D9CD",
+    7.9
+   ]
+  ]
+ },
+ {
+  "object_id": 131338,
+  "accession_number": "1954.129",
+  "title": "Flüelen, from the Lake of Lucerne",
+  "artist": "Joseph Mallord William Turner (British, 1775–1851)",
+  "date": "1845",
+  "type": "Drawing",
+  "technique": "watercolor with gouache and scratch-away",
+  "department": "Drawings",
+  "culture": [
+   "England, 19th century"
+  ],
+  "credit_line": "Mr. and Mrs. William H. Marlatt Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1954.129",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1954.129/1954.129_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/watercolor/131338.jpg",
+  "sha256": "576f129194bba53ad9830ed6db4841791767b212591718f14fbd99678bb3825f",
+  "width": 1263,
+  "height": 772,
+  "aspect": 1.636,
+  "mean_luma": 171.0,
+  "rms_contrast": 36.8,
+  "mean_saturation": 0.323,
+  "shadow_pct": 0.0,
+  "mid_pct": 70.1,
+  "highlight_pct": 29.9,
+  "palette": [
+   [
+    "#CDB58F",
+    22.6
+   ],
+   [
+    "#967753",
+    20.8
+   ],
+   [
+    "#E2CDA6",
+    15.9
+   ],
+   [
+    "#A69781",
+    15.9
+   ],
+   [
+    "#BF9D6A",
+    13.7
+   ],
+   [
+    "#F4E5C2",
+    11.1
+   ]
+  ]
+ },
+ {
+  "object_id": 173962,
+  "accession_number": "1930.849",
+  "title": "The Sun Through the Trees",
+  "artist": "Charles Burchfield (American, 1893–1967)",
+  "date": "June 30, 1917",
+  "type": "Drawing",
+  "technique": "Watercolor and opaque watercolor",
+  "department": "Drawings",
+  "culture": [
+   "America"
+  ],
+  "credit_line": "Hinman B. Hurlbut Collection",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1930.849",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1930.849/1930.849_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/watercolor/173962.jpg",
+  "sha256": "955395e0ebbb38f428edb19e3f8e89c2ffb840152986f6e736aa3dda6a18f701",
+  "width": 730,
+  "height": 900,
+  "aspect": 0.811,
+  "mean_luma": 181.6,
+  "rms_contrast": 52.7,
+  "mean_saturation": 0.209,
+  "shadow_pct": 6.7,
+  "mid_pct": 39.0,
+  "highlight_pct": 54.3,
+  "palette": [
+   [
+    "#D5D0AC",
+    25.3
+   ],
+   [
+    "#6C6A51",
+    16.7
+   ],
+   [
+    "#C6B97F",
+    16.1
+   ],
+   [
+    "#E9E0C3",
+    15.2
+   ],
+   [
+    "#B4B38E",
+    13.8
+   ],
+   [
+    "#F0EDDA",
+    13.0
+   ]
+  ]
+ },
+ {
+  "object_id": 159770,
+  "accession_number": "1997.138",
+  "title": "The Valley of the Tyne, My Native Country near Henshaw",
+  "artist": "John Martin (British, 1789–1854)",
+  "date": "1842",
+  "type": "Drawing",
+  "technique": "watercolor, gouache and gum arabic with graphite underdrawing, sanding, and scraping",
+  "department": "Drawings",
+  "culture": [
+   "England, 19th century"
+  ],
+  "credit_line": "Leonard C. Hanna Jr. Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1997.138",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1997.138/1997.138_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/watercolor/159770.jpg",
+  "sha256": "543aaefd72e1be7e80d75f2bb9521881cf9001c98a3b3e4d407e7d8f9ffceb23",
+  "width": 900,
+  "height": 434,
+  "aspect": 2.074,
+  "mean_luma": 121.8,
+  "rms_contrast": 47.0,
+  "mean_saturation": 0.307,
+  "shadow_pct": 16.4,
+  "mid_pct": 83.6,
+  "highlight_pct": 0.0,
+  "palette": [
+   [
+    "#46341F",
+    22.7
+   ],
+   [
+    "#817563",
+    19.2
+   ],
+   [
+    "#9E8D76",
+    16.5
+   ],
+   [
+    "#BAB09E",
+    15.1
+   ],
+   [
+    "#B9AE9C",
+    14.8
+   ],
+   [
+    "#70624C",
+    11.6
+   ]
+  ]
+ },
+ {
+  "object_id": 124733,
+  "accession_number": "1946.217",
+  "title": "Dead Blue Roller",
+  "artist": "Hans Hoffmann (German, 1545/50–1591/92)",
+  "date": "1583",
+  "type": "Drawing",
+  "technique": "watercolor and gouache with touches of gold",
+  "department": "Drawings",
+  "culture": [
+   "Germany"
+  ],
+  "credit_line": "Dudley P. Allen Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1946.217",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1946.217/1946.217_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/watercolor/124733.jpg",
+  "sha256": "111af17a56b63bcc2b463133840b080b08231976ccf38933f71869a9536ed80e",
+  "width": 530,
+  "height": 893,
+  "aspect": 0.594,
+  "mean_luma": 183.7,
+  "rms_contrast": 50.7,
+  "mean_saturation": 0.155,
+  "shadow_pct": 3.1,
+  "mid_pct": 24.2,
+  "highlight_pct": 72.6,
+  "palette": [
+   [
+    "#DED1C1",
+    23.3
+   ],
+   [
+    "#665F58",
+    21.2
+   ],
+   [
+    "#DCCFBE",
+    19.4
+   ],
+   [
+    "#DACCB9",
+    18.1
+   ],
+   [
+    "#EADECC",
+    10.8
+   ],
+   [
+    "#C2B9A8",
+    7.1
+   ]
+  ]
+ }
+]

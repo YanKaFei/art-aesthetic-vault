@@ -1,0 +1,230 @@
+[
+ {
+  "object_id": 168322,
+  "accession_number": "2010.154",
+  "title": "Icon of the Mother of God and Infant Christ (Virgin Eleousa)",
+  "artist": "Angelos Akotantos (Cretan, died 1450)",
+  "date": "c. 1425–50",
+  "type": "Painting",
+  "technique": "tempera and gold on wood",
+  "department": "Medieval Art",
+  "culture": [
+   "Republic of Venice, Kingdom of Candia, Candia (Heraklion, Crete, Greece) or Byzantine Empire, Constantinople (Istanbul, Turkey)"
+  ],
+  "credit_line": "Leonard C. Hanna Jr. Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/2010.154",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2010.154/2010.154_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/byzantine/168322.jpg",
+  "sha256": "37ecde8d3823c7448422d17a89aa2ef8a3a70d1a40361450687495f469b1e72c",
+  "width": 659,
+  "height": 900,
+  "aspect": 0.732,
+  "mean_luma": 89.2,
+  "rms_contrast": 42.6,
+  "mean_saturation": 0.544,
+  "shadow_pct": 35.0,
+  "mid_pct": 62.5,
+  "highlight_pct": 2.5,
+  "palette": [
+   [
+    "#3E2219",
+    21.8
+   ],
+   [
+    "#9B794E",
+    20.1
+   ],
+   [
+    "#7C4922",
+    17.8
+   ],
+   [
+    "#866441",
+    17.2
+   ],
+   [
+    "#5B2A1B",
+    14.6
+   ],
+   [
+    "#B4A081",
+    8.6
+   ]
+  ]
+ },
+ {
+  "object_id": 283088,
+  "accession_number": "2016.32",
+  "title": "Icon of the New Testament Trinity",
+  "artist": null,
+  "date": "c. 1450",
+  "type": "Painting",
+  "technique": "Tempera and gold on wood panel (poplar)",
+  "department": "Medieval Art",
+  "culture": [
+   "Byzantium, Constantinople"
+  ],
+  "credit_line": "Severance and Greta Millikin Trust",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/2016.32",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2016.32/2016.32_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/byzantine/283088.jpg",
+  "sha256": "04a855d39518cb39e3bed0f1141ce6694de1c6aab8f01152a014cfe30f83935c",
+  "width": 900,
+  "height": 527,
+  "aspect": 1.708,
+  "mean_luma": 90.9,
+  "rms_contrast": 39.6,
+  "mean_saturation": 0.475,
+  "shadow_pct": 25.8,
+  "mid_pct": 73.4,
+  "highlight_pct": 0.7,
+  "palette": [
+   [
+    "#6B5B42",
+    23.9
+   ],
+   [
+    "#5C4029",
+    19.3
+   ],
+   [
+    "#3C3021",
+    18.5
+   ],
+   [
+    "#7B4119",
+    13.4
+   ],
+   [
+    "#998055",
+    13.0
+   ],
+   [
+    "#C0A56D",
+    11.9
+   ]
+  ]
+ },
+ {
+  "object_id": 126030,
+  "accession_number": "1948.25",
+  "title": "Altar Front",
+  "artist": null,
+  "date": "c. 540–600",
+  "type": "Sculpture",
+  "technique": "marble",
+  "department": "Medieval Art",
+  "culture": [
+   "early Byzantium, Constantinople or Ravenna, Byzantine period, 6th century"
+  ],
+  "credit_line": "John L. Severance Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1948.25",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1948.25/1948.25_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/byzantine/126030.jpg",
+  "sha256": "45dcf5a87d785c4313c3cccb2605769962f7ce91150d3e62387deac88f7be9df",
+  "width": 1263,
+  "height": 785,
+  "aspect": 1.609,
+  "mean_luma": 145.5,
+  "rms_contrast": 43.9,
+  "mean_saturation": 0.095,
+  "shadow_pct": 5.4,
+  "mid_pct": 78.7,
+  "highlight_pct": 15.8,
+  "palette": [
+   [
+    "#8B8B8B",
+    25.5
+   ],
+   [
+    "#B9B3A7",
+    19.4
+   ],
+   [
+    "#4C4840",
+    16.1
+   ],
+   [
+    "#D5CEC1",
+    15.2
+   ],
+   [
+    "#7F7B75",
+    13.1
+   ],
+   [
+    "#A59D8E",
+    10.6
+   ]
+  ]
+ },
+ {
+  "object_id": 128158,
+  "accession_number": "1951.152",
+  "title": "Mold for a Eulogia (Blessing) Bread",
+  "artist": null,
+  "date": "600s-900s",
+  "type": "Sculpture",
+  "technique": "wood",
+  "department": "Medieval Art",
+  "culture": [
+   "Byzantium, Palestine, Byzantine period, 7th-10th century"
+  ],
+  "credit_line": "Thirty-fifth anniversary gift of Mr. and Mrs. Paul Mallon",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1951.152",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1951.152/1951.152_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/byzantine/128158.jpg",
+  "sha256": "e5a144eeb46b308e4f282f9f3a11e6a69c1b0d594a0c05d6c52220c128709c4a",
+  "width": 984,
+  "height": 893,
+  "aspect": 1.102,
+  "mean_luma": 101.7,
+  "rms_contrast": 69.2,
+  "mean_saturation": 0.254,
+  "shadow_pct": 36.2,
+  "mid_pct": 51.3,
+  "highlight_pct": 12.4,
+  "palette": [
+   [
+    "#10100F",
+    26.1
+   ],
+   [
+    "#A17B58",
+    20.4
+   ],
+   [
+    "#C4AC92",
+    15.6
+   ],
+   [
+    "#734C32",
+    15.5
+   ],
+   [
+    "#E0D3C8",
+    11.6
+   ],
+   [
+    "#38312D",
+    10.7
+   ]
+  ]
+ }
+]

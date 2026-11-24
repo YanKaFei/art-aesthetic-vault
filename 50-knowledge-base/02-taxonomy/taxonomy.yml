@@ -1,0 +1,76 @@
+# Art Aesthetic Vault 2.0 · 受控词表（轻量）
+# 只定义本项目实际使用的类型与关系；不是全量 AAT/SKOS 导入。
+version: "2.0"
+updated: "2026-11-24"
+
+style_types:
+  historical_movement:
+    zh: 历史流派
+    definition: "有明确历史时期、地域与艺术史共识的运动/流派，如巴洛克、印象派。"
+  regional_tradition:
+    zh: 地区传统
+    definition: "以地域、民族、宗教或工艺传统延续的视觉体系，如浮世绘、唐卡、敦煌壁画。"
+  medium:
+    zh: 媒介
+    definition: "由材料与承载方式定义的视觉类别，如油画、水彩、水墨、版画、定格。"
+  technique:
+    zh: 技法
+    definition: "在某一媒介内部可独立命名的操作方式，如湿画法、干刷、罩染、三渲二。"
+  visual_language:
+    zh: 视觉语言
+    definition: "以形式规律（几何、色域、线条、空间）而非历史运动定义的视觉体系。"
+  cinematic_style:
+    zh: 影视视觉风格
+    definition: "以摄影、光影、色彩、美术、剪辑与空间组织定义的影视视觉方式，如黑色电影。"
+  descriptive_style:
+    zh: 描述性风格
+    definition: "当代创作/AI 生成中使用的描述性标签，不冒充历史流派，如赛博朋克、梦核、废土。"
+  composite_style:
+    zh: 复合风格
+    definition: "由两种以上风格/媒介/元素明确组合并标注配方的原创方案。"
+
+style_subtypes:
+  illustration: "插画/绘本/漫画类描述性风格"
+  photography: "摄影或摄影模拟"
+  animation: "动画/动态视觉"
+  design: "平面/产品/空间设计"
+  internet_aesthetic: "网络亚文化美学"
+  speculative: "推想/科幻/奇幻类描述性风格"
+  craft: "工艺/民间/材料传统"
+
+relation_types:
+  IS_A: "属于某一类别"
+  SUBSTYLE_OF: "是某一风格的子类型"
+  HAS_FEATURE: "具有某种视觉特征"
+  USES_MEDIUM: "使用某种媒介"
+  USES_TECHNIQUE: "使用某种技法"
+  EXEMPLIFIED_BY: "由某作品/图片示范"
+  ANALYZED_BY: "对应图像分析"
+  DESCRIBED_BY: "对应提示词卡"
+  SIMILAR_TO: "与某风格相似"
+  DIFFERS_FROM: "与某风格存在差异"
+  COMPATIBLE_WITH: "可以组合"
+  CONFLICTS_WITH: "存在视觉冲突"
+  SUITABLE_FOR: "适配某类叙事需求"
+  UNSUITABLE_FOR: "不适配某类叙事需求"
+  DERIVED_FROM: "来源于某项知识或案例"
+
+evidence_levels:
+  E0: "仅有名称/二手描述，未核对来源"
+  E1: "有可靠文本来源，但无图像证据"
+  E2: "有 1–3 张来源明确的参考图"
+  E3: "有 4–8 张来源明确的参考图，且至少 1 张逐图分析"
+  E4: "有 9+ 张跨主体参考图，且多张逐图分析与提示词验证"
+
+knowledge_status:
+  legacy-migrated: "旧卡迁移：保留原正文，仅补类型/ID，未经 v2 深度验证"
+  researched: "已完成来源与视觉特征研究，尚未完成图像验证"
+  image-verified: "已建立参考图集并完成逐图分析"
+  prompt-verified: "已完成去名字提示词与跨主体验证"
+  audited: "已通过 M16 质量审计"
+
+quality_grades:
+  A: "知识完整、视觉证据充分、提示词具体，优先调用"
+  B: "主要知识完整，可正常调用"
+  C: "知识或参考资料不足，谨慎使用"
+  D: "尚未有效研究，不应优先推荐"

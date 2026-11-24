@@ -1,0 +1,13 @@
+baroque saved 8
+impressionism saved 8
+ukiyo-e saved 8
+art-nouveau saved 5
+byzantine saved 4
+ink-wash saved 8
+watercolor saved 8
+Traceback (most recent call last):
+  File "/Users/coffee/Desktop/知识（能指）库/art-aesthetic-vault/.repo/fetch_cma_refs.py", line 123, in <module>
+    main()
+  File "/Users/coffee/Desktop/知识（能指）库/art-aesthetic-vault/.repo/fetch_cma_refs.py", line 119, in main
+    json.dump(rows, open(manifest_path, "w"), ensure_ascii=False, indent=1)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/coffee/Desktop/知识（能指）库/art-aesthetic-vault/99-attachments/references-v2/arts-and-crafts/manifest.json'

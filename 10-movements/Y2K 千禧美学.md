@@ -1,5 +1,12 @@
 ---
 type: 流派
+id: style.y2k
+style_type: descriptive_style
+style_subtype: internet_aesthetic
+synonyms: ["Y2K Aesthetic"]
+knowledge_status: legacy-migrated
+evidence_level: E0
+updated: 2026-11-24
 流派: Y2K 千禧美学
 英文: Y2K Aesthetic
 时期: 1997–2004

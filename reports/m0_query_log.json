@@ -1,0 +1,1498 @@
+[
+ {
+  "genre": "诗意电影",
+  "script": "母亲患失忆，儿子带她回海边旧屋；她把他认作已故的丈夫。",
+  "query": "母亲 失忆 海边",
+  "style_hits": [],
+  "film_hits": [
+   {
+    "slug": "bong-mother",
+    "director_zh": "奉俊昊",
+    "title_zh": "母亲",
+    "year": 2009,
+    "one_liner": "**草药的绿与大地的黄**——奉俊昊把田野拍成一种药理般的颜色，光总在人物的背后。"
+   },
+   {
+    "slug": "tarkovsky-ivan",
+    "director_zh": "安德烈·塔可夫斯基",
+    "title_zh": "伊万的童年",
+    "year": 1962,
+    "one_liner": "**黑白里的水面与白桦**——梦境过曝发白，现实压成深灰，两个世界靠亮度分开。"
+   }
+  ],
+  "top": null
+ },
+ {
+  "genre": "实验动画",
+  "script": "墨水在纸上生长成一座城市，最后被一场雨冲散。",
+  "query": "墨水 动画 城市",
+  "style_hits": [
+   {
+    "slug": "handraw-240",
+    "name_zh": "法比清线城市速写",
+    "name_en": "Franco-Belgian Ligne Claire Urban Sketch",
+    "category": "手绘艺术风格",
+    "one_liner": "法比清线漫画与欧洲城市速写风、俯瞰全景视角、精密清爽的黑墨水线条、鲜明欢快的色块平涂、细致入微的欧式街区建筑与石板路细节、旅行绘本般的人文温度"
+   },
+   {
+    "slug": "handraw-241",
+    "name_zh": "静电复印赛璐珞动画",
+    "name_en": "Classic 60s-70s Xerox Cel Animation",
+    "category": "手绘艺术风格",
+    "one_liner": "60-70年代经典静电复印(Xerox)手绘赛璐珞动画风、生动微糙的石墨铅笔动态勾线、古典手绘水粉城堡背景、优雅灵动的迪士尼黄金时代复古人物造型"
+   },
+   {
+    "slug": "handraw-247",
+    "name_zh": "电影级2D动画角色",
+    "name_en": "Modern Cinematic 2D Character Animation",
+    "category": "手绘艺术风格",
+    "one_liner": "现代电影级2D动画角色插画风、灵动深邃的大眼睛与微卷盘发墨镜、细腻柔和的室内环境光影与利落干净的动画清线造型"
+   },
+   {
+    "slug": "handraw-258",
+    "name_zh": "鲜艳水彩动画奇幻",
+    "name_en": "Vivid Watercolor Anime Fantasy World",
+    "category": "手绘艺术风格",
+    "one_liner": "鲜艳水彩与日系动画奇幻风、高饱和明快撞色色块、生动表现力墨水勾线、电影感通透光影与梦幻游戏插画质感"
+   },
+   {
+    "slug": "handraw-261",
+    "name_zh": "2D动画长片角色概念",
+    "name_en": "Charming 2D Animation Feature Character Visdev",
+    "category": "手绘艺术风格",
+    "one_liner": "温润细腻的2D动画长片角色概念设计风、大眼与黑框眼镜的生动表情、利落剪影造型与微质感笔触边缘、纯白留白背景、质朴温和的大地与森林色系、极具亲和力与故事感的动画视觉开发(visdev)艺术"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "anime-akira",
+    "director_zh": "大友克洋",
+    "title_zh": "阿基拉",
+    "year": 1988,
+    "one_liner": "**霓虹红与工业灰**——新东京的夜被招牌和工地灯照亮，赛璐珞时代密度最高的城市。"
+   },
+   {
+    "slug": "anime-ghost-in-the-shell",
+    "director_zh": "押井守",
+    "title_zh": "攻壳机动队",
+    "year": 1995,
+    "one_liner": "**把赛博朋克拍成安静的城市观察**——香港式招牌与冷绿水面，人物沉默地漂在运河上。"
+   },
+   {
+    "slug": "satoshi-kon-tokyo-godfathers",
+    "director_zh": "今敏",
+    "title_zh": "东京教父",
+    "year": 2003,
+    "one_liner": "**冬夜东京的冷蓝与暖灯**——今敏最写实的一部，暖光只出现在人情处。"
+   },
+   {
+    "slug": "antonioni-blow-up",
+    "director_zh": "米开朗基罗·安东尼奥尼",
+    "title_zh": "放大",
+    "year": 1966,
+    "one_liner": "**60 年代伦敦的高调冷色**——草地绿与灰白建筑，构图里大量空与几何。"
+   },
+   {
+    "slug": "fincher-se7en",
+    "director_zh": "大卫·芬奇",
+    "title_zh": "七宗罪",
+    "year": 1995,
+    "one_liner": "**漂白与压暗**——永远在下雨的城市，光进不来，画面脏、绿、湿。"
+   }
+  ],
+  "top": {
+   "slug": "handraw-240",
+   "name": "法比清线城市速写",
+   "positive": " hand-drawn illustration, Franco-Belgian Ligne Claire Urban Sketch, reference style label: OscarAI, flat even lighting, no strong direction, colour follows the group's base palette, clear silhouette, uncluttered, sketchy gestural linework, flat colour fills, solid colour blocks, as described by the individual entry",
+   "negative": "3d render, cgi, photorealism, plastic skin, over-rendered detail, glossy specular highlights, hdr, watermark, signature, photorealistic finish, over-painted look",
+   "visual": {
+    "色彩": "组级底色（该条 traits 未标注具体用色） ⟨组⟩",
+    "光影": "平光、无明显方向性 ⟨组⟩",
+    "笔触": "速写、平涂、色块 ⟨条⟩",
+    "构图": "外轮廓清楚、画面不拥挤 ⟨组⟩",
+    "材质": "手绘插画，墨水与颜料在纸上 ⟨组⟩",
+    "情绪": "该组不共用统一情绪，以该条 traits 为准 ⟨组⟩"
+   },
+   "images": 1,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "心理创伤",
+  "script": "战后士兵在超市听见塑料袋声，触发战场闪回。",
+  "query": "创伤 闪回 士兵",
+  "style_hits": [
+   {
+    "slug": "art-informel",
+    "name_zh": "无形式艺术",
+    "name_en": "Art Informel",
+    "category": "先锋·当代·后现代",
+    "one_liner": "战后欧洲的伤口：没有形状，只有材料的堆叠与手势的痕迹。"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "kobayashi-harakiri",
+    "director_zh": "小林正树",
+    "title_zh": "切腹",
+    "year": 1962,
+    "one_liner": "**宽银幕黑白里的极简几何**——武家秩序被拍成冷峻的平面设计，静到能听见呼吸。"
+   },
+   {
+    "slug": "kubrick-paths-of-glory",
+    "director_zh": "斯坦利·库布里克",
+    "title_zh": "光荣之路",
+    "year": 1957,
+    "one_liner": "**战壕横移长镜与对称法庭**——黑白里的空间即权力，人被走廊和队列吞掉。"
+   }
+  ],
+  "top": {
+   "slug": "art-informel",
+   "name": "无形式艺术",
+   "positive": " art informel, tachisme, matter painting, thick impasto and scraped surface, post-war existential materiality, real raking light revealing the relief of the paint surface, deep material shadow, dull earth tones, grey, rust red, bitumen black, low saturation, no centre, no boundary, material spreading across the surface, thick oil, sand, plaster, cloth collage, scorch marks, palette knife, heavy, traumatic, material anguish",
+   "negative": "clean geometry, flat colour, neat design, representational subject, digital smoothness",
+   "visual": {
+    "色彩": "暗淡的土色、灰、锈红、沥青黑；低饱和",
+    "光影": "厚涂表面产生真实的凹凸阴影",
+    "笔触": "极厚 impasto、刮刀、手指、倾倒",
+    "构图": "无中心、无边界、材料自行蔓延",
+    "材质": "厚颜料、沙、石膏、织物拼贴、烧灼痕迹",
+    "情绪": "沉重、创伤、物质性的焦灼"
+   },
+   "images": 0,
+   "has_images": false
+  }
+ },
+ {
+  "genre": "荒诞戏剧",
+  "script": "办公室职员发现会议室变成沙漠，但仍然继续开会。",
+  "query": "办公室 沙漠 荒诞",
+  "style_hits": [
+   {
+    "slug": "handraw-005",
+    "name_zh": "儿童式自由造型荒诞",
+    "name_en": "Childlike Free-Line Humor",
+    "category": "手绘艺术风格",
+    "one_liner": "极简黑线、儿童式自由造型、荒诞动作、低细节"
+   },
+   {
+    "slug": "handraw-011",
+    "name_zh": "故意画坏荒诞粗糙黑线",
+    "name_en": "Deliberately Bad Absurd Doodle",
+    "category": "手绘艺术风格",
+    "one_liner": "故意画坏、粗糙黑线、幼稚造型、荒诞文字、强 meme 感"
+   },
+   {
+    "slug": "handraw-025",
+    "name_zh": "单格漫画极简黑线荒诞",
+    "name_en": "One-Panel Absurd Social Cartoon",
+    "category": "手绘艺术风格",
+    "one_liner": "单格漫画、极简黑线、细长人物与动物并置、荒诞社会情境"
+   },
+   {
+    "slug": "handraw-103",
+    "name_zh": "荒诞冷笑话极简漫画",
+    "name_en": "Minimal Absurd Short-Gag Cartoon",
+    "category": "手绘艺术风格",
+    "one_liner": "荒诞短漫画、冷笑话、极简小人物"
+   },
+   {
+    "slug": "handraw-177",
+    "name_zh": "平静冷面荒诞涂鸦",
+    "name_en": "Deadpan Doodle",
+    "category": "手绘艺术风格",
+    "one_liner": "人物不演、表情平静、荒谬场景制造笑点"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "antonioni-the-passenger",
+    "director_zh": "米开朗基罗·安东尼奥尼",
+    "title_zh": "过客",
+    "year": 1975,
+    "one_liner": "**七分钟不剪断的最后一个镜头**——北非的白墙、沙漠与蓝窗，色块比对话更响。"
+   },
+   {
+    "slug": "bong-the-host",
+    "director_zh": "奉俊昊",
+    "title_zh": "汉江怪物",
+    "year": 2006,
+    "one_liner": "**汉江边的阴天绿与黄色小吃摊**——怪物出现在最平常的日光下，恐怖不靠黑暗。"
+   },
+   {
+    "slug": "fellini-8-half",
+    "director_zh": "费德里科·费里尼",
+    "title_zh": "八部半",
+    "year": 1963,
+    "one_liner": "**黑白里的超现实群像**——梦境段过曝与深黑并置，现实段是明亮的平面灰。"
+   },
+   {
+    "slug": "kobayashi-harakiri",
+    "director_zh": "小林正树",
+    "title_zh": "切腹",
+    "year": 1962,
+    "one_liner": "**宽银幕黑白里的极简几何**——武家秩序被拍成冷峻的平面设计，静到能听见呼吸。"
+   },
+   {
+    "slug": "kubrick-dr-strangelove",
+    "director_zh": "斯坦利·库布里克",
+    "title_zh": "奇爱博士",
+    "year": 1964,
+    "one_liner": "**作战室的顶光与环形桌**——黑白高对比的几何，把冷战拍成一场台球局。"
+   }
+  ],
+  "top": {
+   "slug": "handraw-005",
+   "name": "儿童式自由造型荒诞",
+   "positive": " hand-drawn illustration, Childlike Free-Line Humor, reference style label: Shel Silverstein, flat even lighting, no cast shadows, colour follows the group's base palette, single figure, generous white space, uncluttered frame, minimal black linework, absurd, childlike",
+   "negative": "3d render, cgi, photorealism, plastic skin, over-rendered detail, glossy specular highlights, hdr, watermark, signature, sweet cutesy smile, generic chibi face, airbrushed finish",
+   "visual": {
+    "色彩": "组级底色（该条 traits 未标注具体用色） ⟨组⟩",
+    "光影": "平光，没有方向性阴影（漫画是纸面印刷媒介） ⟨组⟩",
+    "笔触": "极简黑线 ⟨条⟩",
+    "构图": "单人或极简场景，主体小、白底留白大 ⟨组⟩",
+    "材质": "钢笔 / 墨水线稿，纸面 ⟨组⟩",
+    "情绪": "荒诞、儿童 ⟨条⟩"
+   },
+   "images": 1,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "神话",
+  "script": "《山海经》精卫填海：少女溺亡，化为鸟，衔石填海。",
+  "query": "精卫 神话 海",
+  "style_hits": [
+   {
+    "slug": "transavantgarde",
+    "name_zh": "超前卫",
+    "name_en": "Transavantgarde",
+    "category": "先锋·当代·后现代",
+    "one_liner": "意大利对观念艺术的反动：重新拿起画笔，画神话、身体与历史。"
+   },
+   {
+    "slug": "academic-art",
+    "name_zh": "学院派艺术",
+    "name_en": "Academic Art",
+    "category": "西方古典与近代",
+    "one_liner": "沙龙的标准答案：完美素描、光滑表面、神话与历史的正确姿势。"
+   },
+   {
+    "slug": "handraw-254",
+    "name_zh": "新中式工笔月份牌",
+    "name_en": "New Chinese Gongbi & Shanghai Vintage Fantasy",
+    "category": "手绘艺术风格",
+    "one_liner": "新中式细腻工笔重彩与民国月份牌复古风、精巧流畅的游丝铁线描、温润矿物颜料渐变晕染、典雅华贵的东方神话与旗袍仕女、空灵幽远的东方古典美学"
+   },
+   {
+    "slug": "symbolism",
+    "name_zh": "象征主义",
+    "name_en": "Symbolism",
+    "category": "西方古典与近代",
+    "one_liner": "不画世界的样子，画梦境、神话与欲望的隐喻。"
+   },
+   {
+    "slug": "pre-raphaelite",
+    "name_zh": "拉斐尔前派",
+    "name_en": "Pre-Raphaelite",
+    "category": "西方古典与近代",
+    "one_liner": "回到拉斐尔之前：超饱和的宝石色、密到窒息的细节、红发女主角。"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "hou-hsiao-hsien-flowers-of-shanghai",
+    "director_zh": "侯孝贤",
+    "title_zh": "海上花",
+    "year": 1998,
+    "one_liner": "**全片没有一场日光**——油灯、鸦片烟与一道道门，把长镜关进室内。"
+   },
+   {
+    "slug": "shinkai-your-name",
+    "director_zh": "新海诚",
+    "title_zh": "你的名字",
+    "year": 2016,
+    "one_liner": "**逆光与镜头的黄昏**——把黄昏拍成动画里的独立色温层，光晕是画面的主角。"
+   },
+   {
+    "slug": "antonioni-l-avventura",
+    "director_zh": "米开朗基罗·安东尼奥尼",
+    "title_zh": "奇遇",
+    "year": 1960,
+    "one_liner": "**火山岩岛与灰海**——用大面积空白构图表现「人不见了」，消失比出现更有存在感。"
+   },
+   {
+    "slug": "bergman-the-seventh-seal",
+    "director_zh": "英格玛·伯格曼",
+    "title_zh": "第七封印",
+    "year": 1957,
+    "one_liner": "**过曝天空下的高对比黑白**——把中世纪寓言拍成极简的明暗对照，死神是画面里的一个平面。"
+   },
+   {
+    "slug": "godard-contempt",
+    "director_zh": "让-吕克·戈达尔",
+    "title_zh": "蔑视",
+    "year": 1963,
+    "one_liner": "**红蓝黄原色块与地中海的蓝**——宽银幕被 Raoul Coutard 当成色板用。"
+   }
+  ],
+  "top": {
+   "slug": "transavantgarde",
+   "name": "超前卫",
+   "positive": " transavanguardia, italian neo-expressionist painting, mythological imagery, free chromatic brushwork, art history quotation, inconsistent emotional light, no unified source, intense saturated mixed colour, bold and clashing, central figure against fragmented quoted background, large canvas, acrylic and oil, collage elements, ecstatic, mythic, sensuous, anti-intellectual",
+   "negative": "cool conceptual restraint, minimalism, photographic flatness, muted palette, single light logic",
+   "visual": {
+    "色彩": "浓烈饱和的混合色，常不协调且大胆",
+    "光影": "无统一光源，情绪化的明暗",
+    "笔触": "自由、快速、可见，带装饰性",
+    "构图": "中心形象 + 碎片化的背景引用",
+    "材质": "大画布、丙烯与油画、拼贴元素",
+    "情绪": "狂喜、神话性、感官的、反智性的"
+   },
+   "images": 0,
+   "has_images": false
+  }
+ },
+ {
+  "genre": "现实主义",
+  "script": "凌晨四点的城中村早餐摊，摊主是一对母女。",
+  "query": "早餐摊 现实主义 母女",
+  "style_hits": [
+   {
+    "slug": "social-realism",
+    "name_zh": "社会现实主义",
+    "name_en": "Social Realism",
+    "category": "西方古典与近代",
+    "one_liner": "大萧条的眼睛：罢工、排队领面包、空荡的厂房与疲惫的脸。"
+   },
+   {
+    "slug": "handraw-269",
+    "name_zh": "社会主义现实主义宣传画",
+    "name_en": "Socialist Realist Propaganda Poster",
+    "category": "手绘艺术风格",
+    "one_liner": "社会主义现实主义宣传画：编号 269 的手绘风格。"
+   },
+   {
+    "slug": "magic-realism",
+    "name_zh": "魔幻现实主义（绘画）",
+    "name_en": "Magic Realism",
+    "category": "西方古典与近代",
+    "one_liner": "不画梦境，而是把现实画得太清晰，清晰到它自己变得陌生。"
+   },
+   {
+    "slug": "american-realism",
+    "name_zh": "美国现实主义",
+    "name_en": "American Realism",
+    "category": "西方古典与近代",
+    "one_liner": "霍默的海、埃金斯划船的下午：美国第一次用自己的眼睛看自己。"
+   },
+   {
+    "slug": "socialist-realism",
+    "name_zh": "社会主义现实主义",
+    "name_en": "Socialist Realism",
+    "category": "西方古典与近代",
+    "one_liner": "宣传画的美学：劳动者昂首向前，阳光永远从未来照过来。"
+   }
+  ],
+  "film_hits": [],
+  "top": {
+   "slug": "social-realism",
+   "name": "社会现实主义",
+   "positive": " social realism, 1930s depression era, monumental working class figures, documentary directness, ben shahn and diego rivera, harsh raking light or overcast grey, emphasising faces and hands, unglamorous, muted but sturdy, grey brown, ochre, dark blue, rust red, monumental close figure, street or industrial scene, direct frontal confrontation, oil on canvas, mural, lithograph, charcoal drawing, heavy, angry, sympathetic, dignified protest",
+   "negative": "glamour, idealised heroism, bright cheerful, pastel, abstraction, decorative, luxury",
+   "visual": {
+    "色彩": "灰褐、土黄、暗蓝，低饱和但结实有力",
+    "光影": "硬朗的侧光或阴天散射，突出面部与手",
+    "笔触": "明确的写实笔触，有时偏干、偏硬",
+    "构图": "纪念碑式的人物特写、街景、工业场景",
+    "材质": "布面油画、壁画、版画、素描",
+    "情绪": "沉重、愤怒、同情、有尊严的抗争"
+   },
+   "images": 6,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "儿童绘本",
+  "script": "怕黑的小熊第一次独自睡觉。",
+  "query": "小熊 怕黑 绘本",
+  "style_hits": [
+   {
+    "slug": "handraw-041",
+    "name_zh": "极端比例弯曲绘本",
+    "name_en": "Bendy Absurd Storybook",
+    "category": "手绘艺术风格",
+    "one_liner": "极端比例、弯曲结构、怪生物、流动线条、疯狂想象"
+   },
+   {
+    "slug": "handraw-042",
+    "name_zh": "自然主义水彩动物绘本",
+    "name_en": "Naturalist Watercolor Animal Storybook",
+    "category": "手绘艺术风格",
+    "one_liner": "精细水彩、自然主义动物、古典绘本、柔和纸张感"
+   },
+   {
+    "slug": "handraw-144",
+    "name_zh": "蓝灰梦境孤独绘本",
+    "name_en": "Blue-Gray Dream Narrative Figure",
+    "category": "手绘艺术风格",
+    "one_liner": "蓝灰梦境、孤独人物、绘本叙事"
+   },
+   {
+    "slug": "handraw-150",
+    "name_zh": "梦境青春绘本色彩",
+    "name_en": "Dreamy Youth Picturebook Color",
+    "category": "手绘艺术风格",
+    "one_liner": "绘本色彩、梦境、青春情绪、柔和人物"
+   },
+   {
+    "slug": "handraw-209",
+    "name_zh": "童趣水彩绘本",
+    "name_en": "童趣水彩绘本风",
+    "category": "手绘艺术风格",
+    "one_liner": "张旺：编号 209 的手绘风格。"
+   }
+  ],
+  "film_hits": [],
+  "top": {
+   "slug": "handraw-041",
+   "name": "极端比例弯曲绘本",
+   "positive": " hand-drawn illustration, Bendy Absurd Storybook, reference style label: Dr. Seuss, soft ambient light with gentle shading, colour follows the group's base palette, narrative scene, rounded shapes, character within an environment, picture-book illustration, ink with watercolour or gouache on paper, warm, storybook, narrative",
+   "negative": "3d render, cgi, photorealism, plastic skin, over-rendered detail, glossy specular highlights, hdr, watermark, signature, harsh chiaroscuro, photorealistic rendering, vector-flat edges",
+   "visual": {
+    "色彩": "组级底色（该条 traits 未标注具体用色） ⟨组⟩",
+    "光影": "柔和环境光，轻微体积阴影 ⟨组⟩",
+    "笔触": "绘本插图，墨水配水彩或水粉，纸面 ⟨组⟩",
+    "构图": "叙事性场景，圆润造型，角色与环境同框 ⟨组⟩",
+    "材质": "绘本插图，墨水配水彩或水粉，纸面 ⟨组⟩",
+    "情绪": "温暖、童话、有叙述感 ⟨组⟩"
+   },
+   "images": 1,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "科幻",
+  "script": "废土修道院里，最后一名修士维护一台会做梦的 AI。",
+  "query": "废土 修道院 AI",
+  "style_hits": [
+   {
+    "slug": "renaissance",
+    "name_zh": "文艺复兴",
+    "name_en": "Renaissance",
+    "category": "西方古典与近代",
+    "one_liner": "用解剖学、透视法和古典比例，把神请回人间。"
+   },
+   {
+    "slug": "song-academic",
+    "name_zh": "宋代院体画",
+    "name_en": "Song Academic Painting",
+    "category": "东亚·南亚·伊斯兰",
+    "one_liner": "中国写实绘画的巅峰：一花一鸟一山，都被观察到极致再被提纯。"
+   },
+   {
+    "slug": "safavid-painting",
+    "name_zh": "萨法维绘画",
+    "name_en": "Safavid Painting",
+    "category": "东亚·南亚·伊斯兰",
+    "one_liner": "波斯细密画的高峰：塔赫马斯普的《列王纪》里，每一页都是一座花园。"
+   },
+   {
+    "slug": "early-renaissance",
+    "name_zh": "早期文艺复兴",
+    "name_en": "Early Renaissance",
+    "category": "西方古典与近代",
+    "one_liner": "透视法刚被发明出来：画面第一次有了可以走进去的空间。"
+   },
+   {
+    "slug": "post-painterly-abstraction",
+    "name_zh": "后绘画性抽象",
+    "name_en": "Post-Painterly Abstraction",
+    "category": "先锋·当代·后现代",
+    "one_liner": "把手从画布上拿开：颜色渗进布面，没有笔触，也没有情绪。"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "akerman-jeanne-dielman",
+    "director_zh": "香特尔·阿克曼",
+    "title_zh": "让娜·迪尔曼",
+    "year": 1975,
+    "one_liner": "**固定机位与走廊中景的重复**——把家务拍成结构，颜色只有墙的黄与围裙的蓝。"
+   },
+   {
+    "slug": "hou-hsiao-hsien-flowers-of-shanghai",
+    "director_zh": "侯孝贤",
+    "title_zh": "海上花",
+    "year": 1998,
+    "one_liner": "**全片没有一场日光**——油灯、鸦片烟与一道道门，把长镜关进室内。"
+   },
+   {
+    "slug": "kobayashi-kwaidan",
+    "director_zh": "小林正树",
+    "title_zh": "怪谈",
+    "year": 1964,
+    "one_liner": "**绘景式的舞台感**——雾、血红的天空与平涂背景，把怪谈拍成会动的浮世绘。"
+   },
+   {
+    "slug": "kurosawa-seven-samurai",
+    "director_zh": "黑泽明",
+    "title_zh": "七武士",
+    "year": 1954,
+    "one_liner": "**长焦压缩的雨与泥**——多机位拍出的横幅群像，把动作拍成天气。"
+   },
+   {
+    "slug": "melville-le-samourai",
+    "director_zh": "让-皮埃尔·梅尔维尔",
+    "title_zh": "独行杀手",
+    "year": 1967,
+    "one_liner": "**灰蓝与米色的极简冷调**——风衣与帽子的剪影配色，是黑色电影的现代版。"
+   }
+  ],
+  "top": {
+   "slug": "renaissance",
+   "name": "文艺复兴",
+   "positive": "renaissance oil painting, high renaissance, classical realism, old master technique, smooth sfumato blending, invisible brushwork, single directional light from upper side, chiaroscuro, muted earth palette, ochre and venetian red and olive green, warm varnish tone, pyramidal composition, low horizon, idealised landscape background, solemn and serene mood, oil on wood panel, aged varnish, fine craquelure",
+   "negative": "visible brushstrokes, impasto, modern clothing, neon colors, anachronism, anime, 3d render, plastic skin, hdr, oversaturated",
+   "visual": {
+    "色彩": "赭石、土黄、暗红、赭绿为主；低饱和但层次厚，金箔点缀",
+    "光影": "统一的单向光源，从侧上方来；暗部保留细节而非死黑，sfumato 让边缘雾化",
+    "笔触": "几乎看不见笔触，表面如釉；这是后世最容易被 AI 弄错的一点",
+    "构图": "金字塔 / 三角构图，地平线压低，背景常有理想化风景或建筑",
+    "材质": "木板蛋彩 → 布面油画；亚麻纹理、清漆暖黄",
+    "情绪": "庄严、克制、理性；神圣感来自秩序而不是夸张"
+   },
+   "images": 6,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "悬疑",
+  "script": "雨夜，女人发现有人每天把她的伞放回门口。",
+  "query": "雨夜 伞 悬疑",
+  "style_hits": [
+   {
+    "slug": "cyberpunk",
+    "name_zh": "赛博朋克",
+    "name_en": "Cyberpunk",
+    "category": "数字·亚文化·摄影美学",
+    "one_liner": "高科技，低生活：霓虹、雨夜、巨型广告、被资本吞噬的身体。"
+   },
+   {
+    "slug": "film-noir",
+    "name_zh": "黑色电影",
+    "name_en": "Film Noir",
+    "category": "数字·亚文化·摄影美学",
+    "one_liner": "黑白、雨夜、百叶窗的影子：道德模糊被拍成了光影结构。"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "villeneuve-blade-runner-2049",
+    "director_zh": "丹尼斯·维伦纽瓦",
+    "title_zh": "银翼杀手 2049",
+    "year": 2017,
+    "one_liner": "**用雾和硬光造体积**——橙色沙尘与青色雨夜两种世界，人物在巨物前渺小到失焦。"
+   },
+   {
+    "slug": "wong-kar-wai-chungking-express",
+    "director_zh": "王家卫",
+    "title_zh": "重庆森林",
+    "year": 1994,
+    "one_liner": "**手持、霓虹、降格**——城市的噪音感被拍成视觉，人物永远在拥挤里孤独。"
+   },
+   {
+    "slug": "anime-ghost-in-the-shell",
+    "director_zh": "押井守",
+    "title_zh": "攻壳机动队",
+    "year": 1995,
+    "one_liner": "**把赛博朋克拍成安静的城市观察**——香港式招牌与冷绿水面，人物沉默地漂在运河上。"
+   },
+   {
+    "slug": "antonioni-l-avventura",
+    "director_zh": "米开朗基罗·安东尼奥尼",
+    "title_zh": "奇遇",
+    "year": 1960,
+    "one_liner": "**火山岩岛与灰海**——用大面积空白构图表现「人不见了」，消失比出现更有存在感。"
+   },
+   {
+    "slug": "fellini-8-half",
+    "director_zh": "费德里科·费里尼",
+    "title_zh": "八部半",
+    "year": 1963,
+    "one_liner": "**黑白里的超现实群像**——梦境段过曝与深黑并置，现实段是明亮的平面灰。"
+   }
+  ],
+  "top": {
+   "slug": "cyberpunk",
+   "name": "赛博朋克",
+   "positive": "cyberpunk, neo-noir concept art, blade runner aesthetic, dense neon signage, high tech low life, megastructure city, neon as primary light source, wet reflective surfaces, volumetric fog, anamorphic bloom, cyan and magenta clash, amber accent, deep black shadows, low angle looking up at megastructures, canyon-like street perspective, alienated and intoxicating mood, digital concept painting, 24mm anamorphic",
+   "negative": "daylight, pastoral, clean minimal, rural, historical costume, watercolour, pastel, low contrast, flat lighting",
+   "visual": {
+    "色彩": "青蓝（cyan）与品红（magenta）对撞，琥珀/橙作为人类温度的点缀，大面积黑",
+    "光影": "霓虹为主光，湿表面镜面反射，体积雾 + 光晕（bloom），高对比",
+    "笔触": "取决于媒介：概念设定为厚涂 + 硬边；电影感为干净写实",
+    "构图": "低角度仰视巨构、密集招牌层叠、纵深峡谷式街道",
+    "材质": "湿沥青、铬、全息投影、LED、塑料、蒸汽",
+    "情绪": "疏离、压抑、迷幻、危险的诱惑"
+   },
+   "images": 0,
+   "has_images": false
+  }
+ },
+ {
+  "genre": "恐怖",
+  "script": "老宅墙壁里传来呼吸声，只有孩子听得见。",
+  "query": "老宅 呼吸 恐怖",
+  "style_hits": [
+   {
+    "slug": "biopunk",
+    "name_zh": "生物朋克",
+    "name_en": "Biopunk",
+    "category": "数字·亚文化·摄影美学",
+    "one_liner": "不是金属义体，而是活体组织：培养槽、菌丝、血肉建筑。"
+   },
+   {
+    "slug": "dreamcore",
+    "name_zh": "梦核",
+    "name_en": "Dreamcore",
+    "category": "数字·亚文化·摄影美学",
+    "one_liner": "熟悉但不对：空荡的泳池、无限的走廊，像一段记不清的童年。"
+   },
+   {
+    "slug": "handraw-229",
+    "name_zh": "极简有机粉彩社论",
+    "name_en": "Minimalist Organic Pastel Editorial",
+    "category": "手绘艺术风格",
+    "one_liner": "现代极简编辑插画风、轻细灵动的铅笔/墨线、抽象有机几何形状、柔和莫兰迪粉彩色调、微颗粒纸本噪点与呼吸感留白"
+   },
+   {
+    "slug": "handraw-235",
+    "name_zh": "爱德华墨水时尚社论",
+    "name_en": "Edwardian Vintage Ink Fashion Editorial",
+    "category": "手绘艺术风格",
+    "one_liner": "爱德华时代复古时尚墨水插画风、精美利落的钢笔排线与羽化阴影、典雅复古的礼帽长裙剪影、极简复古蓝与芥末黄点缀平涂、大面积呼吸感留白与诗意文学氛围"
+   },
+   {
+    "slug": "handraw-107",
+    "name_zh": "极少线条优雅少女",
+    "name_en": "Elegant Sparse-Line Girl",
+    "category": "手绘艺术风格",
+    "one_liner": "极少线条、纤细女孩、优雅留白"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "yang-edward-the-terrorizers",
+    "director_zh": "杨德昌",
+    "title_zh": "恐怖分子",
+    "year": 1986,
+    "one_liner": "**玻璃反射与冷调远景**——把暴力推到画外，用距离和静止说话。"
+   },
+   {
+    "slug": "bong-the-host",
+    "director_zh": "奉俊昊",
+    "title_zh": "汉江怪物",
+    "year": 2006,
+    "one_liner": "**汉江边的阴天绿与黄色小吃摊**——怪物出现在最平常的日光下，恐怖不靠黑暗。"
+   },
+   {
+    "slug": "carpenter-halloween",
+    "director_zh": "约翰·卡朋特",
+    "title_zh": "月光光心慌慌",
+    "year": 1978,
+    "one_liner": "**宽银幕里的蓝色夜与空街**——把「画框边缘」变成恐怖装置，白天越像日常越可怕。"
+   },
+   {
+    "slug": "friedkin-the-exorcist",
+    "director_zh": "威廉·弗莱德金",
+    "title_zh": "驱魔人",
+    "year": 1973,
+    "one_liner": "**冷灰蓝的卧室与单一光源**——恐怖发生在最普通的居室照明下，越平常越致命。"
+   },
+   {
+    "slug": "kiyoshi-kurosawa-pulse",
+    "director_zh": "黑泽清",
+    "title_zh": "脉冲",
+    "year": 2001,
+    "one_liner": "**灰绿平光与门后的黑影**——把「连接」拍成一种可见的孤独，恐怖不靠打光。"
+   }
+  ],
+  "top": {
+   "slug": "biopunk",
+   "name": "生物朋克",
+   "positive": " biopunk, organic technology, flesh architecture, genetic engineering gone wrong, wet translucent biological surfaces, body horror, glow from inside culture tanks, wet specular highlights, dim laboratory ambience, flesh pink, dark blood red, mucus green, amber culture fluid, pallid cream, enclosed laboratory, symmetrical rows of culture vessels, human fused with organic machine, digital realistic painting, culture fluid, biofilm, cartilage, mycelium, glass tank, unsettling, morbid beauty, ethical anxiety, wet dread",
+   "negative": "clean chrome, dry mechanical, bright cheerful, cartoon, flat design, minimalist, pastoral",
+   "visual": {
+    "色彩": "肉粉、暗红、粘液绿、培养液琥珀、苍白米白",
+    "光影": "培养槽的内发光、湿润表面的高光、昏暗实验室",
+    "笔触": "厚涂写实，强调湿润与半透明质感",
+    "构图": "封闭的实验空间、对称的培养容器阵列、人体与机械融合",
+    "材质": "培养液、生物膜、软骨、菌丝体、玻璃槽、导管",
+    "情绪": "不适、病态的美、伦理焦虑、湿润的恐惧"
+   },
+   "images": 0,
+   "has_images": false
+  }
+ },
+ {
+  "genre": "舞台影像",
+  "script": "麦克白夫人梦游洗手，投影与真人同台。",
+  "query": "麦克白 梦游 舞台",
+  "style_hits": [
+   {
+    "slug": "neoclassicism",
+    "name_zh": "新古典主义",
+    "name_en": "Neoclassicism",
+    "category": "西方古典与近代",
+    "one_liner": "用古希腊罗马的直线和硬边，给革命时代一个道德样板。"
+   },
+   {
+    "slug": "baroque",
+    "name_zh": "巴洛克",
+    "name_en": "Baroque",
+    "category": "西方古典与近代",
+    "one_liner": "把光当成主角，用戏剧性明暗和动势制造情绪高潮。"
+   },
+   {
+    "slug": "academic-art",
+    "name_zh": "学院派艺术",
+    "name_en": "Academic Art",
+    "category": "西方古典与近代",
+    "one_liner": "沙龙的标准答案：完美素描、光滑表面、神话与历史的正确姿势。"
+   },
+   {
+    "slug": "constructivism",
+    "name_zh": "构成主义",
+    "name_en": "Constructivism",
+    "category": "现代主义与战后",
+    "one_liner": "艺术走出画框，去做海报、建筑和宣传：把画面变成工程。"
+   },
+   {
+    "slug": "metaphysical-art",
+    "name_zh": "形而上绘画",
+    "name_en": "Metaphysical Art",
+    "category": "西方古典与近代",
+    "one_liner": "空荡的意大利广场、拉长的影子、没有人的雕像——超现实主义的直接源头。"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "fincher-the-social-network",
+    "director_zh": "大卫·芬奇",
+    "title_zh": "社交网络",
+    "year": 2010,
+    "one_liner": "**冷绿与琥珀两种室内**——用极低照度的数字摄影把对话拍成暗调，桌面像舞台。"
+   },
+   {
+    "slug": "godard-contempt",
+    "director_zh": "让-吕克·戈达尔",
+    "title_zh": "蔑视",
+    "year": 1963,
+    "one_liner": "**红蓝黄原色块与地中海的蓝**——宽银幕被 Raoul Coutard 当成色板用。"
+   },
+   {
+    "slug": "hou-hsiao-hsien-millennium-mambo",
+    "director_zh": "侯孝贤",
+    "title_zh": "千禧曼波",
+    "year": 2001,
+    "one_liner": "**霓虹、手持与台北夜店**——同一位导演最不「侯孝贤」的一部，却最合适做夜戏参考。"
+   },
+   {
+    "slug": "kobayashi-kwaidan",
+    "director_zh": "小林正树",
+    "title_zh": "怪谈",
+    "year": 1964,
+    "one_liner": "**绘景式的舞台感**——雾、血红的天空与平涂背景，把怪谈拍成会动的浮世绘。"
+   },
+   {
+    "slug": "kon-millennium-actress",
+    "director_zh": "今敏",
+    "title_zh": "千年女优",
+    "year": 2001,
+    "one_liner": "**用色彩跳时间**——同一个奔跑动作穿过江户、战国、昭和与未来，每个时代一套色板。"
+   }
+  ],
+  "top": {
+   "slug": "neoclassicism",
+   "name": "新古典主义",
+   "positive": "neoclassical oil painting, academic art, sharp crisp contours, sculptural figures, greco-roman setting, polished surface, even top and side light, clean sharp shadows, plaster-cast lighting, cool restrained palette, marble white and limestone grey and steel blue, pompeian red accent, horizontal frieze composition, architectural stage set, solemn and heroic mood, polished oil on canvas, invisible brushwork",
+   "negative": "soft edges, sfumato, pastel pink, rococo ornament, impressionist brushwork, modern clothing, neon, blurry",
+   "visual": {
+    "色彩": "冷调、克制：大理石白、石灰灰、钢蓝、暗红点缀",
+    "光影": "均匀的顶光 / 侧顶光，像石膏模型打光；阴影干净锐利",
+    "笔触": "高度抛光、几乎无笔触，追求雕塑感",
+    "构图": "水平带状构图，人物横向排开，建筑背景作为舞台",
+    "材质": "大理石、石膏、抛光油画、青铜",
+    "情绪": "庄严、冷静、道德感、英雄主义"
+   },
+   "images": 6,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "音乐MV",
+  "script": "失恋后穿过城市，所有情侣都变成透明。",
+  "query": "失恋 城市 透明",
+  "style_hits": [
+   {
+    "slug": "handraw-057",
+    "name_zh": "复古几何城市卡通",
+    "name_en": "Retro Geometric City Cartoon",
+    "category": "手绘艺术风格",
+    "one_liner": "几何人物、复古城市、高饱和平涂、70s–80s 商业卡通感"
+   },
+   {
+    "slug": "handraw-088",
+    "name_zh": "透明水彩湿边人物",
+    "name_en": "Airy Transparent Watercolor Figure",
+    "category": "手绘艺术风格",
+    "one_liner": "极轻透明水彩、柔和人物、湿边晕染、大量白纸"
+   },
+   {
+    "slug": "handraw-113",
+    "name_zh": "透明水彩杂志人物",
+    "name_en": "Transparent Watercolor Magazine Figure",
+    "category": "手绘艺术风格",
+    "one_liner": "简线人物、透明水彩、干净女性杂志感"
+   },
+   {
+    "slug": "handraw-116",
+    "name_zh": "青春透明色流动插画",
+    "name_en": "Transparent Emotional Youth Illustration",
+    "category": "手绘艺术风格",
+    "one_liner": "青春情绪、透明色、MV 感、线条流动"
+   },
+   {
+    "slug": "handraw-153",
+    "name_zh": "自由线条城市青年漫画",
+    "name_en": "Free-Line Urban Youth Comic",
+    "category": "手绘艺术风格",
+    "one_liner": "青春手绘、自由线条、城市青年"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "anime-akira",
+    "director_zh": "大友克洋",
+    "title_zh": "阿基拉",
+    "year": 1988,
+    "one_liner": "**霓虹红与工业灰**——新东京的夜被招牌和工地灯照亮，赛璐珞时代密度最高的城市。"
+   },
+   {
+    "slug": "anime-ghost-in-the-shell",
+    "director_zh": "押井守",
+    "title_zh": "攻壳机动队",
+    "year": 1995,
+    "one_liner": "**把赛博朋克拍成安静的城市观察**——香港式招牌与冷绿水面，人物沉默地漂在运河上。"
+   },
+   {
+    "slug": "antonioni-blow-up",
+    "director_zh": "米开朗基罗·安东尼奥尼",
+    "title_zh": "放大",
+    "year": 1966,
+    "one_liner": "**60 年代伦敦的高调冷色**——草地绿与灰白建筑，构图里大量空与几何。"
+   },
+   {
+    "slug": "fincher-se7en",
+    "director_zh": "大卫·芬奇",
+    "title_zh": "七宗罪",
+    "year": 1995,
+    "one_liner": "**漂白与压暗**——永远在下雨的城市，光进不来，画面脏、绿、湿。"
+   },
+   {
+    "slug": "kubrick-killers-kiss",
+    "director_zh": "斯坦利·库布里克",
+    "title_zh": "杀手之吻",
+    "year": 1955,
+    "one_liner": "**黑白里的低照度工厂与屋顶**——库布里克最早的明暗对照实验，纽约被拍成一座废厂。"
+   }
+  ],
+  "top": {
+   "slug": "handraw-057",
+   "name": "复古几何城市卡通",
+   "positive": " hand-drawn illustration, Retro Geometric City Cartoon, reference style label: Andy Rementer, flat graphic lighting, minimal modelling, highly saturated colours, bold clashing colour pairing, poster-like balance, bold readable silhouette, big shapes first, icon-like simplification, flat colour fills, geometric simplification, readable shapes built from big forms, retro",
+   "negative": "3d render, cgi, photorealism, plastic skin, over-rendered detail, glossy specular highlights, hdr, watermark, signature, intricate detail, muddy colour mixing, harsh 3d volume",
+   "visual": {
+    "色彩": "高饱和、撞色 ⟨条⟩",
+    "光影": "平光、图形化，几乎不做体积塑造 ⟨组⟩",
+    "笔触": "图标化、平涂、几何、大形 ⟨条⟩",
+    "构图": "海报式平衡，外轮廓清楚，大形优先 ⟨组⟩",
+    "材质": "现代平面插画，平涂色块 + 手绘边缘，带孔版印刷感 ⟨组⟩",
+    "情绪": "复古 ⟨条⟩"
+   },
+   "images": 1,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "商业广告",
+  "script": "高山茶园，晨雾，手工采茶，品牌克制。",
+  "query": "茶园 晨雾 广告",
+  "style_hits": [
+   {
+    "slug": "handraw-066",
+    "name_zh": "粗线复古广告卡通",
+    "name_en": "Bold Retro Advertising Cartoon",
+    "category": "手绘艺术风格",
+    "one_liner": "粗线、复古广告、怪趣人物、Push Pin 气质"
+   },
+   {
+    "slug": "handraw-115",
+    "name_zh": "波普广告松弛女孩",
+    "name_en": "Loose Pop Advertising Girl",
+    "category": "手绘艺术风格",
+    "one_liner": "女孩、奇怪姿态、广告 Pop、松弛幽默"
+   },
+   {
+    "slug": "handraw-195",
+    "name_zh": "民国广告现代重绘",
+    "name_en": "Republic-Era Advertising Redesign",
+    "category": "手绘艺术风格",
+    "one_liner": "旧商业人物、平涂、复古字体结构、现代化简化"
+   },
+   {
+    "slug": "cyberpunk",
+    "name_zh": "赛博朋克",
+    "name_en": "Cyberpunk",
+    "category": "数字·亚文化·摄影美学",
+    "one_liner": "高科技，低生活：霓虹、雨夜、巨型广告、被资本吞噬的身体。"
+   },
+   {
+    "slug": "pop-art",
+    "name_zh": "波普艺术",
+    "name_en": "Pop Art",
+    "category": "现代主义与战后",
+    "one_liner": "把广告、漫画和罐头汤搬进美术馆：商业图像就是时代的神话。"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "kubrick-the-shining",
+    "director_zh": "斯坦利·库布里克",
+    "title_zh": "闪灵",
+    "year": 1980,
+    "one_liner": "**一点透视的完美对称**——走廊永远对准灭点，安全感来自秩序，恐惧也来自秩序。"
+   },
+   {
+    "slug": "tarkovsky-mirror",
+    "director_zh": "安德烈·塔可夫斯基",
+    "title_zh": "镜子",
+    "year": 1975,
+    "one_liner": "**记忆的质感**——同一个空间在不同时间里反复出现，颜色随情绪漂移而不是随光源。"
+   },
+   {
+    "slug": "tarkovsky-stalker",
+    "director_zh": "安德烈·塔可夫斯基",
+    "title_zh": "潜行者",
+    "year": 1979,
+    "one_liner": "**把时间本身拍成材质**——长镜头不推进剧情，只让湿气、锈迹和光慢慢渗进画面。"
+   }
+  ],
+  "top": {
+   "slug": "handraw-066",
+   "name": "粗线复古广告卡通",
+   "positive": " hand-drawn illustration, Bold Retro Advertising Cartoon, reference style label: Seymour Chwast, flat graphic lighting, minimal modelling, colour follows the group's base palette, poster-like balance, bold readable silhouette, big shapes first, thick lines, retro",
+   "negative": "3d render, cgi, photorealism, plastic skin, over-rendered detail, glossy specular highlights, hdr, watermark, signature, intricate detail, muddy colour mixing, harsh 3d volume",
+   "visual": {
+    "色彩": "组级底色（该条 traits 未标注具体用色） ⟨组⟩",
+    "光影": "平光、图形化，几乎不做体积塑造 ⟨组⟩",
+    "笔触": "粗线 ⟨条⟩",
+    "构图": "海报式平衡，外轮廓清楚，大形优先 ⟨组⟩",
+    "材质": "现代平面插画，平涂色块 + 手绘边缘，带孔版印刷感 ⟨组⟩",
+    "情绪": "复古 ⟨条⟩"
+   },
+   "images": 1,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "多媒介",
+  "script": "剪纸人物走进实拍老城，寻找消失的戏台。",
+  "query": "剪纸 实拍 老城",
+  "style_hits": [
+   {
+    "slug": "handraw-063",
+    "name_zh": "剪纸粗粝现代图形",
+    "name_en": "Rough Cut-Paper Modernist Graphic",
+    "category": "手绘艺术风格",
+    "one_liner": "剪纸般粗粝几何形、强符号、极少元素"
+   },
+   {
+    "slug": "handraw-068",
+    "name_zh": "自由剪纸色块人物",
+    "name_en": "Freeform Cut-Paper Figure",
+    "category": "手绘艺术风格",
+    "one_liner": "剪纸色块、自由人体、极简轮廓、大面积纯色"
+   },
+   {
+    "slug": "handraw-225",
+    "name_zh": "剪纸拼贴纸感绘本",
+    "name_en": "Textured Cut-Paper Collage Storybook",
+    "category": "手绘艺术风格",
+    "one_liner": "复古手工剪纸拼贴绘本风、几何块面切割与质朴纸张撕边肌理、多层纹理纸张套叠、复古哑光大地与红黄色系、简练图形化的人物肖像与版画手工感"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "bergman-wild-strawberries",
+    "director_zh": "英格玛·伯格曼",
+    "title_zh": "野草莓",
+    "year": 1957,
+    "one_liner": "**没有中间调的梦境**——过曝的白与深黑并置，回忆被拍成一种刺眼的亮。"
+   },
+   {
+    "slug": "lynch-mulholland-drive",
+    "director_zh": "大卫·林奇",
+    "title_zh": "穆赫兰道",
+    "year": 2001,
+    "one_liner": "**暖琥珀的夜与冷蓝的幻**——同一场戏换一套色温就是另一层现实。"
+   },
+   {
+    "slug": "malick-days-of-heaven",
+    "director_zh": "泰伦斯·马力克",
+    "title_zh": "天堂之日",
+    "year": 1978,
+    "one_liner": "**全片在魔幻时刻实拍**——麦田的金、天空的橙紫与逆光剪影，自然光摄影的公共标杆。"
+   }
+  ],
+  "top": {
+   "slug": "handraw-063",
+   "name": "剪纸粗粝现代图形",
+   "positive": " hand-drawn illustration, Rough Cut-Paper Modernist Graphic, reference style label: Saul Bass, flat graphic lighting, minimal modelling, colour follows the group's base palette, poster-like balance, bold readable silhouette, big shapes first, geometric simplification, cool, fashionable, detached",
+   "negative": "3d render, cgi, photorealism, plastic skin, over-rendered detail, glossy specular highlights, hdr, watermark, signature, intricate detail, muddy colour mixing, harsh 3d volume",
+   "visual": {
+    "色彩": "组级底色（该条 traits 未标注具体用色） ⟨组⟩",
+    "光影": "平光、图形化，几乎不做体积塑造 ⟨组⟩",
+    "笔触": "几何 ⟨条⟩",
+    "构图": "海报式平衡，外轮廓清楚，大形优先 ⟨组⟩",
+    "材质": "现代平面插画，平涂色块 + 手绘边缘，带孔版印刷感 ⟨组⟩",
+    "情绪": "冷静、时尚、疏离 ⟨组⟩"
+   },
+   "images": 1,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "水彩湿画法",
+  "script": "雨天车窗，人物模糊，颜色在玻璃上洇开。",
+  "query": "水彩 湿画 雨",
+  "style_hits": [
+   {
+    "slug": "handraw-021",
+    "name_zh": "细黑线柔和水彩点染",
+    "name_en": "Watercolor Handwritten Life Notes",
+    "category": "手绘艺术风格",
+    "one_liner": "极简女性人物、细黑线、细长四肢、柔和水彩点染"
+   },
+   {
+    "slug": "handraw-036",
+    "name_zh": "墨线水彩松散绘本",
+    "name_en": "Loose Ink-and-Wash Storybook",
+    "category": "手绘艺术风格",
+    "one_liner": "抖动墨线、松散水彩、四肢夸张、动作极灵、快速速写感"
+   },
+   {
+    "slug": "handraw-039",
+    "name_zh": "复古水彩暖调绘本",
+    "name_en": "Warm Vintage Line-and-Wash",
+    "category": "手绘艺术风格",
+    "one_liner": "古典细线、水彩旧书感、安静角色、温暖生活气息"
+   },
+   {
+    "slug": "handraw-042",
+    "name_zh": "自然主义水彩动物绘本",
+    "name_en": "Naturalist Watercolor Animal Storybook",
+    "category": "手绘艺术风格",
+    "one_liner": "精细水彩、自然主义动物、古典绘本、柔和纸张感"
+   },
+   {
+    "slug": "handraw-044",
+    "name_zh": "怪趣墨线水彩童话",
+    "name_en": "Quirky Ink-and-Watercolor Tale",
+    "category": "手绘艺术风格",
+    "one_liner": "怪趣人物、墨线、水彩、不规则比例、现代童话"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "mizoguchi-ugetsu",
+    "director_zh": "沟口健二",
+    "title_zh": "雨月物语",
+    "year": 1953,
+    "one_liner": "**一卷式长镜横移**——雾与湖面把志怪拍成水墨，镜头从不切而是滑过去。"
+   },
+   {
+    "slug": "fincher-se7en",
+    "director_zh": "大卫·芬奇",
+    "title_zh": "七宗罪",
+    "year": 1995,
+    "one_liner": "**漂白与压暗**——永远在下雨的城市，光进不来，画面脏、绿、湿。"
+   },
+   {
+    "slug": "bong-memories-of-murder",
+    "director_zh": "奉俊昊",
+    "title_zh": "杀人回忆",
+    "year": 2003,
+    "one_liner": "**土黄稻田与灰天**——韩国乡野被拍成压抑的色谱，尾声那次直视镜头是构图名场面。"
+   },
+   {
+    "slug": "bong-mother",
+    "director_zh": "奉俊昊",
+    "title_zh": "母亲",
+    "year": 2009,
+    "one_liner": "**草药的绿与大地的黄**——奉俊昊把田野拍成一种药理般的颜色，光总在人物的背后。"
+   },
+   {
+    "slug": "bong-parasite",
+    "director_zh": "奉俊昊",
+    "title_zh": "寄生虫",
+    "year": 2019,
+    "one_liner": "**垂直的空间政治**——用楼梯和窗户讲阶级，光线的冷暖就是楼层。"
+   }
+  ],
+  "top": {
+   "slug": "handraw-021",
+   "name": "细黑线柔和水彩点染",
+   "positive": " hand-drawn illustration, Watercolor Handwritten Life Notes, reference style label: Mari Andrew, flat even lighting, no cast shadows, plain white background, red accents, negative space, fine black linework, soft watercolour washes, paper surface, deadpan, awkward, absurd humour",
+   "negative": "3d render, cgi, photorealism, plastic skin, over-rendered detail, glossy specular highlights, hdr, watermark, signature, sweet cutesy smile, generic chibi face, airbrushed finish",
+   "visual": {
+    "色彩": "白底、红 ⟨条⟩",
+    "光影": "平光，没有方向性阴影（漫画是纸面印刷媒介） ⟨组⟩",
+    "笔触": "细黑线 ⟨条⟩",
+    "构图": "留白 ⟨条⟩",
+    "材质": "柔和水彩、纸张质感 ⟨条⟩",
+    "情绪": "冷面、尴尬或荒诞的幽默 ⟨组⟩"
+   },
+   "images": 1,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "三渲二",
+  "script": "赛博都市，少女奔跑，二维质感三维运镜。",
+  "query": "三渲二 赛博 少女",
+  "style_hits": [
+   {
+    "slug": "handraw-093",
+    "name_zh": "八十年代都市波普少女",
+    "name_en": "80s Clean-Line Urban Pop Girl",
+    "category": "手绘艺术风格",
+    "one_liner": "清线都市少女、80s 时尚、大块留白、Pop 色"
+   },
+   {
+    "slug": "handraw-151",
+    "name_zh": "网络少女生活漫画",
+    "name_en": "Internet Girl-Life Story Comic",
+    "category": "手绘艺术风格",
+    "one_liner": "网络少女漫画、清晰情绪、生活叙事"
+   },
+   {
+    "slug": "handraw-180",
+    "name_zh": "昭和杂志复古少女",
+    "name_en": "Showa Retro Girl Illustration",
+    "category": "手绘艺术风格",
+    "one_liner": "昭和杂志人物、旧印刷、有限色、复古少女"
+   },
+   {
+    "slug": "handraw-181",
+    "name_zh": "平成少女手帐插画",
+    "name_en": "Heisei Girls Diary Illustration",
+    "category": "手绘艺术风格",
+    "one_liner": "90s–00s 手帐、贴纸、圆珠笔、少女杂志感"
+   },
+   {
+    "slug": "handraw-239",
+    "name_zh": "八十年代末赛博朋克赛璐珞",
+    "name_en": "Late-80s Cyberpunk Dark OVA Cel Anime",
+    "category": "手绘艺术风格",
+    "one_liner": "80年代末日本黑暗赛博朋克OVA赛璐珞动画风、锐利手绘勾线、浓郁阴郁的丙烯手绘背景、高对比度硬光影、冷艳魅惑的女性肖像与黄金时代动画胶片质感"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "anime-ghost-in-the-shell",
+    "director_zh": "押井守",
+    "title_zh": "攻壳机动队",
+    "year": 1995,
+    "one_liner": "**把赛博朋克拍成安静的城市观察**——香港式招牌与冷绿水面，人物沉默地漂在运河上。"
+   },
+   {
+    "slug": "ridley-scott-blade-runner",
+    "director_zh": "雷德利·斯科特",
+    "title_zh": "银翼杀手",
+    "year": 1982,
+    "one_liner": "**烟、雨、霓虹与金字塔光束**——赛博朋克视觉的定义者，光从巨构建筑里倾泻下来。"
+   }
+  ],
+  "top": {
+   "slug": "handraw-093",
+   "name": "八十年代都市波普少女",
+   "positive": " hand-drawn illustration, 80s Clean-Line Urban Pop Girl, reference style label: Hisashi Eguchi, soft diffused light with a gentle rim, bold clashing colour pairing, negative space, defined contour, flat colour fills, fashionable",
+   "negative": "3d render, cgi, photorealism, plastic skin, over-rendered detail, glossy specular highlights, hdr, watermark, signature, 3d anime render, over-sharpened line art",
+   "visual": {
+    "色彩": "撞色 ⟨条⟩",
+    "光影": "柔和漫射光，轻微轮廓光 ⟨组⟩",
+    "笔触": "轮廓、平涂 ⟨条⟩",
+    "构图": "留白 ⟨条⟩",
+    "材质": "日系数码插画，干净线稿 + 柔和的赛璐璐或水彩上色 ⟨组⟩",
+    "情绪": "时尚 ⟨条⟩"
+   },
+   "images": 1,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "定格动画",
+  "script": "毛毡狐狸在苔藓森林里找月亮。",
+  "query": "毛毡 定格 狐狸",
+  "style_hits": [
+   {
+    "slug": "handraw-221",
+    "name_zh": "毛毡针织定格人偶",
+    "name_en": "Tactile Felt & Knitted 3D Puppet",
+    "category": "手绘艺术风格",
+    "one_liner": "定格动画式手工毛毡与针织3D人偶、温润质朴的毛线与布料绒毛纤维肌理、童趣复古粉彩色调、夸张头身比与古怪时尚着装、触感真实的微缩实体模型感"
+   },
+   {
+    "slug": "handraw-224",
+    "name_zh": "七十年代羊毛黏土定格人偶",
+    "name_en": "Retro 70s Tactile Wool & Clay Stop-Motion Puppet",
+    "category": "手绘艺术风格",
+    "one_liner": "70年代复古定格动画人偶风、温润黏土与羊羔绒/颗粒毛圈布料触感、暖调复古暖棕与姜黄配色、朴拙可爱的五官与夸张大脚大耳、怀旧儿童剧集的微缩实体感"
+   },
+   {
+    "slug": "handraw-234",
+    "name_zh": "粗针马海毛定格人偶",
+    "name_en": "Chunky Knit Mohair Stop-Motion Puppet",
+    "category": "手绘艺术风格",
+    "one_liner": "定格动画式粗针马海毛毛衣人偶风、逼真细腻的毛圈毛线编织与毛绒长毛纤维肌理、冷脸呆萌的死鱼眼黑框眼镜宅男造型、夸张长款大衣与修长小腿、微缩实体手办质感"
+   },
+   {
+    "slug": "post-minimalism",
+    "name_zh": "后极简主义",
+    "name_en": "Post-Minimalism",
+    "category": "先锋·当代·后现代",
+    "one_liner": "极简的形体还在，但材料和过程回来了：柔软、下垂、重复到疲惫。"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "kubrick-barry-lyndon",
+    "director_zh": "斯坦利·库布里克",
+    "title_zh": "巴里·林登",
+    "year": 1975,
+    "one_liner": "**用烛光拍夜景**——整部片像一幅会动的 18 世纪油画，每个定格都是绘画。"
+   }
+  ],
+  "top": {
+   "slug": "handraw-221",
+   "name": "毛毡针织定格人偶",
+   "positive": " hand-drawn illustration, Tactile Felt & Knitted 3D Puppet, reference style label: OscarAI, flat even lighting, no strong direction, pastel palette, clear silhouette, uncluttered, hand-drawn illustration, ink and colour on paper, childlike and playful, fashionable, retro",
+   "negative": "3d render, cgi, photorealism, plastic skin, over-rendered detail, glossy specular highlights, hdr, watermark, signature, photorealistic finish, over-painted look",
+   "visual": {
+    "色彩": "粉彩 ⟨条⟩",
+    "光影": "平光、无明显方向性 ⟨组⟩",
+    "笔触": "手绘插画，墨水与颜料在纸上 ⟨组⟩",
+    "构图": "外轮廓清楚、画面不拥挤 ⟨组⟩",
+    "材质": "手绘插画，墨水与颜料在纸上 ⟨组⟩",
+    "情绪": "童趣、时尚、复古 ⟨条⟩"
+   },
+   "images": 1,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "黑色电影",
+  "script": "1940s 侦探办公室，百叶窗光，烟。",
+  "query": "黑色电影 侦探 百叶窗",
+  "style_hits": [
+   {
+    "slug": "film-noir",
+    "name_zh": "黑色电影",
+    "name_en": "Film Noir",
+    "category": "数字·亚文化·摄影美学",
+    "one_liner": "黑白、雨夜、百叶窗的影子：道德模糊被拍成了光影结构。"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "fincher-se7en",
+    "director_zh": "大卫·芬奇",
+    "title_zh": "七宗罪",
+    "year": 1995,
+    "one_liner": "**漂白与压暗**——永远在下雨的城市，光进不来，画面脏、绿、湿。"
+   },
+   {
+    "slug": "hitchcock-vertigo",
+    "director_zh": "阿尔弗雷德·希区柯克",
+    "title_zh": "迷魂记",
+    "year": 1958,
+    "one_liner": "**绿与红的病态对撞**——滤镜化的旧金山，彩色黑色电影从此有了样板。"
+   },
+   {
+    "slug": "melville-le-samourai",
+    "director_zh": "让-皮埃尔·梅尔维尔",
+    "title_zh": "独行杀手",
+    "year": 1967,
+    "one_liner": "**灰蓝与米色的极简冷调**——风衣与帽子的剪影配色，是黑色电影的现代版。"
+   },
+   {
+    "slug": "welles-touch-of-evil",
+    "director_zh": "奥逊·威尔斯",
+    "title_zh": "历劫佳人",
+    "year": 1958,
+    "one_liner": "**开场三分钟长镜**——高对比黑白与广角畸变，黑色电影的最后一次狂欢。"
+   }
+  ],
+  "top": {
+   "slug": "film-noir",
+   "name": "黑色电影",
+   "positive": " film noir, 1940s black and white cinematography, chiaroscuro lighting, venetian blind shadows, dutch angle, smoky atmosphere, hardboiled mood, single hard key light, blinds stripe shadows, volumetric light through smoke, wet street neon reflection, deep crushed blacks, pure monochrome, extreme contrast, blown highlights, deep black shadows, tilted dutch angle, low angle, figure sliced by shadow, mirrors and reflections, 35mm black and white film, visible grain, wet asphalt, smoke, rain, fatalistic, alienated, dangerous, morally ambiguous melancholy",
+   "negative": "colour, bright cheerful lighting, flat even exposure, daylight comedy, pastel, low contrast, modern digital clean",
+   "visual": {
+    "色彩": "纯黑白，极端对比（高光过曝、暗部全黑）",
+    "光影": "硬光单源、百叶窗阴影、烟雾中的光柱、霓虹招牌的湿反光",
+    "笔触": "不适用——摄影媒介，颗粒感明显",
+    "构图": "倾斜构图、低角度、人物被阴影切割、镜子与倒影",
+    "材质": "黑白胶片颗粒、湿沥青、烟雾、雨、玻璃",
+    "情绪": "宿命、疏离、危险、道德模糊的忧郁"
+   },
+   "images": 0,
+   "has_images": false
+  }
+ },
+ {
+  "genre": "浮世绘",
+  "script": "江户夜雨，桥上行人与灯笼。",
+  "query": "浮世绘 夜雨 桥",
+  "style_hits": [
+   {
+    "slug": "ukiyo-e",
+    "name_zh": "浮世绘",
+    "name_en": "Ukiyo-e",
+    "category": "东亚·南亚·伊斯兰",
+    "one_liner": "江户的平面设计：无阴影、粗轮廓、大胆裁切，直接塑造了梵高和现代海报。"
+   },
+   {
+    "slug": "shin-hanga",
+    "name_zh": "新版画",
+    "name_en": "Shin-hanga",
+    "category": "东亚·南亚·伊斯兰",
+    "one_liner": "浮世绘的复活：保留传统分工，但加上西方光影与浪漫情绪。"
+   },
+   {
+    "slug": "japonism",
+    "name_zh": "日本主义",
+    "name_en": "Japonism",
+    "category": "西方古典与近代",
+    "one_liner": "浮世绘登陆巴黎：欧洲画家第一次学会用平面、留白和裁切来看世界。"
+   },
+   {
+    "slug": "sosaku-hanga",
+    "name_zh": "创作版画",
+    "name_en": "Sōsaku-hanga",
+    "category": "东亚·南亚·伊斯兰",
+    "one_liner": "一个人完成全部工序：自己画、自己刻、自己印，版画从此是个人表达。"
+   },
+   {
+    "slug": "superflat",
+    "name_zh": "超扁平",
+    "name_en": "Superflat",
+    "category": "现代主义与战后",
+    "one_liner": "把动漫、浮世绘和消费文化压成同一个平面：可爱与暴力没有边界。"
+   }
+  ],
+  "film_hits": [
+   {
+    "slug": "kobayashi-kwaidan",
+    "director_zh": "小林正树",
+    "title_zh": "怪谈",
+    "year": 1964,
+    "one_liner": "**绘景式的舞台感**——雾、血红的天空与平涂背景，把怪谈拍成会动的浮世绘。"
+   },
+   {
+    "slug": "kurosawa-throne-of-blood",
+    "director_zh": "黑泽明",
+    "title_zh": "蜘蛛巢城",
+    "year": 1957,
+    "one_liner": "**能剧式静止与雾中森林**——把麦克白做成浮世绘般的构图，动作被压成仪式。"
+   }
+  ],
+  "top": {
+   "slug": "ukiyo-e",
+   "name": "浮世绘",
+   "positive": "ukiyo-e woodblock print, japanese edo period, flat colour planes, bold ink outlines, no shading, hokusai and hiroshige style, no cast shadows, flat unmodulated colour, indigo prussian blue and vermilion red and ochre yellow and sumi black ink, washi paper cream, asymmetric diagonal composition, bold cropping, foreground element framing subject, layered planes for depth, decorative mood, woodblock print, washi paper fibre",
+   "negative": "3d shading, cast shadows, gradient mesh, oil painting texture, western perspective, photorealistic, glow, bokeh",
+   "visual": {
+    "色彩": "靛蓝（普鲁士蓝）、朱红、赭黄、墨黑、米纸底；色块干净平整",
+    "光影": "无阴影、无体积光；光靠颜色和留白暗示",
+    "笔触": "版画式的平涂 + 有力度的墨线；线条本身有粗细节奏",
+    "构图": "非对称、斜向、被裁切的前景元素（帘、枝、浪）框住主题",
+    "材质": "木版画、和纸纤维、墨线、套色印刷的轻微错位",
+    "情绪": "明快、装饰性、有时幽默或怪诞"
+   },
+   "images": 6,
+   "has_images": true
+  }
+ },
+ {
+  "genre": "印象派",
+  "script": "夏日河岸，朋友野餐，光斑。",
+  "query": "印象派 野餐 河岸",
+  "style_hits": [
+   {
+    "slug": "post-impressionism",
+    "name_zh": "后印象派",
+    "name_en": "Post-Impressionism",
+    "category": "西方古典与近代",
+    "one_liner": "从印象派出发，但把光和色换成结构、象征和情绪。"
+   },
+   {
+    "slug": "neo-impressionism",
+    "name_zh": "新印象派（点彩）",
+    "name_en": "Neo-Impressionism",
+    "category": "西方古典与近代",
+    "one_liner": "把印象派的直觉变成科学：用纯色小点让眼睛自己调色。"
+   },
+   {
+    "slug": "impressionism",
+    "name_zh": "印象派",
+    "name_en": "Impressionism",
+    "category": "西方古典与近代",
+    "one_liner": "不管物体长什么样，只记录光在那一秒的样子。"
+   },
+   {
+    "slug": "venetian-school",
+    "name_zh": "威尼斯画派",
+    "name_en": "Venetian School",
+    "category": "西方古典与近代",
+    "one_liner": "不画线条，用颜色本身造形——油画史上第一次「色彩优先」。"
+   },
+   {
+    "slug": "naturalism",
+    "name_zh": "自然主义",
+    "name_en": "Naturalism",
+    "category": "西方古典与近代",
+    "one_liner": "比现实主义更冷：把人物当成生物来观察，环境决定命运。"
+   }
+  ],
+  "film_hits": [],
+  "top": {
+   "slug": "post-impressionism",
+   "name": "后印象派",
+   "positive": "post-impressionism oil painting, expressive colour, flattened planes, directional brushwork, bold outlines, subjective vision, light expressed as colour intensity, highly saturated non-naturalistic palette, chrome yellow and cobalt blue and emerald green and vermilion, flattened pictorial space, decorative patterning, intense and subjective mood, oil on canvas, thick impasto ridges",
+   "negative": "photorealism, naturalistic colour, soft gradients, airbrush, 3d render, muted desaturated, black shadows",
+   "visual": {
+    "色彩": "高饱和、非自然：梵高的铬黄与钴蓝，高更的纯色平涂",
+    "光影": "光被内化为色彩强度，不再依赖真实光源",
+    "笔触": "厚涂 + 明确方向：短促排列、漩涡、色块边界",
+    "构图": "平面化空间，多视点，装饰性边框，留白与色块并置",
+    "材质": "极厚 impasto，颜料堆成沟壑；或高更式的平坦哑光",
+    "情绪": "强烈、主观、不安或神秘"
+   },
+   "images": 6,
+   "has_images": true
+  }
+ }
+]

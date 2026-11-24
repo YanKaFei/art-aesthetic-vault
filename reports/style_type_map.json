@@ -1,0 +1,3935 @@
+{
+ "counts": {
+  "descriptive_style|illustration": 274,
+  "technique|animation": 2,
+  "descriptive_style|internet_aesthetic": 9,
+  "historical_movement|": 92,
+  "regional_tradition|": 15,
+  "visual_language|": 5,
+  "medium|": 2,
+  "descriptive_style|speculative": 6,
+  "visual_language|design": 4,
+  "regional_tradition|craft": 3,
+  "visual_language|photography": 6,
+  "technique|": 2,
+  "cinematic_style|": 1
+ },
+ "rows": [
+  {
+   "name": "2D动画长片角色概念",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘261",
+    "手绘261",
+    "Charming 2D Animation Feature Character Visdev"
+   ]
+  },
+  {
+   "name": "90 年代复古动画",
+   "style_type": "technique",
+   "subtype": "animation",
+   "synonyms": [
+    "Retro 90s Anime"
+   ]
+  },
+  {
+   "name": "Q版轻幽默魔性漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘205",
+    "手绘205",
+    "魔性幽默漫画风"
+   ]
+  },
+  {
+   "name": "Y2K 千禧美学",
+   "style_type": "descriptive_style",
+   "subtype": "internet_aesthetic",
+   "synonyms": [
+    "Y2K Aesthetic"
+   ]
+  },
+  {
+   "name": "七十年代欧洲动画赛璐珞",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘246",
+    "手绘246",
+    "Vintage 70s European Comic Animation Cel"
+   ]
+  },
+  {
+   "name": "七十年代羊毛黏土定格人偶",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘224",
+    "手绘224",
+    "Retro 70s Tactile Wool & Clay Stop-Motion Puppet"
+   ]
+  },
+  {
+   "name": "上海月份牌复古",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘194",
+    "手绘194",
+    "Shanghai Calendar-Poster Retro"
+   ]
+  },
+  {
+   "name": "东京街头图形女孩",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘122",
+    "手绘122",
+    "Tokyo Street Graphic Girl"
+   ]
+  },
+  {
+   "name": "东方主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Orientalism"
+   ]
+  },
+  {
+   "name": "东方奇幻绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘210",
+    "手绘210",
+    "东方奇幻绘本风"
+   ]
+  },
+  {
+   "name": "东方女性细腻线条漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘149",
+    "手绘149",
+    "Delicate Eastern Female Comic"
+   ]
+  },
+  {
+   "name": "东方美学商业插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘208",
+    "手绘208",
+    "东方美学商业插画"
+   ]
+  },
+  {
+   "name": "中世纪冷面墨线吉祥物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘200",
+    "手绘200",
+    "Mid-century Deadpan Ink Mascot"
+   ]
+  },
+  {
+   "name": "中世纪几何童话",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘061",
+    "手绘061",
+    "Midcentury Geometric Fairytale"
+   ]
+  },
+  {
+   "name": "中世纪暗黑墨线赭调",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘244",
+    "手绘244",
+    "Medieval Dark Fantasy Ink & Ochre Illustration"
+   ]
+  },
+  {
+   "name": "中叶诗意墨水水彩绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘222",
+    "手绘222",
+    "Mid-Century Poetic Ink & Watercolor Storybook"
+   ]
+  },
+  {
+   "name": "中国农民画鲜艳平涂",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘270",
+    "手绘270",
+    "Chinese Farmers Painting"
+   ]
+  },
+  {
+   "name": "中式连环画旧纸细线",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘188",
+    "手绘188",
+    "Chinese Retro Lianhuanhua"
+   ]
+  },
+  {
+   "name": "中文互联网梗漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘152",
+    "手绘152",
+    "Fast-Paced Chinese Meme Comic"
+   ]
+  },
+  {
+   "name": "交叉排线怪物绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘040",
+    "手绘040",
+    "Crosshatched Wild Storybook"
+   ]
+  },
+  {
+   "name": "伊斯兰几何纹样",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Islamic Geometric"
+   ]
+  },
+  {
+   "name": "传统文化现代社论",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘135",
+    "手绘135",
+    "Contemporary Chinese Cultural Editorial"
+   ]
+  },
+  {
+   "name": "低保真鼠绘失控大眼",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘020",
+    "手绘020",
+    "Low-Fi Frenzy Cartoon"
+   ]
+  },
+  {
+   "name": "低对比粉彩梦幻少女",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘121",
+    "手绘121",
+    "Pastel Yami-Kawaii Girly"
+   ]
+  },
+  {
+   "name": "低饱和冷面动物绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘047",
+    "手绘047",
+    "Muted Deadpan Picturebook"
+   ]
+  },
+  {
+   "name": "侘寂",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Wabi-Sabi"
+   ]
+  },
+  {
+   "name": "俄耳甫斯主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Orphism"
+   ]
+  },
+  {
+   "name": "修长无脸新中式人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘126",
+    "手绘126",
+    "Elongated New-Chinese Minimal Figure"
+   ]
+  },
+  {
+   "name": "像素艺术",
+   "style_type": "descriptive_style",
+   "subtype": "internet_aesthetic",
+   "synonyms": [
+    "Pixel Art"
+   ]
+  },
+  {
+   "name": "儿童式自由造型荒诞",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘005",
+    "手绘005",
+    "Childlike Free-Line Humor"
+   ]
+  },
+  {
+   "name": "儿童蜡笔越线拙趣",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘197",
+    "手绘197",
+    "Childlike Crayon Naive Style"
+   ]
+  },
+  {
+   "name": "先锋艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Avant-Garde"
+   ]
+  },
+  {
+   "name": "光与空间运动",
+   "style_type": "visual_language",
+   "subtype": null,
+   "synonyms": [
+    "Light and Space"
+   ]
+  },
+  {
+   "name": "八九十年代课本插图",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘271",
+    "手绘271",
+    "1980s-1990s Chinese Textbook Illustration"
+   ]
+  },
+  {
+   "name": "八十年代剑与魔法赛璐珞",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘245",
+    "手绘245",
+    "Classic 80s-90s Heroic Fantasy Cel Anime"
+   ]
+  },
+  {
+   "name": "八十年代末赛博朋克赛璐珞",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘239",
+    "手绘239",
+    "Late-80s Cyberpunk Dark OVA Cel Anime"
+   ]
+  },
+  {
+   "name": "八十年代都市波普少女",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘093",
+    "手绘093",
+    "80s Clean-Line Urban Pop Girl"
+   ]
+  },
+  {
+   "name": "六七十年代复古绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘218",
+    "手绘218",
+    "Quirky 60s-70s Retro Storybook Illustration"
+   ]
+  },
+  {
+   "name": "写意水墨古风人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘136",
+    "手绘136",
+    "Freehand Ink-Wash Ancient Figure"
+   ]
+  },
+  {
+   "name": "冷脸单格成人漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘158",
+    "手绘158",
+    "Classic Magazine Single-Panel Cartoon"
+   ]
+  },
+  {
+   "name": "冷静平涂色块正面站立",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘028",
+    "手绘028",
+    "Retro Detached American Comic"
+   ]
+  },
+  {
+   "name": "冷面风格化3D都市角色",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘227",
+    "手绘227",
+    "Deadpan Stylized 3D Urban Character"
+   ]
+  },
+  {
+   "name": "几何剪影2D动画角色",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘220",
+    "手绘220",
+    "Stylized Graphic 2D Animation Character"
+   ]
+  },
+  {
+   "name": "几何剪影高饱和绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘046",
+    "手绘046",
+    "Bold Geometric Picturebook"
+   ]
+  },
+  {
+   "name": "几何撞色时尚人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘058",
+    "手绘058",
+    "Minimal Bold-Color Fashion Geometry"
+   ]
+  },
+  {
+   "name": "几何清线欧洲人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘054",
+    "手绘054",
+    "Geometric European Clear-Line Figure"
+   ]
+  },
+  {
+   "name": "几何精密线条信息图留白",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘029",
+    "手绘029",
+    "Geometric Diagrammatic Narrative"
+   ]
+  },
+  {
+   "name": "创作版画",
+   "style_type": "medium",
+   "subtype": null,
+   "synonyms": [
+    "Sōsaku-hanga"
+   ]
+  },
+  {
+   "name": "别扭怪萌社恐手绘",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘178",
+    "手绘178",
+    "Awkward Cute"
+   ]
+  },
+  {
+   "name": "剪纸拼贴纸感绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘225",
+    "手绘225",
+    "Textured Cut-Paper Collage Storybook"
+   ]
+  },
+  {
+   "name": "剪纸粗粝现代图形",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘063",
+    "手绘063",
+    "Rough Cut-Paper Modernist Graphic"
+   ]
+  },
+  {
+   "name": "动力艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Kinetic Art"
+   ]
+  },
+  {
+   "name": "包豪斯",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Bauhaus"
+   ]
+  },
+  {
+   "name": "北欧民间稚拙绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘228",
+    "手绘228",
+    "Scandinavian Folk-Art Naive Storybook"
+   ]
+  },
+  {
+   "name": "北欧细线奇幻小人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘037",
+    "手绘037",
+    "Nordic Fine-Line Whimsy"
+   ]
+  },
+  {
+   "name": "华丽暗黑幻想人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘142",
+    "手绘142",
+    "Ornate Dark-Fantasy Figure"
+   ]
+  },
+  {
+   "name": "单格漫画极简黑线荒诞",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘025",
+    "手绘025",
+    "One-Panel Absurd Social Cartoon"
+   ]
+  },
+  {
+   "name": "卡拉瓦乔主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Caravaggisti"
+   ]
+  },
+  {
+   "name": "卡通沙龙手绘动画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘265",
+    "手绘265",
+    "Cartoon Saloon Animation Style"
+   ]
+  },
+  {
+   "name": "印象派",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Impressionism"
+   ]
+  },
+  {
+   "name": "即兴彩色怪物涂鸦",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘055",
+    "手绘055",
+    "Chaotic Color Doodle Crowd"
+   ]
+  },
+  {
+   "name": "厚涂水粉动画绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘226",
+    "手绘226",
+    "Painterly Gouache Animation Storybook"
+   ]
+  },
+  {
+   "name": "原住民艺术",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Native Art"
+   ]
+  },
+  {
+   "name": "原始涂鸦符号人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘072",
+    "手绘072",
+    "Raw Symbolic Graffiti Figure"
+   ]
+  },
+  {
+   "name": "原生艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Art Brut"
+   ]
+  },
+  {
+   "name": "原生艺术粗线人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘077",
+    "手绘077",
+    "Raw Art-Brut Figure"
+   ]
+  },
+  {
+   "name": "双色套印错版颗粒",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘167",
+    "手绘167",
+    "Two-Color Risograph Drawing"
+   ]
+  },
+  {
+   "name": "发光主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Luminism"
+   ]
+  },
+  {
+   "name": "古典主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Classicism"
+   ]
+  },
+  {
+   "name": "古典写实主义（当代）",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Classical Realism"
+   ]
+  },
+  {
+   "name": "可爱生活职场小品漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘099",
+    "手绘099",
+    "Cute Essay-Manga Everyday"
+   ]
+  },
+  {
+   "name": "合成器浪潮",
+   "style_type": "descriptive_style",
+   "subtype": "internet_aesthetic",
+   "synonyms": [
+    "Synthwave"
+   ]
+  },
+  {
+   "name": "后印象派",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Post-Impressionism"
+   ]
+  },
+  {
+   "name": "后极简主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Post-Minimalism"
+   ]
+  },
+  {
+   "name": "后现代主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Postmodernism"
+   ]
+  },
+  {
+   "name": "后绘画性抽象",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Post-Painterly Abstraction"
+   ]
+  },
+  {
+   "name": "哈德逊河派",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Hudson River School"
+   ]
+  },
+  {
+   "name": "哥特亚文化",
+   "style_type": "descriptive_style",
+   "subtype": "internet_aesthetic",
+   "synonyms": [
+    "Gothic Subculture"
+   ]
+  },
+  {
+   "name": "哥特式艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Gothic Art"
+   ]
+  },
+  {
+   "name": "唯美漫画柔和插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘203",
+    "手绘203",
+    "唯美漫画插画风"
+   ]
+  },
+  {
+   "name": "国潮奇幻建筑插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘248",
+    "手绘248",
+    "Guochao Fantasy Architectural Illustration"
+   ]
+  },
+  {
+   "name": "国潮装饰人物插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘132",
+    "手绘132",
+    "Decorative Guochao Character Illustration"
+   ]
+  },
+  {
+   "name": "国际哥特式",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "International Gothic"
+   ]
+  },
+  {
+   "name": "国风幻想插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘214",
+    "手绘214",
+    "国风幻想插画风"
+   ]
+  },
+  {
+   "name": "圆润经典日式漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘091",
+    "手绘091",
+    "Classic Rounded Manga Character"
+   ]
+  },
+  {
+   "name": "圆滚粉彩针织3D玩偶",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘237",
+    "手绘237",
+    "Chubby Pastel Knitted Toy 3D Character"
+   ]
+  },
+  {
+   "name": "圆珠笔便签小人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘176",
+    "手绘176",
+    "Notebook Margin Cartoon"
+   ]
+  },
+  {
+   "name": "域外艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Outsider Art"
+   ]
+  },
+  {
+   "name": "墨线水彩松散绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘036",
+    "手绘036",
+    "Loose Ink-and-Wash Storybook"
+   ]
+  },
+  {
+   "name": "墨西哥壁画运动",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Muralism"
+   ]
+  },
+  {
+   "name": "复古丝网几何人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘082",
+    "手绘082",
+    "Retro Silkscreen Geometric Figure"
+   ]
+  },
+  {
+   "name": "复古几何城市卡通",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘057",
+    "手绘057",
+    "Retro Geometric City Cartoon"
+   ]
+  },
+  {
+   "name": "复古厚涂水粉叙事",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘259",
+    "手绘259",
+    "Retro Gouache Narrative Character Illustration"
+   ]
+  },
+  {
+   "name": "复古商业装饰插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘067",
+    "手绘067",
+    "Decorative Retro Commercial Illustration"
+   ]
+  },
+  {
+   "name": "复古墨水水彩漫画绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘230",
+    "手绘230",
+    "Vintage Ink & Watercolor Comic Storybook"
+   ]
+  },
+  {
+   "name": "复古拼贴纸感绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘050",
+    "手绘050",
+    "Layered Vintage Storybook Collage"
+   ]
+  },
+  {
+   "name": "复古水彩暖调绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘039",
+    "手绘039",
+    "Warm Vintage Line-and-Wash"
+   ]
+  },
+  {
+   "name": "复古波普社论人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘065",
+    "手绘065",
+    "Retro Pop Editorial Figure"
+   ]
+  },
+  {
+   "name": "复古潮流插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘212",
+    "手绘212",
+    "复古潮流插画风"
+   ]
+  },
+  {
+   "name": "复古点彩像素奇幻",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘249",
+    "手绘249",
+    "Retro Pointillist Pixel Grassland Fantasy"
+   ]
+  },
+  {
+   "name": "大和绘",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Yamato-e"
+   ]
+  },
+  {
+   "name": "大地艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Land Art"
+   ]
+  },
+  {
+   "name": "大块面剪影动作喜剧",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘250",
+    "手绘250",
+    "Stylized Cinematic Action-Comedy Character"
+   ]
+  },
+  {
+   "name": "大头冷脸叛逆人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘092",
+    "手绘092",
+    "Rebellious Big-Head Deadpan Figure"
+   ]
+  },
+  {
+   "name": "大量白纸轻水彩",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘182",
+    "手绘182",
+    "Airy Transparent Watercolor"
+   ]
+  },
+  {
+   "name": "太阳朋克",
+   "style_type": "descriptive_style",
+   "subtype": "speculative",
+   "synonyms": [
+    "Solarpunk"
+   ]
+  },
+  {
+   "name": "夸张大头松散黑线冷面",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘024",
+    "手绘024",
+    "Geometric Fashion Deadpan"
+   ]
+  },
+  {
+   "name": "奇幻概念速写角色",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘238",
+    "手绘238",
+    "Quirky Fantasy Sketchbook Character Concept"
+   ]
+  },
+  {
+   "name": "奇幻艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Fantasy Art"
+   ]
+  },
+  {
+   "name": "女性主义艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Feminist Art"
+   ]
+  },
+  {
+   "name": "女生吐槽夸张漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘145",
+    "手绘145",
+    "Expressive Girl-Life Internet Comic"
+   ]
+  },
+  {
+   "name": "女生日常博客漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘102",
+    "手绘102",
+    "Friendly Girl-Diary Cartoon"
+   ]
+  },
+  {
+   "name": "奶油色社媒轻松涂鸦",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘185",
+    "手绘185",
+    "Creamy Social-Media Doodle"
+   ]
+  },
+  {
+   "name": "威尼斯画派",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Venetian School"
+   ]
+  },
+  {
+   "name": "媚俗艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Kitsch"
+   ]
+  },
+  {
+   "name": "孟菲斯设计",
+   "style_type": "visual_language",
+   "subtype": "design",
+   "synonyms": [
+    "Memphis Design"
+   ]
+  },
+  {
+   "name": "季节旅行水彩手帐",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘128",
+    "手绘128",
+    "Seasonal Travel Watercolor Diary"
+   ]
+  },
+  {
+   "name": "学院派艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Academic Art"
+   ]
+  },
+  {
+   "name": "安静低饱和日系社论",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘084",
+    "手绘084",
+    "Quiet Low-Saturation Japanese Editorial"
+   ]
+  },
+  {
+   "name": "宋代院体画",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Song Academic Painting"
+   ]
+  },
+  {
+   "name": "宋代青绿极简淡彩",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘191",
+    "手绘191",
+    "Modernized Song-Dynasty Light Color"
+   ]
+  },
+  {
+   "name": "宝丽来与胶片",
+   "style_type": "medium",
+   "subtype": null,
+   "synonyms": [
+    "Polaroid & Film"
+   ]
+  },
+  {
+   "name": "家庭速写日常观察",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘105",
+    "手绘105",
+    "Fast Family-Essay Sketch"
+   ]
+  },
+  {
+   "name": "密集小动物粗黑线夸张",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘026",
+    "手绘026",
+    "Dense Silent Physical Comedy"
+   ]
+  },
+  {
+   "name": "山海经异兽墨线角色",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘143",
+    "手绘143",
+    "Mythic Bestiary Ink Character"
+   ]
+  },
+  {
+   "name": "岭南点心生活国潮",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘193",
+    "手绘193",
+    "Cantonese Dim-Sum Guochao"
+   ]
+  },
+  {
+   "name": "工笔重彩",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Gongbi"
+   ]
+  },
+  {
+   "name": "工艺美术运动",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Arts and Crafts"
+   ]
+  },
+  {
+   "name": "巴洛克",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Baroque"
+   ]
+  },
+  {
+   "name": "帕塔蓬节奏战鼓卡通",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘263",
+    "手绘263",
+    "Patapon Remastered"
+   ]
+  },
+  {
+   "name": "干笔断裂笔刷社论",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘174",
+    "手绘174",
+    "Dry-Brush Editorial"
+   ]
+  },
+  {
+   "name": "平成少女手帐插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘181",
+    "手绘181",
+    "Heisei Girls Diary Illustration"
+   ]
+  },
+  {
+   "name": "平静冷面荒诞涂鸦",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘177",
+    "手绘177",
+    "Deadpan Doodle"
+   ]
+  },
+  {
+   "name": "废土风",
+   "style_type": "descriptive_style",
+   "subtype": "speculative",
+   "synonyms": [
+    "Wasteland"
+   ]
+  },
+  {
+   "name": "强配色神秘时尚图形",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘123",
+    "手绘123",
+    "Mystic Fashion Character Graphic"
+   ]
+  },
+  {
+   "name": "当代文人水墨漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘268",
+    "手绘268",
+    "Contemporary Literati Ink Cartoon"
+   ]
+  },
+  {
+   "name": "当代艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Contemporary Art"
+   ]
+  },
+  {
+   "name": "当代都市科技商业人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘154",
+    "手绘154",
+    "Contemporary Urban-Tech Character Illustration"
+   ]
+  },
+  {
+   "name": "形而上绘画",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Metaphysical Art"
+   ]
+  },
+  {
+   "name": "彩色马克笔童话人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘114",
+    "手绘114",
+    "Playful Marker Fairytale Character"
+   ]
+  },
+  {
+   "name": "彩铅纸纹生活日记",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘169",
+    "手绘169",
+    "Colored Pencil Diary"
+   ]
+  },
+  {
+   "name": "怪诞古典漫画肖像",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘074",
+    "手绘074",
+    "Grotesque Classical-Comic Portrait"
+   ]
+  },
+  {
+   "name": "怪趣墨线水彩童话",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘044",
+    "手绘044",
+    "Quirky Ink-and-Watercolor Tale"
+   ]
+  },
+  {
+   "name": "扁平几何粗线电视动画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘262",
+    "手绘262",
+    "South Park Animation Style"
+   ]
+  },
+  {
+   "name": "手帐小人物生活涂鸦",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘098",
+    "手绘098",
+    "Notebook Lifestyle Doodle"
+   ]
+  },
+  {
+   "name": "手撕纸拼贴插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘273",
+    "手绘273",
+    "Hand-Torn Paper Collage Illustration"
+   ]
+  },
+  {
+   "name": "手绘火柴人漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘274",
+    "手绘274",
+    "Hand-Drawn Stick Figure Cartoon"
+   ]
+  },
+  {
+   "name": "抒情抽象",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Lyrical Abstraction"
+   ]
+  },
+  {
+   "name": "抽象艺术",
+   "style_type": "visual_language",
+   "subtype": null,
+   "synonyms": [
+    "Abstract Art"
+   ]
+  },
+  {
+   "name": "抽象表现主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Abstract Expressionism"
+   ]
+  },
+  {
+   "name": "抽象连续线人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘070",
+    "手绘070",
+    "Abstract Continuous-Line Figure"
+   ]
+  },
+  {
+   "name": "拉斐尔前派",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Pre-Raphaelite"
+   ]
+  },
+  {
+   "name": "拙趣怪味成人手绘",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘179",
+    "手绘179",
+    "Heta-Uma"
+   ]
+  },
+  {
+   "name": "拜占庭艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Byzantine Art"
+   ]
+  },
+  {
+   "name": "拟人动物职业绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘038",
+    "手绘038",
+    "Busy Anthropomorphic Everyday World"
+   ]
+  },
+  {
+   "name": "故意画坏荒诞粗糙黑线",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘011",
+    "手绘011",
+    "Deliberately Bad Absurd Doodle"
+   ]
+  },
+  {
+   "name": "故意笨拙极简线冷幽默",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘004",
+    "手绘004",
+    "Awkward Minimal Ink Cartoon"
+   ]
+  },
+  {
+   "name": "敦煌壁画",
+   "style_type": "regional_tradition",
+   "subtype": "craft",
+   "synonyms": [
+    "Dunhuang Murals"
+   ]
+  },
+  {
+   "name": "数字艺术",
+   "style_type": "descriptive_style",
+   "subtype": "internet_aesthetic",
+   "synonyms": [
+    "Digital Art"
+   ]
+  },
+  {
+   "name": "文艺复兴",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Renaissance"
+   ]
+  },
+  {
+   "name": "斑点主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Tachisme"
+   ]
+  },
+  {
+   "name": "断续墨线即兴快速手绘",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘156",
+    "手绘156",
+    "Loose Ink"
+   ]
+  },
+  {
+   "name": "断裂细瘦情绪人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘076",
+    "手绘076",
+    "Angular Expressive Figure Line"
+   ]
+  },
+  {
+   "name": "新中式工笔月份牌",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘254",
+    "手绘254",
+    "New Chinese Gongbi & Shanghai Vintage Fantasy"
+   ]
+  },
+  {
+   "name": "新中式水墨小人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘192",
+    "手绘192",
+    "New-Chinese Tiny Ink Figures"
+   ]
+  },
+  {
+   "name": "新几何",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Neo-Geo"
+   ]
+  },
+  {
+   "name": "新印象派（点彩）",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Neo-Impressionism"
+   ]
+  },
+  {
+   "name": "新古典主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Neoclassicism"
+   ]
+  },
+  {
+   "name": "新国潮平面工笔",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘189",
+    "手绘189",
+    "New-Guochao Flat Gongbi"
+   ]
+  },
+  {
+   "name": "新国风东方奇幻角色",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘140",
+    "手绘140",
+    "Modern Eastern Fantasy Character"
+   ]
+  },
+  {
+   "name": "新国风流畅线条插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘131",
+    "手绘131",
+    "Modern New-Guofeng Flat-Line Illustration"
+   ]
+  },
+  {
+   "name": "新客观主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "New Objectivity"
+   ]
+  },
+  {
+   "name": "新波普",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Neo-Pop"
+   ]
+  },
+  {
+   "name": "新浪漫主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Neo-Romanticism"
+   ]
+  },
+  {
+   "name": "新版画",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Shin-hanga"
+   ]
+  },
+  {
+   "name": "新艺术海报人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘075",
+    "手绘075",
+    "Flat Belle-Époque Poster Figure"
+   ]
+  },
+  {
+   "name": "新艺术运动",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Art Nouveau"
+   ]
+  },
+  {
+   "name": "新表现主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Neo-Expressionism"
+   ]
+  },
+  {
+   "name": "新达达",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Neo-Dada"
+   ]
+  },
+  {
+   "name": "无形式艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Art Informel"
+   ]
+  },
+  {
+   "name": "无表情黑白极简人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘086",
+    "手绘086",
+    "Cool Minimal Black-and-White Figure"
+   ]
+  },
+  {
+   "name": "日常女性蓬松手绘线稿",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘022",
+    "手绘022",
+    "Flat Everyday Women Lifestyle"
+   ]
+  },
+  {
+   "name": "日式低饱和生活插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘162",
+    "手绘162",
+    "Japanese Magazine Essay Illustration"
+   ]
+  },
+  {
+   "name": "日式动画赛璐璐",
+   "style_type": "technique",
+   "subtype": "animation",
+   "synonyms": [
+    "Anime Cel"
+   ]
+  },
+  {
+   "name": "日式反转四格漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘163",
+    "手绘163",
+    "Japanese Offbeat Four-Panel Cartoon"
+   ]
+  },
+  {
+   "name": "日式手帐小人物涂鸦",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘161",
+    "手绘161",
+    "Japanese Notebook Doodle"
+   ]
+  },
+  {
+   "name": "日式脱力极细线漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘160",
+    "手绘160",
+    "Japanese Deadpan Loose-Line Cartoon"
+   ]
+  },
+  {
+   "name": "日本主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Japonism"
+   ]
+  },
+  {
+   "name": "日本水墨画（禅画）",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Suiboku-ga"
+   ]
+  },
+  {
+   "name": "日系杂志细线淡彩",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘111",
+    "手绘111",
+    "Soft Magazine Line-and-Wash"
+   ]
+  },
+  {
+   "name": "早期尼德兰绘画",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Early Netherlandish"
+   ]
+  },
+  {
+   "name": "早期文艺复兴",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Early Renaissance"
+   ]
+  },
+  {
+   "name": "时尚女性插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘216",
+    "手绘216",
+    "时尚女性插画风"
+   ]
+  },
+  {
+   "name": "时尚穿搭速写少女",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘095",
+    "手绘095",
+    "Fashion Diary Sketch Girl"
+   ]
+  },
+  {
+   "name": "时尚编辑摄影",
+   "style_type": "visual_language",
+   "subtype": "photography",
+   "synonyms": [
+    "Fashion Editorial"
+   ]
+  },
+  {
+   "name": "昭和咖啡馆钢笔淡彩",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘184",
+    "手绘184",
+    "Kissaten Retro Sketch"
+   ]
+  },
+  {
+   "name": "昭和圆润商业卡通",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘087",
+    "手绘087",
+    "Showa Retro Commercial Cartoon"
+   ]
+  },
+  {
+   "name": "昭和家庭日常漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘089",
+    "手绘089",
+    "Showa Everyday Family Comic"
+   ]
+  },
+  {
+   "name": "昭和杂志复古少女",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘180",
+    "手绘180",
+    "Showa Retro Girl Illustration"
+   ]
+  },
+  {
+   "name": "暖调复古儿童绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘219",
+    "手绘219",
+    "Charming Vintage Storybook Illustration"
+   ]
+  },
+  {
+   "name": "暗黑学院",
+   "style_type": "descriptive_style",
+   "subtype": "internet_aesthetic",
+   "synonyms": [
+    "Dark Academia"
+   ]
+  },
+  {
+   "name": "朋克墨线文字社论",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘073",
+    "手绘073",
+    "Punk Ink-and-Text Editorial"
+   ]
+  },
+  {
+   "name": "未来主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Futurism"
+   ]
+  },
+  {
+   "name": "本土主义（拉丁美洲）",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Indigenism"
+   ]
+  },
+  {
+   "name": "杂志涂鸦波普覆盖",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘056",
+    "手绘056",
+    "Pop Magazine Doodle Overlay"
+   ]
+  },
+  {
+   "name": "松散墨水水粉绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘243",
+    "手绘243",
+    "Loose Ink & Gouache Storybook Studio"
+   ]
+  },
+  {
+   "name": "松散弹性墨线儿童表情",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘034",
+    "手绘034",
+    "Elastic Sunday Strip"
+   ]
+  },
+  {
+   "name": "松散法式墨线随意坐姿",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘032",
+    "手绘032",
+    "Loose French Improvised Ink"
+   ]
+  },
+  {
+   "name": "松散黑线怪萌冷幽默",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘001",
+    "手绘001",
+    "Playful Deadpan Doodle"
+   ]
+  },
+  {
+   "name": "极小几何冷面文学梗",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘010",
+    "手绘010",
+    "Geometric Literary Deadpan"
+   ]
+  },
+  {
+   "name": "极少线条优雅少女",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘107",
+    "手绘107",
+    "Elegant Sparse-Line Girl"
+   ]
+  },
+  {
+   "name": "极少线条视觉隐喻",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘157",
+    "手绘157",
+    "Conceptual Line Drawing"
+   ]
+  },
+  {
+   "name": "极端几何自然角色",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘062",
+    "手绘062",
+    "Ultra-Geometric Nature Character"
+   ]
+  },
+  {
+   "name": "极端比例弯曲绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘041",
+    "手绘041",
+    "Bendy Absurd Storybook"
+   ]
+  },
+  {
+   "name": "极简主义设计",
+   "style_type": "visual_language",
+   "subtype": "design",
+   "synonyms": [
+    "Minimalist Design"
+   ]
+  },
+  {
+   "name": "极简主义（艺术）",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Minimalism"
+   ]
+  },
+  {
+   "name": "极简人物线稿柔和色块",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘015",
+    "手绘015",
+    "Soft Relationship Editorial Line Art"
+   ]
+  },
+  {
+   "name": "极简反逻辑日常漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘097",
+    "手绘097",
+    "Yuru-Surreal Minimal Everyday Cartoon"
+   ]
+  },
+  {
+   "name": "极简古怪图形动画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘106",
+    "手绘106",
+    "Minimal Quirky Motion Character"
+   ]
+  },
+  {
+   "name": "极简圆头面无表情对话",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘018",
+    "手绘018",
+    "Minimal Deadpan Dialogue Cartoon"
+   ]
+  },
+  {
+   "name": "极简女生日常细线",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘112",
+    "手绘112",
+    "Minimal Daily-Life Girl Line"
+   ]
+  },
+  {
+   "name": "极简报纸漫画低动作",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘033",
+    "手绘033",
+    "Minimal Newspaper Comic"
+   ]
+  },
+  {
+   "name": "极简有机粉彩社论",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘229",
+    "手绘229",
+    "Minimalist Organic Pastel Editorial"
+   ]
+  },
+  {
+   "name": "极简毛笔白底漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘267",
+    "手绘267",
+    "Kobayashi Manga Minimal Ink Style"
+   ]
+  },
+  {
+   "name": "极简水墨红黑撞色",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘255",
+    "手绘255",
+    "Modern Minimalist Sumi-e & Red Gouache Illustration"
+   ]
+  },
+  {
+   "name": "极简法式诗意线描",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘253",
+    "手绘253",
+    "Minimalist Poetic Sempé Ink Doodle"
+   ]
+  },
+  {
+   "name": "极简温暖叙事插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘207",
+    "手绘207",
+    "极简温暖叙事风"
+   ]
+  },
+  {
+   "name": "极简线描连续线隐喻",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘002",
+    "手绘002",
+    "Conceptual Continuous-Line Editorial"
+   ]
+  },
+  {
+   "name": "极简视觉双关脑洞构图",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘012",
+    "手绘012",
+    "Minimal Visual-Pun Editorial"
+   ]
+  },
+  {
+   "name": "极简诗意手写绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘045",
+    "手绘045",
+    "Minimal Poetic Picturebook Doodle"
+   ]
+  },
+  {
+   "name": "极简都市男女关系讽刺",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘148",
+    "手绘148",
+    "Minimal Adult Relationship Satire"
+   ]
+  },
+  {
+   "name": "极简青年社交情绪漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘146",
+    "手绘146",
+    "Minimal Youth Emotion Comic"
+   ]
+  },
+  {
+   "name": "极简黑线时尚人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘085",
+    "手绘085",
+    "Minimal Fashion Line Figure"
+   ]
+  },
+  {
+   "name": "极细钢笔线小人物大空间",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘003",
+    "手绘003",
+    "Fine-Line Urban Miniature"
+   ]
+  },
+  {
+   "name": "构成主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Constructivism"
+   ]
+  },
+  {
+   "name": "柔和梦境轻动画插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘120",
+    "手绘120",
+    "Soft Dreamy Animated Illustration"
+   ]
+  },
+  {
+   "name": "柔和水彩中国氛围",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘134",
+    "手绘134",
+    "Soft Chinese Watercolor Atmosphere"
+   ]
+  },
+  {
+   "name": "柔软共感社交漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘118",
+    "手绘118",
+    "Soft Empathy Social Comic"
+   ]
+  },
+  {
+   "name": "柴油朋克",
+   "style_type": "descriptive_style",
+   "subtype": "speculative",
+   "synonyms": [
+    "Dieselpunk"
+   ]
+  },
+  {
+   "name": "样式主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Mannerism"
+   ]
+  },
+  {
+   "name": "梦境超现实柔和绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘049",
+    "手绘049",
+    "Dreamlike Surreal Storybook"
+   ]
+  },
+  {
+   "name": "梦境青春绘本色彩",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘150",
+    "手绘150",
+    "Dreamy Youth Picturebook Color"
+   ]
+  },
+  {
+   "name": "梦核",
+   "style_type": "descriptive_style",
+   "subtype": "internet_aesthetic",
+   "synonyms": [
+    "Dreamcore"
+   ]
+  },
+  {
+   "name": "森林儿童自然绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘266",
+    "手绘266",
+    "Forest Children Storybook Illustration"
+   ]
+  },
+  {
+   "name": "欧式清线平涂漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘053",
+    "手绘053",
+    "European Clear-Line Adventure Figure"
+   ]
+  },
+  {
+   "name": "欧普艺术",
+   "style_type": "visual_language",
+   "subtype": null,
+   "synonyms": [
+    "Op Art"
+   ]
+  },
+  {
+   "name": "正负形高对比剪影",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘059",
+    "手绘059",
+    "High-Contrast Negative-Space Figure"
+   ]
+  },
+  {
+   "name": "毕德麦雅",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Biedermeier"
+   ]
+  },
+  {
+   "name": "毛毡针织定格人偶",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘221",
+    "手绘221",
+    "Tactile Felt & Knitted 3D Puppet"
+   ]
+  },
+  {
+   "name": "毛绒雪尼尔3D玩偶",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘232",
+    "手绘232",
+    "Fuzzy Plush Toy 3D Character"
+   ]
+  },
+  {
+   "name": "民俗妖怪黑白漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘090",
+    "手绘090",
+    "Folklore Monster Ink Cartoon"
+   ]
+  },
+  {
+   "name": "民俗线描装饰绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘048",
+    "手绘048",
+    "Folk-Line Decorative Storybook"
+   ]
+  },
+  {
+   "name": "民国广告现代重绘",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘195",
+    "手绘195",
+    "Republic-Era Advertising Redesign"
+   ]
+  },
+  {
+   "name": "水墨写意",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Ink Wash Xieyi"
+   ]
+  },
+  {
+   "name": "水墨新国风插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘204",
+    "手绘204",
+    "水墨新国风插画"
+   ]
+  },
+  {
+   "name": "水墨旅行木刻拼贴",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘256",
+    "手绘256",
+    "Chinese Ink Travelogue & Woodblock Collage"
+   ]
+  },
+  {
+   "name": "水彩模切贴纸卡通",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘223",
+    "手绘223",
+    "Whimsical Watercolor Die-Cut Sticker Cartoon"
+   ]
+  },
+  {
+   "name": "水粉彩铅温暖绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘233",
+    "手绘233",
+    "Warm Gouache & Colored Pencil Storybook Character"
+   ]
+  },
+  {
+   "name": "油画棒蜡质治愈插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘196",
+    "手绘196",
+    "Oil-Pastel Healing Illustration"
+   ]
+  },
+  {
+   "name": "治愈生活插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘215",
+    "手绘215",
+    "治愈生活插画风"
+   ]
+  },
+  {
+   "name": "法式咖啡馆钢笔速写",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘159",
+    "手绘159",
+    "French Café Sketch"
+   ]
+  },
+  {
+   "name": "法比清线城市速写",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘240",
+    "手绘240",
+    "Franco-Belgian Ligne Claire Urban Sketch"
+   ]
+  },
+  {
+   "name": "波斯细密画",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Persian Miniature"
+   ]
+  },
+  {
+   "name": "波普广告松弛女孩",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘115",
+    "手绘115",
+    "Loose Pop Advertising Girl"
+   ]
+  },
+  {
+   "name": "波普成人讽刺漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘035",
+    "手绘035",
+    "Bold Pop Satire Cartoon"
+   ]
+  },
+  {
+   "name": "波普极简时尚人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘109",
+    "手绘109",
+    "Pop-Culture Minimal Figure"
+   ]
+  },
+  {
+   "name": "波普艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Pop Art"
+   ]
+  },
+  {
+   "name": "洛可可",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Rococo"
+   ]
+  },
+  {
+   "name": "流动东方墨线社论",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘083",
+    "手绘083",
+    "Dynamic East-Asian Ink Editorial"
+   ]
+  },
+  {
+   "name": "流畅单线动态人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘080",
+    "手绘080",
+    "Fluid Single-Line Motion Figure"
+   ]
+  },
+  {
+   "name": "浪漫主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Romanticism"
+   ]
+  },
+  {
+   "name": "浮世绘",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Ukiyo-e"
+   ]
+  },
+  {
+   "name": "清新文艺插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘211",
+    "手绘211",
+    "清新文艺插画风"
+   ]
+  },
+  {
+   "name": "清晰细线侧身回望留白",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘030",
+    "手绘030",
+    "Clean Urban Solitude Comic"
+   ]
+  },
+  {
+   "name": "清秀线稿年轻女性",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘101",
+    "手绘101",
+    "Clean Young-Lifestyle Manga Line"
+   ]
+  },
+  {
+   "name": "清线科幻梦境人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘052",
+    "手绘052",
+    "Dreamlike Clean-Line Sci-Fi Figure"
+   ]
+  },
+  {
+   "name": "清雅古风漫画线稿",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘141",
+    "手绘141",
+    "Elegant Historical Manga Line"
+   ]
+  },
+  {
+   "name": "清雅水墨古风人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘138",
+    "手绘138",
+    "Elegant Soft Ink Ancient Figure"
+   ]
+  },
+  {
+   "name": "温暖生活杂志人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘117",
+    "手绘117",
+    "Warm Lifestyle Magazine Figure"
+   ]
+  },
+  {
+   "name": "温暖轻怪生活线稿",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘104",
+    "手绘104",
+    "Warm Slightly-Strange Everyday Line"
+   ]
+  },
+  {
+   "name": "温柔自然梦境插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘124",
+    "手绘124",
+    "Gentle Nature Dreambook Illustration"
+   ]
+  },
+  {
+   "name": "温润3D动画长片角色",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘236",
+    "手绘236",
+    "Stylized 3D Animation Feature Character"
+   ]
+  },
+  {
+   "name": "湿版摄影",
+   "style_type": "technique",
+   "subtype": null,
+   "synonyms": [
+    "Wet Plate Collodion"
+   ]
+  },
+  {
+   "name": "潮流日系动漫插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘260",
+    "手绘260",
+    "Chic Stylized Anime Comic Art"
+   ]
+  },
+  {
+   "name": "照相写实主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Photorealism"
+   ]
+  },
+  {
+   "name": "爆发式夸张圆眼甩动",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘019",
+    "手绘019",
+    "Explosive Webcomic Exaggeration"
+   ]
+  },
+  {
+   "name": "爱德华墨水时尚社论",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘235",
+    "手绘235",
+    "Edwardian Vintage Ink Fashion Editorial"
+   ]
+  },
+  {
+   "name": "狂躁钢笔断裂墨线细长",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘007",
+    "手绘007",
+    "Frenetic Scratch-Ink Caricature"
+   ]
+  },
+  {
+   "name": "玩具式现代拼贴",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘064",
+    "手绘064",
+    "Playful Modernist Collage Character"
+   ]
+  },
+  {
+   "name": "现代女性编辑线稿",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘110",
+    "手绘110",
+    "Modern Editorial Female Line"
+   ]
+  },
+  {
+   "name": "现代敦煌矿物色壁画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘190",
+    "手绘190",
+    "Modern Dunhuang Illustration"
+   ]
+  },
+  {
+   "name": "现实主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Realism"
+   ]
+  },
+  {
+   "name": "琳派",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Rimpa"
+   ]
+  },
+  {
+   "name": "瑞士国际主义",
+   "style_type": "visual_language",
+   "subtype": "design",
+   "synonyms": [
+    "Swiss Style"
+   ]
+  },
+  {
+   "name": "生物朋克",
+   "style_type": "descriptive_style",
+   "subtype": "speculative",
+   "synonyms": [
+    "Biopunk"
+   ]
+  },
+  {
+   "name": "生物符号点色人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘079",
+    "手绘079",
+    "Biomorphic Symbolic Character"
+   ]
+  },
+  {
+   "name": "田园风",
+   "style_type": "descriptive_style",
+   "subtype": "internet_aesthetic",
+   "synonyms": [
+    "Cottagecore"
+   ]
+  },
+  {
+   "name": "电影感颗粒色块插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘081",
+    "手绘081",
+    "Cinematic Grainy Flat-Shape Illustration"
+   ]
+  },
+  {
+   "name": "电影感饱和故事插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘130",
+    "手绘130",
+    "Cinematic Saturated Story Illustration"
+   ]
+  },
+  {
+   "name": "电影级2D动画角色",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘247",
+    "手绘247",
+    "Modern Cinematic 2D Character Animation"
+   ]
+  },
+  {
+   "name": "画意摄影",
+   "style_type": "visual_language",
+   "subtype": "photography",
+   "synonyms": [
+    "Pictorialism"
+   ]
+  },
+  {
+   "name": "直接摄影",
+   "style_type": "visual_language",
+   "subtype": "photography",
+   "synonyms": [
+    "Straight Photography"
+   ]
+  },
+  {
+   "name": "硬边绘画",
+   "style_type": "visual_language",
+   "subtype": null,
+   "synonyms": [
+    "Hard-Edge Painting"
+   ]
+  },
+  {
+   "name": "社会主义现实主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Socialist Realism"
+   ]
+  },
+  {
+   "name": "社会主义现实主义宣传画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘269",
+    "手绘269",
+    "Socialist Realist Propaganda Poster"
+   ]
+  },
+  {
+   "name": "社会现实主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Social Realism"
+   ]
+  },
+  {
+   "name": "神经质歪斜线条都市焦虑",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘008",
+    "手绘008",
+    "Nervous Urban Notebook Cartoon"
+   ]
+  },
+  {
+   "name": "禅艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Zen Art"
+   ]
+  },
+  {
+   "name": "稚拙艺术（原始主义）",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Naïve Art (Primitivism)"
+   ]
+  },
+  {
+   "name": "空间主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Spatialism"
+   ]
+  },
+  {
+   "name": "立体主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Cubism"
+   ]
+  },
+  {
+   "name": "立体未来主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Cubo-Futurism"
+   ]
+  },
+  {
+   "name": "童趣水彩绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘209",
+    "手绘209",
+    "童趣水彩绘本风"
+   ]
+  },
+  {
+   "name": "等轴测奇幻地图插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘242",
+    "手绘242",
+    "Isometric Fantasy Illustrated Cartography"
+   ]
+  },
+  {
+   "name": "签字笔地下刊物粗绘",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘166",
+    "手绘166",
+    "Indie Zine Rough Drawing"
+   ]
+  },
+  {
+   "name": "粉色浪漫水墨晕染",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘257",
+    "手绘257",
+    "Romantic Pink Watercolor Sumi-e Wash"
+   ]
+  },
+  {
+   "name": "粗糙手帐原始情绪反精致",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘009",
+    "手绘009",
+    "Raw Zine Diary Cartoon"
+   ]
+  },
+  {
+   "name": "粗糙搞笑反应漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘100",
+    "手绘100",
+    "Rough Gag-Manga Reaction"
+   ]
+  },
+  {
+   "name": "粗糙黑线心理情绪自嘲",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘016",
+    "手绘016",
+    "Raw Emotional Internet Doodle"
+   ]
+  },
+  {
+   "name": "粗线复古广告卡通",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘066",
+    "手绘066",
+    "Bold Retro Advertising Cartoon"
+   ]
+  },
+  {
+   "name": "粗蜡笔越界社论",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘168",
+    "手绘168",
+    "Crayon Editorial"
+   ]
+  },
+  {
+   "name": "粗针马海毛定格人偶",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘234",
+    "手绘234",
+    "Chunky Knit Mohair Stop-Motion Puppet"
+   ]
+  },
+  {
+   "name": "粗黑动态街头符号",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘071",
+    "手绘071",
+    "Bold Kinetic Street-Pictogram"
+   ]
+  },
+  {
+   "name": "粗黑线歪比例漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘173",
+    "手绘173",
+    "Primitive Marker Cartoon"
+   ]
+  },
+  {
+   "name": "粗黑轮廓扁平色块讽刺",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘013",
+    "手绘013",
+    "Bold Flat Everyday Satire"
+   ]
+  },
+  {
+   "name": "精密钢笔奇异植物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘094",
+    "手绘094",
+    "Ornate Strange Botanical Ink"
+   ]
+  },
+  {
+   "name": "精确主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Precisionism"
+   ]
+  },
+  {
+   "name": "精致东方线稿人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘139",
+    "手绘139",
+    "Refined Eastern Line-Art Character"
+   ]
+  },
+  {
+   "name": "红蓝套印国潮青年刊",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘199",
+    "手绘199",
+    "Red-Blue Riso Guochao"
+   ]
+  },
+  {
+   "name": "纤细女性情绪线稿",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘108",
+    "手绘108",
+    "Delicate Emotional Female Line"
+   ]
+  },
+  {
+   "name": "纪实摄影",
+   "style_type": "visual_language",
+   "subtype": "photography",
+   "synonyms": [
+    "Documentary Photography"
+   ]
+  },
+  {
+   "name": "纳比派",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Les Nabis"
+   ]
+  },
+  {
+   "name": "纸雕概括造型插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘272",
+    "手绘272",
+    "Paper Sculpture Illustration"
+   ]
+  },
+  {
+   "name": "细黑线柔和水彩点染",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘021",
+    "手绘021",
+    "Watercolor Handwritten Life Notes"
+   ]
+  },
+  {
+   "name": "维也纳分离派",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Vienna Secession"
+   ]
+  },
+  {
+   "name": "网络少女生活漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘151",
+    "手绘151",
+    "Internet Girl-Life Story Comic"
+   ]
+  },
+  {
+   "name": "罗马式艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Romanesque"
+   ]
+  },
+  {
+   "name": "美国地域主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Regionalism"
+   ]
+  },
+  {
+   "name": "美国现实主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "American Realism"
+   ]
+  },
+  {
+   "name": "脱力生活吐槽速写",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘096",
+    "手绘096",
+    "Loose Deadpan Everyday Sketch"
+   ]
+  },
+  {
+   "name": "自然主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Naturalism"
+   ]
+  },
+  {
+   "name": "自然主义水彩动物绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘042",
+    "手绘042",
+    "Naturalist Watercolor Animal Storybook"
+   ]
+  },
+  {
+   "name": "自由剪纸色块人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘068",
+    "手绘068",
+    "Freeform Cut-Paper Figure"
+   ]
+  },
+  {
+   "name": "自由线条城市青年漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘153",
+    "手绘153",
+    "Free-Line Urban Youth Comic"
+   ]
+  },
+  {
+   "name": "至上主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Suprematism"
+   ]
+  },
+  {
+   "name": "色域绘画",
+   "style_type": "visual_language",
+   "subtype": null,
+   "synonyms": [
+    "Color Field"
+   ]
+  },
+  {
+   "name": "色调主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Tonalism"
+   ]
+  },
+  {
+   "name": "荒诞冷笑话极简漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘103",
+    "手绘103",
+    "Minimal Absurd Short-Gag Cartoon"
+   ]
+  },
+  {
+   "name": "荷兰黄金时代",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Dutch Golden Age"
+   ]
+  },
+  {
+   "name": "莫卧儿细密画",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Mughal Miniature"
+   ]
+  },
+  {
+   "name": "萌系圆润可爱插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘213",
+    "手绘213",
+    "可爱萌系插画风"
+   ]
+  },
+  {
+   "name": "萌系圆润治愈插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘201",
+    "手绘201",
+    "可爱萌系插画风"
+   ]
+  },
+  {
+   "name": "萨法维绘画",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Safavid Painting"
+   ]
+  },
+  {
+   "name": "蒸汽朋克",
+   "style_type": "descriptive_style",
+   "subtype": "speculative",
+   "synonyms": [
+    "Steampunk"
+   ]
+  },
+  {
+   "name": "蒸汽波",
+   "style_type": "descriptive_style",
+   "subtype": "internet_aesthetic",
+   "synonyms": [
+    "Vaporwave"
+   ]
+  },
+  {
+   "name": "蓝晒法",
+   "style_type": "technique",
+   "subtype": null,
+   "synonyms": [
+    "Cyanotype"
+   ]
+  },
+  {
+   "name": "蓝橙撞色颗粒社论",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘129",
+    "手绘129",
+    "Blue-Orange Grainy Chinese Editorial"
+   ]
+  },
+  {
+   "name": "蓝灰梦境孤独绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘144",
+    "手绘144",
+    "Blue-Gray Dream Narrative Figure"
+   ]
+  },
+  {
+   "name": "蜡笔水墨和风猫咪绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘252",
+    "手绘252",
+    "Soft Crayon & Sumi-e Cat Storybook"
+   ]
+  },
+  {
+   "name": "街头摄影",
+   "style_type": "visual_language",
+   "subtype": "photography",
+   "synonyms": [
+    "Street Photography"
+   ]
+  },
+  {
+   "name": "街头艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Street Art"
+   ]
+  },
+  {
+   "name": "表现主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Expressionism"
+   ]
+  },
+  {
+   "name": "装饰艺术",
+   "style_type": "visual_language",
+   "subtype": "design",
+   "synonyms": [
+    "Art Deco"
+   ]
+  },
+  {
+   "name": "西藏唐卡",
+   "style_type": "regional_tradition",
+   "subtype": "craft",
+   "synonyms": [
+    "Tibetan Thangka"
+   ]
+  },
+  {
+   "name": "观念艺术",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Conceptual Art"
+   ]
+  },
+  {
+   "name": "诗意几何符号人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘078",
+    "手绘078",
+    "Poetic Geometric Symbol Figure"
+   ]
+  },
+  {
+   "name": "诗意单线人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘069",
+    "手绘069",
+    "Poetic Single-Line Figure"
+   ]
+  },
+  {
+   "name": "诗意都市童话插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘147",
+    "手绘147",
+    "Poetic Urban Dreambook Illustration"
+   ]
+  },
+  {
+   "name": "诗意青春清透插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘202",
+    "手绘202",
+    "诗意青春插画风"
+   ]
+  },
+  {
+   "name": "象征主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Symbolism"
+   ]
+  },
+  {
+   "name": "负空间视觉双关图形",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘060",
+    "手绘060",
+    "Negative-Space Visual-Pun Graphic"
+   ]
+  },
+  {
+   "name": "赛博朋克",
+   "style_type": "descriptive_style",
+   "subtype": "speculative",
+   "synonyms": [
+    "Cyberpunk"
+   ]
+  },
+  {
+   "name": "超写实主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Hyper-Realism"
+   ]
+  },
+  {
+   "name": "超前卫",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Transavantgarde"
+   ]
+  },
+  {
+   "name": "超扁平",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Superflat"
+   ]
+  },
+  {
+   "name": "超现实主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Surrealism"
+   ]
+  },
+  {
+   "name": "超现实摄影",
+   "style_type": "visual_language",
+   "subtype": "photography",
+   "synonyms": [
+    "Surrealist Photography"
+   ]
+  },
+  {
+   "name": "达达主义",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Dada"
+   ]
+  },
+  {
+   "name": "连续单线时尚极简",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘171",
+    "手绘171",
+    "One-Line Character"
+   ]
+  },
+  {
+   "name": "透明水彩杂志人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘113",
+    "手绘113",
+    "Transparent Watercolor Magazine Figure"
+   ]
+  },
+  {
+   "name": "透明水彩湿边人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘088",
+    "手绘088",
+    "Airy Transparent Watercolor Figure"
+   ]
+  },
+  {
+   "name": "速写式夸张人物漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘051",
+    "手绘051",
+    "Expressive Character Sketch Cartoon"
+   ]
+  },
+  {
+   "name": "都市时尚动态剪影",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘231",
+    "手绘231",
+    "Chic Urban Editorial Motion Character"
+   ]
+  },
+  {
+   "name": "都市生活轻漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘206",
+    "手绘206",
+    "都市生活漫画风"
+   ]
+  },
+  {
+   "name": "野兽派",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Fauvism"
+   ]
+  },
+  {
+   "name": "野生墨线东方妖异",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘137",
+    "手绘137",
+    "Wild Ink Eastern Weirdness"
+   ]
+  },
+  {
+   "name": "钢笔淡彩古典绘本",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘043",
+    "手绘043",
+    "Classic Pen-and-Light-Wash Storybook"
+   ]
+  },
+  {
+   "name": "错透视民族朴拙漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘172",
+    "手绘172",
+    "Naive Folk Cartoon"
+   ]
+  },
+  {
+   "name": "阿什坎学派",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Ashcan School"
+   ]
+  },
+  {
+   "name": "阿拉伯书法",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Arabic Calligraphy"
+   ]
+  },
+  {
+   "name": "随手钢笔反鸡汤恶趣味",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘014",
+    "手绘014",
+    "Handwritten British Anti-Inspiration Cartoon"
+   ]
+  },
+  {
+   "name": "随手黑线社论涂鸦",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘155",
+    "手绘155",
+    "Editorial Doodle"
+   ]
+  },
+  {
+   "name": "青春透明色流动插画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘116",
+    "手绘116",
+    "Transparent Emotional Youth Illustration"
+   ]
+  },
+  {
+   "name": "青绿山水",
+   "style_type": "regional_tradition",
+   "subtype": null,
+   "synonyms": [
+    "Blue-Green Landscape"
+   ]
+  },
+  {
+   "name": "青骑士",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Der Blaue Reiter"
+   ]
+  },
+  {
+   "name": "静电复印赛璐珞动画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘241",
+    "手绘241",
+    "Classic 60s-70s Xerox Cel Animation"
+   ]
+  },
+  {
+   "name": "韩国民画",
+   "style_type": "regional_tradition",
+   "subtype": "craft",
+   "synonyms": [
+    "Minhwa"
+   ]
+  },
+  {
+   "name": "韩系奶油色生活涂鸦",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘164",
+    "手绘164",
+    "Korean Lifestyle Doodle"
+   ]
+  },
+  {
+   "name": "韩系高饱和波普涂鸦",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘187",
+    "手绘187",
+    "Korean High-Saturation Pop Doodle"
+   ]
+  },
+  {
+   "name": "韩系黑白红色点睛社论",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘165",
+    "手绘165",
+    "Korean Black-Line Red-Accent Editorial"
+   ]
+  },
+  {
+   "name": "风格化3D卡通人格",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘217",
+    "手绘217",
+    "Stylized 3D Cartoon Personality"
+   ]
+  },
+  {
+   "name": "风格派",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "De Stijl"
+   ]
+  },
+  {
+   "name": "飘逸东方幻想装饰人物",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘133",
+    "手绘133",
+    "Ornate Flowing Eastern Fantasy Figure"
+   ]
+  },
+  {
+   "name": "饥荒暗黑手绘动画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘264",
+    "手绘264",
+    "Don't Starve Animation Style"
+   ]
+  },
+  {
+   "name": "马克笔叠色糖果粉彩",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘183",
+    "手绘183",
+    "Copic Pastel"
+   ]
+  },
+  {
+   "name": "高光机甲机娘潮玩",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘251",
+    "手绘251",
+    "Glossy Mecha Cyber Flower Doll"
+   ]
+  },
+  {
+   "name": "高密度东方奇幻社论",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘127",
+    "手绘127",
+    "Dense East-Asian Fantasy Editorial"
+   ]
+  },
+  {
+   "name": "高饱和潮流世代少女",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘119",
+    "手绘119",
+    "High-Saturation Gen-Z Fashion Girl"
+   ]
+  },
+  {
+   "name": "高饱和贴纸涂鸦",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘186",
+    "手绘186",
+    "High-Saturation Social Doodle"
+   ]
+  },
+  {
+   "name": "魔幻现实主义（绘画）",
+   "style_type": "historical_movement",
+   "subtype": null,
+   "synonyms": [
+    "Magic Realism"
+   ]
+  },
+  {
+   "name": "鲜艳水彩动画奇幻",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘258",
+    "手绘258",
+    "Vivid Watercolor Anime Fantasy World"
+   ]
+  },
+  {
+   "name": "黑墨主体单色点睛",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘175",
+    "手绘175",
+    "Ink with Flat Spot Color"
+   ]
+  },
+  {
+   "name": "黑白极简视觉双关漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘125",
+    "手绘125",
+    "Minimal Black-White Visual-Pun Cartoon"
+   ]
+  },
+  {
+   "name": "黑白简线圆眼反应表情",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘017",
+    "手绘017",
+    "Black-and-White Reaction Diary Cartoon"
+   ]
+  },
+  {
+   "name": "黑白钢笔冷面幽默",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘198",
+    "手绘198",
+    "Black-White Pen Deadpan Humor"
+   ]
+  },
+  {
+   "name": "黑白钢笔密集排线冷峻",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘006",
+    "手绘006",
+    "Victorian Crosshatch Gothic Cartoon"
+   ]
+  },
+  {
+   "name": "黑白高对比粗黑剪影",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘031",
+    "手绘031",
+    "High-Contrast Black-White Memoir Cartoon"
+   ]
+  },
+  {
+   "name": "黑色密排线粗重轮廓",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘027",
+    "手绘027",
+    "Underground Crosshatched Grotesque Cartoon"
+   ]
+  },
+  {
+   "name": "黑色电影",
+   "style_type": "cinematic_style",
+   "subtype": null,
+   "synonyms": [
+    "Film Noir"
+   ]
+  },
+  {
+   "name": "黑色笔刷强动作漫画",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘170",
+    "手绘170",
+    "Brush-Pen Cartoon"
+   ]
+  },
+  {
+   "name": "黑色简线坐姿暖色腮红",
+   "style_type": "descriptive_style",
+   "subtype": "illustration",
+   "synonyms": [
+    "手绘023",
+    "手绘023",
+    "Warm Minimal Female Line Cartoon"
+   ]
+  }
+ ]
+}

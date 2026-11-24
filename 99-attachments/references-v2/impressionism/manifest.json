@@ -1,0 +1,458 @@
+[
+ {
+  "object_id": 320778,
+  "accession_number": "2019.18",
+  "title": "Banks of the Oise at Dawn",
+  "artist": "Louis Hayet (French, 1864–1940)",
+  "date": "1888",
+  "type": "Painting",
+  "technique": "Oil on canvas",
+  "department": "Modern European Painting and Sculpture",
+  "culture": [
+   "France"
+  ],
+  "credit_line": "Sundry Art - Miscellaneous Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/2019.18",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2019.18/2019.18_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/impressionism/320778.jpg",
+  "sha256": "cd5f8fd096470135b2f3535cf03c1a842ed0c6fa516ecfcc9d649c71e97caf7c",
+  "width": 900,
+  "height": 643,
+  "aspect": 1.4,
+  "mean_luma": 179.6,
+  "rms_contrast": 25.7,
+  "mean_saturation": 0.09,
+  "shadow_pct": 0.0,
+  "mid_pct": 49.3,
+  "highlight_pct": 50.7,
+  "palette": [
+   [
+    "#C5C5BF",
+    21.3
+   ],
+   [
+    "#8B8E8A",
+    21.1
+   ],
+   [
+    "#CDC7C0",
+    17.6
+   ],
+   [
+    "#D1CDC5",
+    15.4
+   ],
+   [
+    "#A5AAA0",
+    14.8
+   ],
+   [
+    "#C1B7AA",
+    9.9
+   ]
+  ]
+ },
+ {
+  "object_id": 125104,
+  "accession_number": "1946.83",
+  "title": "Frieze of Dancers",
+  "artist": "Edgar Degas (French, 1834–1917)",
+  "date": "c. 1895",
+  "type": "Painting",
+  "technique": "oil on fabric",
+  "department": "Modern European Painting and Sculpture",
+  "culture": [
+   "France"
+  ],
+  "credit_line": "Gift of the Hanna Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1946.83",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1946.83/1946.83_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/impressionism/125104.jpg",
+  "sha256": "5066d947dbd8cfe83d93ea4b4be178830dafe0714ae3eaf392be2b65fd76a99b",
+  "width": 900,
+  "height": 314,
+  "aspect": 2.866,
+  "mean_luma": 84.9,
+  "rms_contrast": 20.7,
+  "mean_saturation": 0.284,
+  "shadow_pct": 17.5,
+  "mid_pct": 82.5,
+  "highlight_pct": 0.0,
+  "palette": [
+   [
+    "#5A4D37",
+    22.8
+   ],
+   [
+    "#3F392C",
+    22.1
+   ],
+   [
+    "#6E6555",
+    16.2
+   ],
+   [
+    "#5C594E",
+    14.0
+   ],
+   [
+    "#6D5A42",
+    13.8
+   ],
+   [
+    "#7B7566",
+    11.1
+   ]
+  ]
+ },
+ {
+  "object_id": 135299,
+  "accession_number": "1958.31",
+  "title": "Adeline Ravoux",
+  "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+  "date": "1890",
+  "type": "Painting",
+  "technique": "oil on fabric",
+  "department": "Modern European Painting and Sculpture",
+  "culture": [
+   "Netherlands"
+  ],
+  "credit_line": "Bequest of Leonard C. Hanna Jr.",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1958.31",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/impressionism/135299.jpg",
+  "sha256": "110aa4e5a76ae0ddcc6d949285ad375021f4006b8919fe516fe605602a328bcd",
+  "width": 900,
+  "height": 897,
+  "aspect": 1.003,
+  "mean_luma": 78.8,
+  "rms_contrast": 61.1,
+  "mean_saturation": 0.365,
+  "shadow_pct": 51.4,
+  "mid_pct": 48.3,
+  "highlight_pct": 0.3,
+  "palette": [
+   [
+    "#0F0C0D",
+    24.1
+   ],
+   [
+    "#183030",
+    16.3
+   ],
+   [
+    "#5E7154",
+    15.7
+   ],
+   [
+    "#7CA889",
+    15.3
+   ],
+   [
+    "#ABA879",
+    15.1
+   ],
+   [
+    "#15181C",
+    13.6
+   ]
+  ]
+ },
+ {
+  "object_id": 135382,
+  "accession_number": "1958.39",
+  "title": "The Red Kerchief",
+  "artist": "Claude Monet (French, 1840–1926)",
+  "date": "c. 1868–73",
+  "type": "Painting",
+  "technique": "oil on fabric",
+  "department": "Modern European Painting and Sculpture",
+  "culture": [
+   "France"
+  ],
+  "credit_line": "Bequest of Leonard C. Hanna Jr.",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1958.39",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1958.39/1958.39_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/impressionism/135382.jpg",
+  "sha256": "ac1a6162b5249c1ba985965ada21246bf6370d6dfc0954a551656d0e0529c7e4",
+  "width": 723,
+  "height": 900,
+  "aspect": 0.803,
+  "mean_luma": 84.7,
+  "rms_contrast": 30.7,
+  "mean_saturation": 0.103,
+  "shadow_pct": 28.8,
+  "mid_pct": 70.2,
+  "highlight_pct": 1.0,
+  "palette": [
+   [
+    "#404140",
+    23.4
+   ],
+   [
+    "#6C7170",
+    19.2
+   ],
+   [
+    "#595954",
+    19.0
+   ],
+   [
+    "#343636",
+    17.4
+   ],
+   [
+    "#4E443F",
+    12.8
+   ],
+   [
+    "#878F91",
+    8.1
+   ]
+  ]
+ },
+ {
+  "object_id": 121188,
+  "accession_number": "1942.1065",
+  "title": "Romaine Lacaux",
+  "artist": "Pierre-Auguste Renoir (French, 1841–1919)",
+  "date": "1864",
+  "type": "Painting",
+  "technique": "oil on fabric",
+  "department": "Modern European Painting and Sculpture",
+  "culture": [
+   "France"
+  ],
+  "credit_line": "Gift of the Hanna Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1942.1065",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1942.1065/1942.1065_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/impressionism/121188.jpg",
+  "sha256": "ec4f6d5cf25f2a5706ccbc0668f400536cccb8f74f8dd7682da5768a4d04c2e8",
+  "width": 716,
+  "height": 900,
+  "aspect": 0.796,
+  "mean_luma": 112.6,
+  "rms_contrast": 46.6,
+  "mean_saturation": 0.142,
+  "shadow_pct": 17.0,
+  "mid_pct": 77.1,
+  "highlight_pct": 5.9,
+  "palette": [
+   [
+    "#83827D",
+    21.5
+   ],
+   [
+    "#3D3128",
+    19.7
+   ],
+   [
+    "#585850",
+    17.0
+   ],
+   [
+    "#989792",
+    16.3
+   ],
+   [
+    "#6E685D",
+    13.9
+   ],
+   [
+    "#BDBEB9",
+    11.5
+   ]
+  ]
+ },
+ {
+  "object_id": 128392,
+  "accession_number": "1951.356",
+  "title": "Edge of the Woods Near L'Hermitage, Pontoise",
+  "artist": "Camille Pissarro (French, 1830–1903)",
+  "date": "1879",
+  "type": "Painting",
+  "technique": "oil on fabric",
+  "department": "Modern European Painting and Sculpture",
+  "culture": [
+   "France"
+  ],
+  "credit_line": "Gift of the Hanna Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1951.356",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1951.356/1951.356_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/impressionism/128392.jpg",
+  "sha256": "8523ded8b988852fcb25e5b723af374730b6133875582f20615cb0cbd3674db6",
+  "width": 900,
+  "height": 690,
+  "aspect": 1.304,
+  "mean_luma": 84.1,
+  "rms_contrast": 19.6,
+  "mean_saturation": 0.336,
+  "shadow_pct": 14.1,
+  "mid_pct": 85.8,
+  "highlight_pct": 0.0,
+  "palette": [
+   [
+    "#2C4433",
+    19.4
+   ],
+   [
+    "#465F43",
+    19.1
+   ],
+   [
+    "#536B4C",
+    17.3
+   ],
+   [
+    "#31513B",
+    16.8
+   ],
+   [
+    "#40543D",
+    16.5
+   ],
+   [
+    "#677D5F",
+    10.8
+   ]
+  ]
+ },
+ {
+  "object_id": 123168,
+  "accession_number": "1943.392",
+  "title": "The Call",
+  "artist": "Paul Gauguin (French, 1848–1903)",
+  "date": "1902",
+  "type": "Painting",
+  "technique": "oil on canvas",
+  "department": "Modern European Painting and Sculpture",
+  "culture": [
+   "France, late 19th–early 20th century"
+  ],
+  "credit_line": "Gift of the Hanna Fund",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1943.392",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1943.392/1943.392_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/impressionism/123168.jpg",
+  "sha256": "3848b74e46adbd5a43b819cb1a6cb63ed2fbae7b20f8d021a9c763131b37fda5",
+  "width": 606,
+  "height": 900,
+  "aspect": 0.673,
+  "mean_luma": 73.2,
+  "rms_contrast": 22.8,
+  "mean_saturation": 0.402,
+  "shadow_pct": 35.5,
+  "mid_pct": 64.5,
+  "highlight_pct": 0.0,
+  "palette": [
+   [
+    "#293134",
+    28.2
+   ],
+   [
+    "#7B3A36",
+    18.8
+   ],
+   [
+    "#425D58",
+    17.7
+   ],
+   [
+    "#55372A",
+    13.8
+   ],
+   [
+    "#836B62",
+    13.3
+   ],
+   [
+    "#5C4C46",
+    8.2
+   ]
+  ]
+ },
+ {
+  "object_id": 115405,
+  "accession_number": "1936.19",
+  "title": "The Pigeon Tower at Bellevue",
+  "artist": "Paul Cezanne (French, 1839–1906)",
+  "date": "1890",
+  "type": "Painting",
+  "technique": "oil on fabric",
+  "department": "Modern European Painting and Sculpture",
+  "culture": [
+   "France"
+  ],
+  "credit_line": "The James W. Corrigan Memorial",
+  "is_public_domain": true,
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "institution": "Cleveland Museum of Art",
+  "source_url": "https://clevelandart.org/art/1936.19",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_web.jpg",
+  "image_variant": "web",
+  "local_path": "99-attachments/references-v2/impressionism/115405.jpg",
+  "sha256": "7068049d30d2563263dfdd52a4a08b796e4feb9dc4eee2cab423f13da6d31743",
+  "width": 900,
+  "height": 723,
+  "aspect": 1.245,
+  "mean_luma": 129.3,
+  "rms_contrast": 24.6,
+  "mean_saturation": 0.386,
+  "shadow_pct": 1.1,
+  "mid_pct": 98.9,
+  "highlight_pct": 0.1,
+  "palette": [
+   [
+    "#62949D",
+    38.9
+   ],
+   [
+    "#3F6C6C",
+    20.6
+   ],
+   [
+    "#C79C67",
+    20.4
+   ],
+   [
+    "#707662",
+    9.2
+   ],
+   [
+    "#7F897A",
+    6.6
+   ],
+   [
+    "#8B9B88",
+    4.4
+   ]
+  ]
+ }
+]

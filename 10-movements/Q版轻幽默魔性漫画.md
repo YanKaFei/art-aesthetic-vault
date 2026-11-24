@@ -1,5 +1,12 @@
 ---
 type: 流派
+id: style.handraw-205
+style_type: descriptive_style
+style_subtype: illustration
+synonyms: ["手绘205", "手绘205", "魔性幽默漫画风"]
+knowledge_status: legacy-migrated
+evidence_level: E0
+updated: 2026-11-24
 流派: Q版轻幽默魔性漫画
 别名: "手绘205"
 英文: "魔性幽默漫画风"
