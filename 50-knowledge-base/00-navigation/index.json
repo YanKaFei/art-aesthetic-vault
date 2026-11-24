@@ -3,12 +3,12 @@
   "elements": 60,
   "comparisons": 20,
   "methods": 11,
+  "styles": 58,
   "references": 136,
   "mediums": 5,
   "techniques": 4,
   "composites": 4,
   "narratives": 35,
-  "styles": 55,
   "prompts": 105,
   "motions": 5,
   "analyses": 136
@@ -1801,6 +1801,1044 @@
     "synonyms": [],
     "relations": [],
     "text": " # 艺术风格分类体系 2.0 > [!abstract] 这一页解决什么 > 旧库用 7 个「地域/时代/媒介混编」的目录装 421 张卡，AI 无法判断 > 「巴洛克」和「浮世绘」是不是同一类东西，也无法知道「水彩湿画法」该去哪里找。 > v2 用**两个正交维度**解决： > **`style_type`（这是哪一种知识）+ `medium/technique`（它用什么材料和方法）**。 ## 一、为什么旧分类不够 旧分类： ``` 西方古典与近代 / 东亚·南亚·伊斯兰 / 现代主义与战后 / 数字·亚文化·摄影美学 / 先锋·当代·后现代 / 摄影与图像 / 手绘艺术风格 ``` 它有三个根本问题： 1. **维度混编**：`手绘艺术风格` 是媒介，`现代主义与战后` 是时期， `东亚·南亚·伊斯兰` 是地域。三者不能并列。 2. **颗粒度不一致**：`巴洛克` 是历史运动，`黑色电影` 是影视视觉方式， `三渲二` 是制作技法，`废土风` 是描述性标签——它们没有共同的可比字段。 3. **无法路由**：用户说「我想要水彩的湿边」，旧库只能靠字面搜「水彩」， 命中一堆水彩插画风格，找不到「湿画法」这个技法。 ## 二、两个正交维度 ### 维度 A：`style_type`（知识类型） | 值 | 中文 | 判断问题 | 例子 | |---|---|---|---| | `historical_movement` | 历史流派 | 有明确时期、地域、艺术史共识吗？ | 巴洛克、印象派、立体主义 | | `regional_tradition` | 地区传统 | 由地域/民族/宗教/工艺传统延续吗？ | 浮世绘、唐卡、敦煌壁画、波斯细密画 | | `medium` | 媒介 | 由材料与承载方式定义吗？ | 油画、水彩、水墨、版画、定格 | | `technique` | 技法 | 是某媒介内部可独立命名的操作吗？ | 湿画法、干刷、罩染、三渲二 | | `visual_language` | 视觉语言 | 由形式规律而非历史运动定义吗？ | 极简设计、瑞士国际主义、光与空间 | | `cinematic_style` | 影视视觉风格 | 由摄影/光影/色彩/美术/剪辑定义吗？ | 黑色电影、高对比低调照明 | | `descriptive_style` | 描述性风格 | 是当代创作/AI 生成中的描述性标签吗？ | 赛博朋克、梦核、废土、Y2K | | `composite_style` | 复合风格 | 是两种以上风格/媒介/元素的明确组合吗？ | 水彩+漫画线描、剪纸+实拍 | > [!warning] 命名纪律 > 描述性风格**不得冒充历史流派**。 > `赛博朋克` 不是 20 世纪艺术史运动；`梦核` 不是画派。 > 新卡必须"
+   }
+  ],
+  "styles": [
+   {
+    "id": "demo.art-nouveau-core",
+    "type": "风格深度卡",
+    "title": "新艺术装饰绘画",
+    "title_en": "Art Nouveau Decorative Painting",
+    "path": "50-knowledge-base/60-core-styles/art-nouveau-core.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 新艺术装饰绘画 · Art Nouveau Decorative Painting > 单样本/少样本示范卡；不是历史流派定论。 ## 参考 - `ref.art-nouveau.155939` - `ref.art-nouveau.74625` - `ref.art-nouveau.162557` ## 观察到的共性 - 曲线；平涂；植物/女性；清晰轮廓；装饰边框。 ## 内部变体 - 155939 阅读女子；74625 装饰研究；162557 蓝色洪水。 ## 纯风格 · 简洁 `art nouveau decorative painting, whiplash curve, flat colour, clear contour, botanical/female motif, ornamental border` ## 纯风格 · 详细 `continuous whiplash curve, flat decorative colour, clear contour, botanical/female motif, ornamental border, no oil volume` ## 五类主体（S6 文本审计） - **人物**：`a woman with iris stems, whiplash curve, flat green/cream` - **动物**：`a peacock, decorative curve, flat blue/gold` - **室内**：`a salon, whiplash furniture, flat cream/green` - **室外**：`a garden gate, botanical curve, flat colour` - **道具**：`a lamp, whiplash metal, flat gold/green` ## S6 审计 | 项 | 人物 | 动物 | 室内 | 室外 | 道具 | |---|---|---|---|---|---| | 媒介 | ✅ | ✅ | ✅ | ✅ | ✅ | | 线 | ✅ | ✅ | ✅ | ✅ | ✅ | | 色 | ✅ | ✅ | ✅ | ✅ | ✅ | | 光 | ✅ | ✅ | ✅ | ✅ | ✅ | | 空间 | ✅ | ✅ | ✅ | ✅ | ✅ | > 这是 `S6_SELF_REVIEW`：同一 Agent 文本审计，不是独立验收，也不是生成验证。 ## 限制 `oil impasto, photoreal 3D, generic floral wallpaper, heavy shadow` ## 状态 E2/C；S6 文本审计；S7 BLOCKED；S8 NOT_RUN。 "
+   },
+   {
+    "id": "demo.surreal-space",
+    "type": "风格深度卡",
+    "title": "超现实空间",
+    "title_en": "Surreal Space",
+    "path": "50-knowledge-base/60-core-styles/surreal-space.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 超现实空间 · Surreal Space > 单样本/少样本示范卡；不是历史流派定论。 ## 参考 - `ref.r4.surrealism-eu.021dccb1b2d9` - `ref.r4.surrealism-eu.3c12614d2ad1` - `ref.r4.surrealism-eu.e058c2940c6d` - `ref.r4.surrealism-eu.58b277a00067` ## 观察到的共性 - 不可能尺度；悬浮；非连续空间；生物形态；冷蓝/黑白。 ## 内部变体 - 021d 巨臂；3c12 生物形态；e058 抽象地形/眼；58b2 细胞结构。 ## 纯风格 · 简洁 `precise local rendering + impossible scale/levitation/non-continuous space, biomorphic/eye/cell motifs, cool grey-blue, sourceless light, no explanation` ## 纯风格 · 详细 `precise local rendering, impossible scale shift, levitation, non-continuous space, biomorphic/eye/cell forms, cool grey-blue/black/white, sourceless light, consistent dream logic` ## 五类主体（S6 文本审计） - **人物**：`a child in a room with a giant arm, impossible scale, cold blue` - **动物**：`a bird with too many wings, biomorphic, grey-blue` - **室内**：`a room opening to a seabed, non-continuous space, eye motif` - **室外**：`a desert with floating stones, precise rendering, sourceless light` - **道具**：`a chair with roots, biomorphic, pale grey-blue` ## S6 审计 | 项 | 人物 | 动物 | 室内 | 室外 | 道具 | |---|---|---|---|---|---| | 媒介 | ✅ | ✅ | ✅ | ✅ | ✅ | | 线 | ✅ | ✅ | ✅ | ✅ | ✅ | | 色 | ✅ | ✅ | ✅ | ✅ | ✅ | | 光 | ✅ | ✅ | ✅ | ✅ | ✅ | | 空间 | ✅ | ✅ "
+   },
+   {
+    "id": "demo.low-key-photo",
+    "type": "风格深度卡",
+    "title": "低调高反差摄影",
+    "title_en": "Low-Key High-Contrast Photography",
+    "path": "50-knowledge-base/60-core-styles/low-key-photo.md",
+    "style_type": "cinematic_style",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 低调高反差摄影 · Low-Key High-Contrast Photography > 单样本/少样本示范卡；不是历史流派定论。 ## 参考 - `film:hitchcock-vertigo` - `film:fincher-se7en` - `film:scorsese-taxi-driver` ## 观察到的共性 - 暗部 60–90%；硬光/侧光；亮部小；背景压暗；轮廓/眼神光。 ## 内部变体 - 31 蓝调侧脸；23 绿色暗室；74 红色近景。 ## 纯风格 · 简洁 `low-key photography, 70% shadow, hard side light, small highlight on face/hands, dark background, no fill` ## 纯风格 · 详细 `low-key exposure, 60–90% shadow, hard side/raking light, small highlight area on face/hands, deep background, no fill, narrow rim/eye light, visible texture in shadow` ## 五类主体（S6 文本审计） - **人物**：`a tired detective, hard side light, 70% shadow, dark background` - **动物**：`a cat in a doorway, one hard highlight, deep shadow` - **室内**：`a small office, one desk lamp, hard shadow, dark walls` - **室外**：`a night street, one sodium pool, deep shadow` - **道具**：`a glass, narrow highlight, black background` ## S6 审计 | 项 | 人物 | 动物 | 室内 | 室外 | 道具 | |---|---|---|---|---|---| | 媒介 | ✅ | ✅ | ✅ | ✅ | ✅ | | 线 | ✅ | ✅ | ✅ | ✅ | ✅ | | 色 | ✅ | ✅ | ✅ | ✅ | ✅ | | 光 | ✅ | ✅ | ✅ | ✅ | ✅ | | 空间 | ✅ | ✅ | ✅ | ✅ | ✅ | > 这是 `S6_SELF_REVIEW`：同一 Agent 文本审计，不是独立验收，也不是生成验证。 ## 限制 `flat even light, high-key, pastel, no shadow, HDR` ## 状态 E2/C；S6 文本审计；S7 B"
+   },
+   {
+    "id": "desc.isometric-map",
+    "type": "风格深度卡",
+    "title": "等轴测地图",
+    "title_en": "Isometric Map",
+    "path": "50-knowledge-base/03-style-dossiers/desc-isometric-map.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 等轴测地图 · Isometric Map > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 等轴测/青绿橙/河流/房屋 ## 纯风格提示词 `isometric fantasy map, teal/orange, river/forest/houses` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "style.byzantine",
+    "type": "风格深度卡",
+    "title": "拜占庭艺术",
+    "title_en": "Byzantine Art",
+    "path": "50-knowledge-base/03-style-dossiers/byzantine-dossier.md",
+    "style_type": "regional_tradition",
+    "style_id": null,
+    "evidence": "E3",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [
+     "Byzantine",
+     "拜占庭",
+     "icon painting",
+     "圣像画"
+    ],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.renaissance",
+      "note": "拜占庭用金底/反透视/象征光；文艺复兴用线性透视/自然光/解剖"
+     },
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.romanesque",
+      "note": "都重宗教图像/平面/象征；拜占庭更金底/更程式化"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.flat-plane",
+      "note": "金底与色块压平空间"
+     }
+    ],
+    "text": " # 拜占庭艺术 · Byzantine Art > [!abstract] 识别签名 > 不看名字，先看：**金底/金色背景 + 正面或四分之三圣像 + 拉长比例 + 杏仁眼/小嘴 + > 反透视/平面空间 + 金线勾衣 + 蛋彩龟裂**。 > 如果画面有统一消失点、自然皮肤高光、真实解剖，它就不是拜占庭。 ## 1. 识别签名 1. **金底**：金箔/金色背景压平空间；光不是从某处来，而是“神圣的光”。 2. **正面/程式化**：圣像正面或四分之三，目光直视/略偏；手势固定（祝福/指认）。 3. **拉长比例**：手指、鼻子、身体、脖子被拉长；不是解剖写实。 4. **杏仁眼/小嘴**：眼睛大而长，嘴小；面部表情克制。 5. **反透视/平面**：建筑/宝座向观者展开，不收敛到消失点。 6. **金线**：衣褶/光环/边缘用金线勾；不是油画明暗。 7. **矿物色**：朱红、群青、金、赭、白；色块平，少量 modeling。 8. **材质**：木板蛋彩、金箔、马赛克、壁画；龟裂/磨损可见。 ## 2. 历史来源 - 330 年君士坦丁堡建都；东罗马帝国基督教图像体系； - 726–843 圣像破坏运动后，圣像神学确立：图像是“窗户”，不是偶像； - 马赛克/壁画/木板圣像/象牙/珐琅；扩散到希腊、巴尔干、俄罗斯、意大利； - 1453 年君士坦丁堡陷落后，克里特/希腊/俄罗斯继续圣像传统。 ## 3. 代表作品（本库 4 张，CC0） | # | 作品 | 作者 | 年代 | 角色 | |---:|---|---|---|---| | 1 | Icon of the Mother of God and Infant Christ (Virgin Eleousa) | Angelos Akotantos | c.1425–50 | **代表**（已观察） | | 2 | Icon of the New Testament Trinity | 佚名 | c.1450 | 代表 | | 3 | Altar Front | 佚名 | c.540–600 | 代表（雕刻/装饰） | | 4 | Mold for a Eulogia Bread | 佚名 | 600s–900s | 技法/器物（非风格图） | > 只有 3 张代表；第 4 张是器物模具，标 `technique`，不计入风格特征统计。 ## 4. 核心视觉特征 1. 金底/金色光环；空间被压平。 2. 人物正面/程式化，目光与手势指向神圣。 3. 比例拉长（手指/鼻/身），解剖不写实。 4. 杏仁眼、小嘴、长鼻；表情克制。 5. 衣褶用金线/深线勾，色块平。 6. 反透视/多视点：建筑/宝座向观者打开。 7. 光象征化：面部有柔和 modeling，但没有统一光源。 8. 材质：蛋彩+金箔，龟"
+   },
+   {
+    "id": "style.expressionism",
+    "type": "风格深度卡",
+    "title": "表现主义",
+    "title_en": "Expressionism",
+    "path": "50-knowledge-base/03-style-dossiers/expressionism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.surrealism",
+      "note": "表现主义重情绪扭曲/社会呐喊；超现实重梦逻辑/物体并置"
+     }
+    ],
+    "text": " # 表现主义 · Expressionism > **0 张本库代表图；E1/D。** 只有定义/方法，不冒充视觉证据。 ## 识别签名 - 形体扭曲/拉长/角状，比例不稳。 - 色彩刺目、不自然、冲突。 - 笔触粗/木刻线/黑块。 - 空间压缩/透视扭曲。 - 情绪：焦虑/愤怒/社会压迫。 ## 提示词 `expressionist painting, angular distorted figures, jarring non-naturalistic colour, rough woodcut-like line, compressed space, psychological pressure` ## 限制 `photoreal 3D, smooth academic finish, pastel, generic fantasy` ## 状态 E1/D：0 图、0 观察；下一批从 Kirchner/Munch/Schiele 等开放/授权图入手。 "
+   },
+   {
+    "id": "style.renaissance",
+    "type": "风格深度卡",
+    "title": "文艺复兴",
+    "title_en": "Renaissance",
+    "path": "50-knowledge-base/03-style-dossiers/start-renaissance.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 文艺复兴 · Renaissance > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 透视/解剖/清晰/均衡 ## 纯风格提示词 `renaissance, linear perspective, anatomical clarity, balanced composition` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
+   },
+   {
+    "id": "desc.retro-trendy",
+    "type": "风格深度卡",
+    "title": "复古潮流",
+    "title_en": "Retro Trendy",
+    "path": "50-knowledge-base/03-style-dossiers/desc-retro-trendy.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 复古潮流 · Retro Trendy > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 红黑/平涂/墨镜/招贴 ## 纯风格提示词 `retro trendy poster, red/black, flat colour, sunglasses girl` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "style.impressionism",
+    "type": "风格深度卡",
+    "title": "印象派",
+    "title_en": "Impressionism",
+    "path": "50-knowledge-base/03-style-dossiers/impressionism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [
+     "Impressionism",
+     "印象主义",
+     "impressionist painting"
+    ],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.post-impressionism",
+      "note": "印象派让形体溶解在光里；后印象派用结构/象征/主观色重建形体"
+     },
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.realism",
+      "note": "都画日常/外光；印象派更重瞬时色彩，现实主义更重社会观察"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "medium.watercolor",
+      "note": "外光/透明/纸白与水彩逻辑相通；但印象派多为油画"
+     }
+    ],
+    "text": " # 印象派 · Impressionism > [!abstract] 识别签名 > 不看名字，先看：**笔触是断开的、颜色是并置的、轮廓是溶解的、阴影是有颜色的、 > 光是某一天的某一刻**。如果所有边缘都清楚、阴影是黑/灰、颜色是调匀的， > 它更可能是学院派/写实主义。 ## 1. 识别签名 1. **断笔/碎笔**：短促、可见、方向不一的笔触；不是平滑过渡。 2. **光学混色**：纯色并置，让眼睛在远处混；不是先在调色板调匀。 3. **轮廓溶解**：形体边缘被光/空气吃掉；没有硬勾线。 4. **彩色阴影**：阴影用蓝/紫/绿，不是黑；暗部透明。 5. **外光**：天光/水面/雪地的高-key 色彩；阴影也亮。 6. **日常瞬间**：散步、划船、洗衣、咖啡馆、窗外一瞥。 7. **裁切/偏心**：像摄影一样切掉边缘，主体不一定在中心。 ## 2. 历史来源 - 1860s 法国，莫奈、雷诺阿、毕沙罗、西斯莱、德加、莫里索等； - 反对学院派的棕色调、平滑完成度、历史/神话题材； - 受外光写生、日本浮世绘的平面/裁切、摄影的瞬间影响； - 1874 年首次独立展览，评论家借莫奈《印象·日出》讥称“印象派”。 ## 3. 代表作品（本库 8 张，CC0） | # | 作品 | 作者 | 年代 | 角色 | |---:|---|---|---|---| | 1 | The Red Kerchief | Claude Monet | c.1868–73 | **代表**（已观察） | | 2 | Romaine Lacaux | Pierre-Auguste Renoir | 1864 | 代表 | | 3 | Frieze of Dancers | Edgar Degas | c.1895 | 代表 | | 4 | Edge of the Woods Near L'Hermitage | Camille Pissarro | 1879 | 代表 | | 5 | Banks of the Oise at Dawn | Louis Hayet | 1888 | 相邻（新印象派） | | 6 | Adeline Ravoux | Vincent van Gogh | 1890 | 相邻（后印象派） | | 7 | The Call | Paul Gauguin | 1902 | 相邻（后印象派） | | 8 | The Pigeon Tower at Bellevue | Paul Cézanne | 1890 | 相邻（后印象派） | > 8 张里只有 4 张是代表；另外 4 张保留作“印象派 vs 后印象派”比较。 > 这是 R2-B 修复后的诚实口径。 ## 4. 核心视觉特征 1. 笔触断开、可见、方向随形体/光走。 2. 颜色并置而非完全调"
+   },
+   {
+    "id": "desc.poetic-urban",
+    "type": "风格深度卡",
+    "title": "诗意都市",
+    "title_en": "Poetic Urban",
+    "path": "50-knowledge-base/03-style-dossiers/desc-poetic-urban.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 诗意都市 · Poetic Urban > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 粉蓝黄昏/猫/城市/颗粒 ## 纯风格提示词 `poetic urban, pink-blue dusk, cat, skyline, soft grain` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.guochao-architecture",
+    "type": "风格深度卡",
+    "title": "国潮建筑",
+    "title_en": "Guochao Architecture",
+    "path": "50-knowledge-base/03-style-dossiers/desc-guochao-architecture.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 国潮建筑 · Guochao Architecture > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 粉紫/月/对称/楼阁 ## 纯风格提示词 `Chinese fantasy architecture, pink-violet, moon, symmetrical` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "style.realism",
+    "type": "风格深度卡",
+    "title": "现实主义",
+    "title_en": "Realism",
+    "path": "50-knowledge-base/03-style-dossiers/realism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E3",
+    "status": "image-verified",
+    "grade": "B",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.impressionism",
+      "note": "现实主义重社会观察/叙事清楚；印象派重瞬时色光/轮廓溶解"
+     },
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.ashcan-school",
+      "note": "都画城市/劳动/日常；阿什坎更粗粝/新闻速写"
+     }
+    ],
+    "text": " # 现实主义 · Realism ## 识别签名 1. 可辨认的劳动/日常/社会场景，不是神话/历史伪装。 2. 身体/衣物/工具具体，材料有使用痕迹。 3. 色彩偏土色/低饱和，但不等于灰暗。 4. 构图常是“被看见的一刻”，人物不一定摆拍。 5. 叙事清楚：谁在做什么、和谁、在什么空间。 ## 内部变体 - 美国现实主义：Eakins 划船/拳击、Sloan 城市晾衣、Bellows 拳台（151904/92937/140161）。 - 室内/风俗：Mount 的谷仓拉琴（155783）。 - 社会肖像：Chase/Sargent 的服饰/身份（102578/160289）。 - 诗意风景：Inness 秋日（134072）。 - 暗色象征：Ryder 的死亡骑士（110180）。 ## 共性 vs 可变 **共性**：具体场景、土色/自然光、身体/材料、社会观察。 **可变**：城市/乡村、明亮/暗调、群像/单人、油画/水彩/版画。 **排除**：理想化裸体/神话、平滑学院完成度、纯装饰。 ## 提示词（去名字） `observational oil painting, ordinary labour or social scene, specific bodies and worn tools, earthy low-saturation palette, natural daylight, clear narrative, no idealisation, no mythological costume` ## 三组 **人物**：`a rower in a wooden boat, sweat and fabric, natural light, earthy palette` **场景**：`a city back alley with laundry, brick wall, daylight, observed detail` **道具**：`worn tools on a wooden table, paint and use marks, soft daylight` ## 限制 `idealised nude, mythological costume, academic brown varnish, glossy 3D, HDR` ## 状态 E3/B：8 张 R4 图 OBSERVED；未做跨主体/生成验证。 "
+   },
+   {
+    "id": "style.baroque",
+    "type": "风格深度卡",
+    "title": "巴洛克",
+    "title_en": "Baroque",
+    "path": "50-knowledge-base/03-style-dossiers/baroque-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E3",
+    "status": "image-verified",
+    "grade": "B",
+    "synonyms": [
+     "Baroque",
+     "巴洛克艺术",
+     "baroque painting",
+     "天主教改革视觉"
+    ],
+    "relations": [
+     {
+      "type": "SUBSTYLE_OF",
+      "target": null,
+      "note": "巴洛克是历史流派，不是某更大流派的子类"
+     },
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.caravaggisti",
+      "note": "共享定向硬光、深暗部、宗教/市井题材；卡拉瓦乔主义更依赖单一光源与街头模特，巴洛克可以更亮、更装饰"
+     },
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.rococo",
+      "note": "巴洛克重重量、运动、宗教戏剧与公共性；洛可可重轻盈、粉彩、私人享乐与装饰曲线"
+     },
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.renaissance",
+      "note": "文艺复兴追求稳定、清晰、可测量的空间；巴洛克追求运动、开放构图、光暗冲突"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.chiaroscuro",
+      "note": "巴洛克是明暗对照最典型的历史载体之一"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.diagonal-composition",
+      "note": "对角线/螺旋是巴洛克把静态画面变‘事件’的主要手段"
+     }
+    ],
+    "text": " # 巴洛克 · Baroque > [!abstract] 识别签名 > 不看名字，先看五件事： > **一束从画外打来的硬光**、**大片被压死的暗部**、**身体在扭/布在飞**、 > **对角线或螺旋把画面推向前**、**材料（肉、丝绒、金属、大理石）被光摸得很具体**。 > 如果画面均匀明亮、所有角落都清楚，它大概率不是巴洛克。 ## 1. 识别签名 1. **定向光**：一个主导光源从画外斜上方/侧面进入，方向可判断；不是环境漫射。 2. **暗部是结构**：暗不是“没画”，而是把次要信息压掉，只留下事件核心。 3. **运动**：身体扭转、手臂伸出、布褶翻卷、云/烟/水在动；静物也像刚被放下。 4. **对角线**：从左上到右下、或从右下到左上的主势；很少用文艺复兴式稳定三角。 5. **材料感**：皮肤有油润的高光，丝绒吸光，金属有窄高光，石头有重量。 6. **观看者位置**：人物常向画外伸手/看一眼，画面像舞台，观者像被点名。 7. **尺度与戏剧**：宗教/神话事件被放大到接近真人；日常题材也有“事件感”。 ## 2. 历史来源 - 约 1600 年起于罗马，回应宗教改革后的天主教图像需求：图像要**感动人、震慑人**， 而不只是“正确地叙述”。 - 两条主线： - **卡拉瓦乔式**：单一硬光、深暗背景、街头模特演圣徒，强调真实与暴力； - **卡拉奇/学院式**：古典构图、理想化人体、清晰叙事，强调可读与宏大。 - 17 世纪扩散到佛兰德斯（鲁本斯、凡·戴克）、荷兰（伦勃朗、维米尔）、 西班牙（委拉斯开兹）、法国（普桑、拉图尔），并与宫廷绝对主义、反宗教改革、 艺术市场一起变形。 - 18 世纪被洛可可的轻盈趣味取代；19 世纪又作为“戏剧性/材料性”的资源被浪漫主义重取。 ## 3. 代表作品与来源 本卡首选 8 张，全部来自 Cleveland Museum of Art Open Access（CC0）： | # | 作品 | 作者 | 年代 | 类型 | 本卡用途 | |---:|---|---|---|---|---| | 1 | The Crucifixion of Saint Andrew | Caravaggio | 1606–7 | 油画 | 硬光/深暗/对角线/暴力 | | 2 | Saint Peter Repentant | Georges de La Tour | 1645 | 油画 | 单烛光/静物/内省 | | 3 | Diana and Her Nymphs Departing for the Hunt | Peter Paul Rubens | c. 1615 | 油画 | 肉体/红布/运动/神话 | | 4 | A Genoese Lady with Her Child | Anthony van"
+   },
+   {
+    "id": "desc.ink-line-watercolor",
+    "type": "风格深度卡",
+    "title": "墨线水彩",
+    "title_en": "Ink-Line Watercolour",
+    "path": "50-knowledge-base/03-style-dossiers/desc-ink-line-watercolor.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 墨线水彩 · Ink-Line Watercolour > 单样本/少样本示范卡；不是历史流派定论。 ## 参考 - `handraw-044.webp` - `handraw-113.webp` - `handraw-137.webp` - `handraw-147.webp` - `handraw-184.webp` ## 观察到的共性 - 墨线粗细有变化；水彩透明叠色；色块可越界；纸白高光；边缘有水痕/软边。 ## 内部变体 - 044 怪趣童话；113 透明杂志；137 狂放东方；147 诗意都市；184 昭和咖啡馆。 ## 纯风格 · 简洁 `ink line + transparent watercolour, broken contour, off-register colour, paper white, wet soft edges, no opaque fill` ## 纯风格 · 详细 `black/brown ink line of varying weight, transparent watercolour washes, colour crossing the contour, reserved paper white, wet-in-wet soft edges, dry-brush texture, visible paper grain, flat atmospheric space` ## 五类主体（S6 文本审计） - **人物**：`a young botanist in a greenhouse, ink contour + transparent green washes, paper white` - **动物**：`a lean fox in reeds, broken ink line, transparent ochre washes, paper grain` - **室内**：`a narrow kitchen at dawn, ink line + pale blue/grey wash, off-register colour` - **室外**：`a rainy street, loose ink line + transparent grey-blue wash, white paper gaps` - **道具**：`a chipped teapot, ink contour, transparent brown wash, paper-white highlight` ## S6 审计 | 项 | 人物 | 动物 | 室内 | 室外 | 道具 | |---|---|---|---|---|---| | 媒介 | ✅ | ✅ | ✅ | ✅ | ✅ | | 线 | ✅ | ✅ | ✅ "
+   },
+   {
+    "id": "desc.chinese-fantasy",
+    "type": "风格深度卡",
+    "title": "国风幻想",
+    "title_en": "Chinese Fantasy",
+    "path": "50-knowledge-base/03-style-dossiers/desc-chinese-fantasy.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 国风幻想 · Chinese Fantasy > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 红黑金/狐/繁复线 ## 纯风格提示词 `Chinese fantasy, white fox, red/black/gold, intricate line` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.clean-sci-fi",
+    "type": "风格深度卡",
+    "title": "清线科幻",
+    "title_en": "Clean-Line Sci-Fi",
+    "path": "50-knowledge-base/03-style-dossiers/desc-clean-sci-fi.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 清线科幻 · Clean-Line Sci-Fi > 单样本/少样本示范卡；不是历史流派定论。 ## 参考 - `handraw-052.webp` - `handraw-151.webp` - `handraw-110.webp` ## 观察到的共性 - 清线；平涂；银蓝/淡色；几何符号；白底。 ## 内部变体 - 052 清线科幻人物；151 网络少女；110 现代编辑线稿。 ## 纯风格 · 简洁 `clean line, flat pale colour, silver-blue, geometric symbols, white ground, minimal shading` ## 纯风格 · 详细 `even clean contour, flat pale colour fills, silver-blue/grey palette, geometric planet/cross motifs, white negative space, minimal shading, graphic sci-fi` ## 五类主体（S6 文本审计） - **人物**：`a young pilot, clean line, silver-blue suit, geometric badge, white ground` - **动物**：`a small drone, clean line, flat grey-blue, geometric rotor` - **室内**：`a modular room, clean line, flat pale panels, white negative space` - **室外**：`a spaceport, clean line, flat silver-blue, geometric towers` - **道具**：`a helmet, clean line, flat pale colour, geometric visor` ## S6 审计 | 项 | 人物 | 动物 | 室内 | 室外 | 道具 | |---|---|---|---|---|---| | 媒介 | ✅ | ✅ | ✅ | ✅ | ✅ | | 线 | ✅ | ✅ | ✅ | ✅ | ✅ | | 色 | ✅ | ✅ | ✅ | ✅ | ✅ | | 光 | ✅ | ✅ | ✅ | ✅ | ✅ | | 空间 | ✅ | ✅ | ✅ | ✅ | ✅ | > 这是 `S6_SELF_REVIEW`：同一 Agent 文本审计，不是独立验收，也不是生成验证。 ## 限制 `photoreal 3D, PBR, heavy shadow, painterly texture, HDR` ## 状态 E2/C；S6 文本审计；S7 BLOCK"
+   },
+   {
+    "id": "style.abstract-expressionism",
+    "type": "风格深度卡",
+    "title": "抽象表现主义",
+    "title_en": "Abstract Expressionism",
+    "path": "50-knowledge-base/03-style-dossiers/start-abstract-expressionism.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 抽象表现主义 · Abstract Expressionism > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 行动/滴洒/全场/非具象 ## 纯风格提示词 `abstract expressionism, all-over drips, gestural mark, non-representational` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
+   },
+   {
+    "id": "desc.internet-girl",
+    "type": "风格深度卡",
+    "title": "网络少女日常",
+    "title_en": "Internet Girl Life",
+    "path": "50-knowledge-base/03-style-dossiers/desc-internet-girl.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 网络少女日常 · Internet Girl Life > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 清线/淡色/电脑/猫 ## 纯风格提示词 `clean-line internet girl, laptop and cat, pale colour, everyday` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.yonkoma",
+    "type": "风格深度卡",
+    "title": "日式四格反转",
+    "title_en": "Yonkoma Twist",
+    "path": "50-knowledge-base/03-style-dossiers/desc-yonkoma.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 日式四格反转 · Yonkoma Twist > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 四格/表情变化/黑白/干净线 ## 纯风格提示词 `Japanese four-panel comic, expression shift, clean line, black-and-white` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.gouache-still",
+    "type": "风格深度卡",
+    "title": "厚涂水粉",
+    "title_en": "Thick Gouache",
+    "path": "50-knowledge-base/03-style-dossiers/desc-gouache-still.md",
+    "style_type": "medium",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 厚涂水粉 · Thick Gouache > 单样本/少样本示范卡；不是历史流派定论。 ## 参考 - `handraw-259.webp` - `handraw-209.webp` - `handraw-243.webp` ## 观察到的共性 - 不透明；哑光；厚笔触；可覆盖；暖色/粉彩。 ## 内部变体 - 259 复古静物；209 童趣水彩；243 松散墨水水粉。 ## 纯风格 · 简洁 `opaque gouache, matte thick paint, visible brush, flat colour, soft edge, no glossy varnish` ## 纯风格 · 详细 `opaque gouache, matte surface, visible brush/knife marks, flat colour areas, soft dry edges, warm/cream palette, no transparent glazing` ## 五类主体（S6 文本审计） - **人物**：`a baker, opaque gouache, matte skin, thick apron folds` - **动物**：`a rabbit, opaque gouache, matte fur, thick ear edges` - **室内**：`a small kitchen, opaque gouache, cream/rose, thick brush` - **室外**：`a garden wall, opaque gouache, matte green, dry brush` - **道具**：`a teapot, opaque gouache, thick highlight, matte ceramic` ## S6 审计 | 项 | 人物 | 动物 | 室内 | 室外 | 道具 | |---|---|---|---|---|---| | 媒介 | ✅ | ✅ | ✅ | ✅ | ✅ | | 线 | ✅ | ✅ | ✅ | ✅ | ✅ | | 色 | ✅ | ✅ | ✅ | ✅ | ✅ | | 光 | ✅ | ✅ | ✅ | ✅ | ✅ | | 空间 | ✅ | ✅ | ✅ | ✅ | ✅ | > 这是 `S6_SELF_REVIEW`：同一 Agent 文本审计，不是独立验收，也不是生成验证。 ## 限制 `transparent watercolour, glossy oil, photoreal 3D, airbrush` ## 状态 E2/C；S6 文本审计；S7 BLOCKED；S8 NOT_RUN。 "
+   },
+   {
+    "id": "style.nabis",
+    "type": "风格深度卡",
+    "title": "纳比派",
+    "title_en": "Les Nabis",
+    "path": "50-knowledge-base/03-style-dossiers/start-nabis.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 纳比派 · Les Nabis > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 平涂/室内/装饰/柔和 ## 纯风格提示词 `les nabis, flat decorative colour, intimate interior, synthetist simplification` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
+   },
+   {
+    "id": "style.tonalism",
+    "type": "风格深度卡",
+    "title": "色调主义",
+    "title_en": "Tonalism",
+    "path": "50-knowledge-base/03-style-dossiers/tonalism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.luminism",
+      "note": "都重空气/光；色调主义更暮色/低对比，发光主义更清晰/高光"
+     }
+    ],
+    "text": " # 色调主义 · Tonalism > **0 张本库代表图；E1/D。** ## 识别签名 - 统一低饱和色调（褐/灰/绿/紫）。 - 暮色/雾/空气，轮廓柔。 - 低对比、弱叙事、静。 - 常是风景/海岸/树林。 ## 提示词 `tonalist landscape, unified muted brown/grey/green palette, twilight mist, soft dissolved contours, low contrast, quiet atmosphere` ## 状态 E1/D：0 图；需补 3–6 张 Inness/Whistler 等开放图。 "
+   },
+   {
+    "id": "style.art-nouveau",
+    "type": "风格深度卡",
+    "title": "新艺术运动",
+    "title_en": "Art Nouveau",
+    "path": "50-knowledge-base/03-style-dossiers/art-nouveau-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E3",
+    "status": "image-verified",
+    "grade": "B",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.arts-and-crafts",
+      "note": "工艺美术更中世纪/手工艺/结构；新艺术更曲线/植物/平面装饰"
+     }
+    ],
+    "text": " # 新艺术运动 · Art Nouveau ## 识别签名 1. 连续、鞭状/植物曲线（whiplash）。 2. 平涂装饰色 + 清晰轮廓；不追求油画体积。 3. 植物/花卉/女性身体母题，常与结构融合。 4. 整体艺术：海报/家具/建筑/字体同一语言。 5. 留白/边框/装饰带参与构图。 ## 内部变体 - 海报/版画：Prouvé 装饰研究、Charpentier 阅读女子（74625/155939）。 - 象征/风景：Guilloux 蓝色洪水（162557）。 - 跨文化/公司画派：162495 是相邻，不是核心。 - 新印象派：129371 是相邻，不是新艺术。 ## 提示词 `art nouveau print, continuous whiplash curves, flat decorative colour, clear contour, botanical ornament, female figure integrated with ornament, poster composition, no oil volume` ## 限制 `oil impasto, photoreal 3D, generic floral wallpaper, heavy shadow, HDR` ## 状态 E3/B：5 张 OBSERVED；未做跨主体/生成验证。 "
+   },
+   {
+    "id": "desc.fashion-sketch",
+    "type": "风格深度卡",
+    "title": "时尚速写",
+    "title_en": "Fashion Sketch",
+    "path": "50-knowledge-base/03-style-dossiers/desc-fashion-sketch.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 时尚速写 · Fashion Sketch > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 全身/服装细节/轻淡彩/日常 ## 纯风格提示词 `fashion sketch, full body, garment detail, light wash, everyday` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.showa-cafe",
+    "type": "风格深度卡",
+    "title": "昭和咖啡馆",
+    "title_en": "Showa Cafe",
+    "path": "50-knowledge-base/03-style-dossiers/desc-showa-cafe.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 昭和咖啡馆 · Showa Cafe > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 暖褐/钢笔淡彩/台灯/木桌 ## 纯风格提示词 `Showa cafe, pen and wash, brown/orange, lamp and wood table` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "style.art-brut",
+    "type": "风格深度卡",
+    "title": "原生艺术",
+    "title_en": "Art Brut",
+    "path": "50-knowledge-base/03-style-dossiers/start-art-brut.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 原生艺术 · Art Brut > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 自学/重复/无透视/强迫 ## 纯风格提示词 `art brut, obsessive repetition, untrained perspective, dense mark-making` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
+   },
+   {
+    "id": "style.metaphysical-art",
+    "type": "风格深度卡",
+    "title": "形而上绘画",
+    "title_en": "Metaphysical Painting",
+    "path": "50-knowledge-base/03-style-dossiers/metaphysical-art-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.surrealism",
+      "note": "形而上更静/空/建筑；超现实主义更梦/欲望/变形"
+     }
+    ],
+    "text": " # 形而上绘画 · Metaphysical Painting > [!warning] 本卡 0 张本库参考图 > E1/D：不得标 A/B 或 S3。 ## 1. 识别签名 1. 空广场/拱廊/墙/塔；建筑占主导。 2. 长影/黄昏光；光源低、方向长。 3. 人体模型/雕像/无脸人。 4. 物体并置不合逻辑，但画得精确。 5. 透视存在但“错/空”，没有人的活动。 6. 寂静/等待/不安，不解释。 ## 2. 与超现实主义 | 维度 | 形而上 | 超现实主义 | |---|---|---| | 空间 | 空建筑/广场 | 梦/变形/非连续 | | 物体 | 静止/完整/错位 | 变形/悬浮/碎片 | | 光 | 黄昏长影 | 可舞台/无源 | | 情绪 | 寂静/等待 | 欲望/怪诞 | ## 3. 提示词（去名字） `empty Italian piazza with arcades, long evening shadows, mannequin or statue, precise but illogical object juxtaposition, silent, no people, no explanation` ## 4. 限制词 `crowded scene, action, bright noon, generic fantasy, photoreal 3D, HDR, anime` ## 5. 状态 E1/D；0 图、0 观察、0 Prompt 验证。 "
+   },
+   {
+    "id": "desc.naive-adult",
+    "type": "风格深度卡",
+    "title": "拙趣成人手绘",
+    "title_en": "Naive Adult Doodle",
+    "path": "50-knowledge-base/03-style-dossiers/desc-naive-adult.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 拙趣成人手绘 · Naive Adult Doodle > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 粗线/大头/啤酒/白底 ## 纯风格提示词 `naive adult doodle, big head, beer, dog, thick line, flat colour` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.transparent-wash",
+    "type": "风格深度卡",
+    "title": "透明淡彩",
+    "title_en": "Transparent Wash",
+    "path": "50-knowledge-base/03-style-dossiers/desc-transparent-wash.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 透明淡彩 · Transparent Wash > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 纸白/透明叠色/柔边/低饱和 ## 纯风格提示词 `transparent watercolour, paper white, soft edge, pale blue/grey, low saturation` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.eastern-wild-ink",
+    "type": "风格深度卡",
+    "title": "东方幻想墨线",
+    "title_en": "Eastern Fantasy Ink",
+    "path": "50-knowledge-base/03-style-dossiers/desc-eastern-wild-ink.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 东方幻想墨线 · Eastern Fantasy Ink > 单样本/少样本示范卡；不是历史流派定论。 ## 参考 - `handraw-137.webp` - `handraw-214.webp` - `handraw-127.webp` - `handraw-052.webp` ## 观察到的共性 - 墨线；东方母题；红黑金/青绿；留白/高密度两种。 ## 内部变体 - 137 妖异狼；214 白狐；127 高密度；052 清线科幻。 ## 纯风格 · 简洁 `eastern fantasy ink line, fox/yao/pavilion/cloud motifs, red-black-gold or teal, calligraphic or dense line, negative space` ## 纯风格 · 详细 `eastern fantasy ink line, fox/yao/pavilion/cloud motifs, red/black/gold or teal, calligraphic brush or dense ornament, negative space or high density, flat decorative colour` ## 五类主体（S6 文本审计） - **人物**：`a fox spirit, wild ink line, red/black/gold, negative space` - **动物**：`a crane, fine ink line, teal/gold, cloud motif` - **室内**：`a pavilion, dense ink line, red/black/gold, symmetrical` - **室外**：`a mountain gate, wild ink, teal/black, mist` - **道具**：`a mask, fine ink line, red/gold, ornament` ## S6 审计 | 项 | 人物 | 动物 | 室内 | 室外 | 道具 | |---|---|---|---|---|---| | 媒介 | ✅ | ✅ | ✅ | ✅ | ✅ | | 线 | ✅ | ✅ | ✅ | ✅ | ✅ | | 色 | ✅ | ✅ | ✅ | ✅ | ✅ | | 光 | ✅ | ✅ | ✅ | ✅ | ✅ | | 空间 | ✅ | ✅ | ✅ | ✅ | ✅ | > 这是 `S6_SELF_REVIEW`：同一 Agent 文本审计，不是独立验收，也不是生成验证。 ## 限制 `western fantasy, photoreal 3D, generic anime, HDR` ## 状态 E2/C；S6 文本审计；S"
+   },
+   {
+    "id": "desc.shanghai-poster",
+    "type": "风格深度卡",
+    "title": "上海月份牌",
+    "title_en": "Shanghai Calendar Poster",
+    "path": "50-knowledge-base/03-style-dossiers/desc-shanghai-poster.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 上海月份牌 · Shanghai Calendar Poster > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 旗袍/老上海/暖色/柔光 ## 纯风格提示词 `Shanghai calendar poster, qipao woman, old city, warm retro colour, soft light` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.healing-life",
+    "type": "风格深度卡",
+    "title": "治愈生活",
+    "title_en": "Healing Life",
+    "path": "50-knowledge-base/03-style-dossiers/desc-healing-life.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 治愈生活 · Healing Life > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 淡彩/猫/书/柔光 ## 纯风格提示词 `healing lifestyle, soft wash, cat and books, warm light` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.ballpoint-note",
+    "type": "风格深度卡",
+    "title": "圆珠笔便签",
+    "title_en": "Ballpoint Note",
+    "path": "50-knowledge-base/03-style-dossiers/desc-ballpoint-note.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 圆珠笔便签 · Ballpoint Note > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 蓝圆珠笔/便签/涂鸦 ## 纯风格提示词 `blue ballpoint sticky-note doodle, child and dog, casual line` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.dark-fantasy",
+    "type": "风格深度卡",
+    "title": "暗黑幻想",
+    "title_en": "Dark Fantasy",
+    "path": "50-knowledge-base/03-style-dossiers/desc-dark-fantasy.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 暗黑幻想 · Dark Fantasy > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 繁复线/黑羽/骷髅/黑白灰 ## 纯风格提示词 `ornate dark fantasy, black feathers/skull, intricate line, grey-black` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "style.ashcan-school",
+    "type": "风格深度卡",
+    "title": "阿什坎学派",
+    "title_en": "Ashcan School",
+    "path": "50-knowledge-base/03-style-dossiers/start-ashcan-school.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 阿什坎学派 · Ashcan School > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 城市/粗笔/暗调/纪实 ## 纯风格提示词 `ashcan school, gritty city, rapid sketchy brushwork, muddy palette` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
+   },
+   {
+    "id": "desc.pencil-diary",
+    "type": "风格深度卡",
+    "title": "彩铅日记",
+    "title_en": "Coloured-Pencil Diary",
+    "path": "50-knowledge-base/03-style-dossiers/desc-pencil-diary.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 彩铅日记 · Coloured-Pencil Diary > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 彩铅/纸纹/暖色/生活 ## 纯风格提示词 `coloured-pencil diary, paper grain, warm colour, girl and dog` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "style.surrealism",
+    "type": "风格深度卡",
+    "title": "超现实主义",
+    "title_en": "Surrealism",
+    "path": "50-knowledge-base/03-style-dossiers/surrealism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.metaphysical-art",
+      "note": "形而上绘画更静/空/建筑；超现实主义更梦/欲望/变形/并置"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "medium.collage",
+      "note": "拼贴/摄影蒙太奇是超现实主义核心方法"
+     }
+    ],
+    "text": " # 超现实主义 · Surrealism > [!warning] 本卡 0 张本库参考图 > E1/D：有定义/方法，没有本库逐图证据。不得标 A/B 或 S3。 ## 1. 识别签名 1. 精确/写实的局部 + 不可能的总体逻辑。 2. 物体并置/尺度突变/悬浮/变形。 3. 梦的空间：没有出口、透视错、光源不对。 4. 身体碎片/面具/镜像/替身。 5. 偶然技法：拓印、移印、拼贴、自动书写。 6. 情欲/恐惧/无意识，但不解释。 ## 2. 与形而上绘画 | 维度 | 超现实主义 | 形而上绘画 | |---|---|---| | 空间 | 梦/变形/不可能并置 | 空广场/拱廊/长影 | | 情绪 | 欲望/怪诞/无意识 | 寂静/不安/等待 | | 物体 | 变形/悬浮/碎片 | 静止/不合逻辑但完整 | | 光 | 可戏剧/可平 | 黄昏长影 | ## 3. 视觉模块 - 色彩：写实局部色 + 不合理整体；可冷灰/土色。 - 光：精确但无源；长影/舞台光。 - 形：写实解剖 + 变形/悬浮/拼接。 - 空间：非连续/错透视/无出口。 - 材质：油画/摄影/拼贴/物体。 ## 4. 提示词（去名字） `precise realistic rendering of an impossible scene, uncanny object juxtaposition, scale shift, levitation, dream logic with consistent internal rule, sourceless light, no explanation, no generic fantasy` ## 5. 限制词 `generic fantasy, random chaos, glowing magic, photoreal 3D, HDR, anime, no internal logic` ## 6. 状态 E1/D；0 图、0 观察、0 Prompt 验证。下一批从开放/授权超现实主义作品取 6–12 张。 "
+   },
+   {
+    "id": "style.post-impressionism",
+    "type": "风格深度卡",
+    "title": "后印象派",
+    "title_en": "Post-Impressionism",
+    "path": "50-knowledge-base/03-style-dossiers/post-impressionism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.impressionism",
+      "note": "印象派让形体溶解在光里；后印象派用结构/象征/主观色重建形体"
+     }
+    ],
+    "text": " # 后印象派 · Post-Impressionism ## 识别签名 1. 轮廓/形体被重新强化，不再完全溶解。 2. 主观色/任意色，不追求光学真实。 3. 方向性笔触/色块构造画面。 4. 平面化/多视角/象征空间。 ## 证据与变体 - Van Gogh 135299：蓝绿脸/黄发/粗笔触/互补色。 - Gauguin 123168：红地/粉树/平面装饰/象征。 - Cezanne 115405：几何色块/方向笔触/不闭合轮廓。 - Hayet 320778：点彩相邻（新印象派）。 ## 提示词 `post-impressionist oil, strong contour rebuilt, arbitrary/subjective colour, directional brushwork, flattened planes, symbolic space, not optical realism` ## 限制 `optical colour mixture only, dissolved contour, black shadows, photoreal 3D` ## 状态 E2/C：4 张相邻/代表图 OBSERVED；未做独立综合卡（本卡是初步）。 "
+   },
+   {
+    "id": "style.vienna-secession",
+    "type": "风格深度卡",
+    "title": "维也纳分离派",
+    "title_en": "Vienna Secession",
+    "path": "50-knowledge-base/03-style-dossiers/start-vienna-secession.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 维也纳分离派 · Vienna Secession > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 几何装饰/金/整体艺术 ## 纯风格提示词 `vienna secession, geometric gold ornament, flat decorative figure` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
+   },
+   {
+    "id": "desc.dense-eastern",
+    "type": "风格深度卡",
+    "title": "高密度东方奇幻",
+    "title_en": "Dense Eastern Fantasy",
+    "path": "50-knowledge-base/03-style-dossiers/desc-dense-eastern.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 高密度东方奇幻 · Dense Eastern Fantasy > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 高密度/红绿金/装饰/群像 ## 纯风格提示词 `dense eastern fantasy, crowded ornament, red/green/gold, intricate composition` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.clear-youth",
+    "type": "风格深度卡",
+    "title": "清透青春",
+    "title_en": "Clear Youth",
+    "path": "50-knowledge-base/03-style-dossiers/desc-clear-youth.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 清透青春 · Clear Youth > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 蓝白/白鸽/柔光/清透 ## 纯风格提示词 `clear youth, blue-white, white dove, soft light` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.meme-comic",
+    "type": "风格深度卡",
+    "title": "互联网梗漫画",
+    "title_en": "Meme Comic",
+    "path": "50-knowledge-base/03-style-dossiers/desc-meme-comic.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 互联网梗漫画 · Meme Comic > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 粗线/速度线/夸张表情/黑白 ## 纯风格提示词 `meme comic, thick line, speed lines, exaggerated face, black-and-white` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "style.film-noir",
+    "type": "风格深度卡",
+    "title": "黑色电影",
+    "title_en": "Film Noir",
+    "path": "50-knowledge-base/03-style-dossiers/film-noir-dossier.md",
+    "style_type": "cinematic_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [
+     "film noir",
+     "黑色电影",
+     "noir"
+    ],
+    "relations": [
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.low-key",
+      "note": "低调照明是核心"
+     }
+    ],
+    "text": " # 黑色电影 · Film Noir > [!warning] 本卡尚未建立本库参考图集 > 电影剧照版权复杂；本卡目前 E1/D，只有可靠文本/电影研究，不得标 A/B 或 S3。 > 下一步只用公共领域/明确授权剧照，或建立外链索引而不下载。 ## 1. 识别签名 1. 黑白、低调、硬光；暗部大面积。 2. 百叶窗/栏杆/窗框投影切过人物/墙。 3. 城市夜景、雨、霓虹（后期彩色 noir）、烟雾。 4. 低角度/荷兰角/深焦；人物被框在门/窗/镜中。 5. 道德暧昧、宿命、旁白、蛇蝎美人/侦探。 6. 服装：风衣、软呢帽、香烟、枪。 7. 空间：办公室/公寓/酒吧/码头/车站；夜与雨。 ## 2. 光影参数 - 主光：硬、侧/顶，画外；大面积负补光。 - 暗部：60–90%，但保留轮廓/眼神光。 - 图案光：百叶窗/栅栏/树影投在人物/墙。 - 高光：烟/玻璃/湿路面/金属；小面积。 - 镜头：35–50mm，深焦；低角度。 ## 3. 色彩（黑白/彩色） - 黑白：银灰层次，黑不死、白不过曝。 - 彩色 neo-noir：青蓝/品红/钠黄，湿面反射；仍保留硬光/暗部。 ## 4. 适合 / 不适合 **适合**：犯罪、悬疑、背叛、宿命、城市孤独、调查、蛇蝎美人。 **不适合**：儿童、明亮喜剧、田园、纯抽象、需要全信息可读的广告。 ## 5. 综合提示词（去名字） **中文** ```text 黑白犯罪电影画面：低调硬光，暗部占 70%，百叶窗影切过人物与墙； 低角度/荷兰角，深焦，人物被门框/窗框/镜子框住；风衣/软呢帽/烟雾/湿路面； 高光只在烟、玻璃、金属上；银灰层次，黑不死白不过曝；城市夜景、雨、宿命感。 ``` **English** ```text black-and-white crime film still, low-key hard lighting, 70% shadow, venetian-blind shadows cutting across face and wall, low angle/dutch tilt, deep focus, figure framed by door/window/mirror, trench coat/fedora/smoke/wet street, highlights only on smoke, glass and metal, silver-grey tonality, night city, rain, fatalistic ``` ## 6. 限制词 ```text flat even lighting, high-key, pastel, sunny, clean digital, no shadow, HDR, full-colour neon everywhere, a"
+   },
+   {
+    "id": "style.romanticism",
+    "type": "风格深度卡",
+    "title": "浪漫主义",
+    "title_en": "Romanticism",
+    "path": "50-knowledge-base/03-style-dossiers/romanticism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.neoclassicism",
+      "note": "新古典重秩序/清晰；浪漫重情绪/风暴/个体"
+     }
+    ],
+    "text": " # 浪漫主义 · Romanticism > **只有 2 张本地参考，低于 3 张门槛；D 级，不冒充完成。** ## 初步特征 - 戏剧光/风暴/废墟/夜景；尺度差（人小自然大）。 - 历史/英雄/誓言/死亡；情绪高于秩序。 - 笔触较自由，色温偏暖/暗。 ## 证据 - 161708《七首领誓言》：烟雾/废墟/举剑/戏剧光。 - 150851 少女肖像：柔和/暗背景，是**相邻**，不是核心浪漫主义。 ## 提示词 `romantic history painting, storm/ruins, dramatic light, small figures against vast nature, oath/death/heroic gesture, loose brushwork` ## 状态 E1/D：2 张（1 核心 +1 相邻）；需要补 3–6 张风暴/废墟/崇高风景。 "
+   },
+   {
+    "id": "desc.grainy-colour-block",
+    "type": "风格深度卡",
+    "title": "颗粒色块",
+    "title_en": "Grainy Colour Block",
+    "path": "50-knowledge-base/03-style-dossiers/desc-grainy-colour-block.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 颗粒色块 · Grainy Colour Block > 单样本/少样本示范卡；不是历史流派定论。 ## 参考 - `handraw-081.webp` - `handraw-127.webp` - `handraw-147.webp` ## 观察到的共性 - 大色块；颗粒/纸纹；硬边；低细节；冷暖对比强。 ## 内部变体 - 081 黄昏城市剪影；127 高密度红绿金；147 粉蓝诗意都市。 ## 纯风格 · 简洁 `limited large colour blocks, visible grain, hard edges, low detail, warm-cool contrast, flat graphic space` ## 纯风格 · 详细 `three to five large colour blocks, visible paper/print grain, hard or slightly broken edges, minimal interior modelling, warm-cool contrast, flat graphic depth, no smooth gradient` ## 五类主体（S6 文本审计） - **人物**：`a lone runner, three colour blocks, orange/blue-black, grain` - **动物**：`a black cat on a wall, red/teal blocks, hard edge, grain` - **室内**：`a small room, ochre/pink blocks, hard shadow shape, grain` - **室外**：`a dusk skyline, orange/blue-black blocks, silhouette, grain` - **道具**：`a paper cup, red/cream blocks, hard edge, print grain` ## S6 审计 | 项 | 人物 | 动物 | 室内 | 室外 | 道具 | |---|---|---|---|---|---| | 媒介 | ✅ | ✅ | ✅ | ✅ | ✅ | | 线 | ✅ | ✅ | ✅ | ✅ | ✅ | | 色 | ✅ | ✅ | ✅ | ✅ | ✅ | | 光 | ✅ | ✅ | ✅ | ✅ | ✅ | | 空间 | ✅ | ✅ | ✅ | ✅ | ✅ | > 这是 `S6_SELF_REVIEW`：同一 Agent 文本审计，不是独立验收，也不是生成验证。 ## 限制 `smooth airbrush, many colours, photoreal detail, soft gradient, "
+   },
+   {
+    "id": "style.fauvism",
+    "type": "风格深度卡",
+    "title": "野兽派",
+    "title_en": "Fauvism",
+    "path": "50-knowledge-base/03-style-dossiers/start-fauvism.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 野兽派 · Fauvism > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 高饱和任意色/粗笔/平面 ## 纯风格提示词 `fauvism, arbitrary saturated colour, flat areas, bold brushwork` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
+   },
+   {
+    "id": "desc.anxious-line",
+    "type": "风格深度卡",
+    "title": "焦虑线描",
+    "title_en": "Anxious Line",
+    "path": "50-knowledge-base/03-style-dossiers/desc-anxious-line.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 焦虑线描 · Anxious Line > 单样本/少样本示范卡；不是历史流派定论。 ## 参考 - `handraw-008.webp` - `handraw-016.webp` - `handraw-152.webp` - `handraw-179.webp` ## 观察到的共性 - 抖线/密集短线；大眼/怪比例；白底；手写文字/道具。 ## 内部变体 - 008 神经质；016 自嘲；152 梗漫画；179 成人拙趣。 ## 纯风格 · 简洁 `jittery dense black line, uneven pressure, wide eyes, white ground, hand-lettered prop, nervous rhythm` ## 纯风格 · 详细 `scratchy black ink line, repeated short strokes, uneven pressure, exaggerated eyes/body, high-contrast white ground, hand-lettered text prop, no smooth shading` ## 五类主体（S6 文本审计） - **人物**：`a tired office worker, jittery line, wide eyes, hand-lettered badge` - **动物**：`a small dog, shaky outline, big eyes, white ground` - **室内**：`a tiny apartment, scratchy line, repeated hatching, white ground` - **室外**：`a bus stop at night, nervous line, empty white sky` - **道具**：`a phone with 99 notifications, shaky line, hand-lettered screen` ## S6 审计 | 项 | 人物 | 动物 | 室内 | 室外 | 道具 | |---|---|---|---|---|---| | 媒介 | ✅ | ✅ | ✅ | ✅ | ✅ | | 线 | ✅ | ✅ | ✅ | ✅ | ✅ | | 色 | ✅ | ✅ | ✅ | ✅ | ✅ | | 光 | ✅ | ✅ | ✅ | ✅ | ✅ | | 空间 | ✅ | ✅ | ✅ | ✅ | ✅ | > 这是 `S6_SELF_REVIEW`：同一 Agent 文本审计，不是独立验收，也不是生成验证。 ## 限制 `clean vector line, smooth shading, photoreal 3D, soft gradient`"
+   },
+   {
+    "id": "style.magic-realism",
+    "type": "风格深度卡",
+    "title": "魔幻现实主义",
+    "title_en": "Magic Realism",
+    "path": "50-knowledge-base/03-style-dossiers/start-magic-realism.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 魔幻现实主义 · Magic Realism > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 清晰/静止/日常中的异常 ## 纯风格提示词 `magic realism, hyper-clear uncanny ordinary, frozen stillness` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
+   },
+   {
+    "id": "style.color-field",
+    "type": "风格深度卡",
+    "title": "色域绘画",
+    "title_en": "Color Field",
+    "path": "50-knowledge-base/03-style-dossiers/start-color-field.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 色域绘画 · Color Field > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 大色域/软边/无叙事 ## 纯风格提示词 `color field, vast soft-edged colour field, stained canvas` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
+   },
+   {
+    "id": "style.rococo",
+    "type": "风格深度卡",
+    "title": "洛可可",
+    "title_en": "Rococo",
+    "path": "50-knowledge-base/03-style-dossiers/start-rococo.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 洛可可 · Rococo > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 粉彩/曲线/轻/装饰 ## 纯风格提示词 `rococo, pastel palette, rocaille curve, light feathery brushwork` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
+   },
+   {
+    "id": "desc.botanical-pen",
+    "type": "风格深度卡",
+    "title": "精密植物线描",
+    "title_en": "Botanical Pen Line",
+    "path": "50-knowledge-base/03-style-dossiers/desc-botanical-pen.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 精密植物线描 · Botanical Pen Line > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 极细钢笔/植物/身体融合/黑白 ## 纯风格提示词 `intricate botanical pen line, body merging with leaves/birds, black-and-white` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.fashion-woman",
+    "type": "风格深度卡",
+    "title": "时尚女性",
+    "title_en": "Fashion Woman",
+    "path": "50-knowledge-base/03-style-dossiers/desc-fashion-woman.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 时尚女性 · Fashion Woman > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 黑白红/墨镜/花/留白 ## 纯风格提示词 `fashion woman, sunglasses, flowers, black/white/red, white ground` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "desc.medieval-ink",
+    "type": "风格深度卡",
+    "title": "中世纪暗黑墨线",
+    "title_en": "Medieval Dark Ink",
+    "path": "50-knowledge-base/03-style-dossiers/desc-medieval-ink.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 中世纪暗黑墨线 · Medieval Dark Ink > 单样本/少样本示范卡；不是历史流派定论。 ## 参考 - `handraw-244.webp` - `handraw-142.webp` - `handraw-137.webp` ## 观察到的共性 - 粗黑线；赭褐/灰黑；角盔/羽/骨/废墟；平面装饰。 ## 内部变体 - 244 角盔废墟；142 黑羽骷髅；137 东方妖异墨线。 ## 纯风格 · 简洁 `heavy black ink line, ochre/brown/grey-black, horned figure/ruins/raven, flat medieval woodcut, no soft shading` ## 纯风格 · 详细 `heavy black contour, ochre/brown/grey-black palette, angular figures, horned helmet/feathers/bones/ruins, flat woodcut texture, no continuous tone` ## 五类主体（S6 文本审计） - **人物**：`a horned wanderer, heavy ink line, ochre/brown, ruins` - **动物**：`a raven, heavy black line, ochre ground, flat` - **室内**：`a stone hall, heavy line, brown/grey, flat woodcut` - **室外**：`a burnt forest, heavy black line, ochre, no gradient` - **道具**：`a cracked shield, heavy line, brown/grey, flat` ## S6 审计 | 项 | 人物 | 动物 | 室内 | 室外 | 道具 | |---|---|---|---|---|---| | 媒介 | ✅ | ✅ | ✅ | ✅ | ✅ | | 线 | ✅ | ✅ | ✅ | ✅ | ✅ | | 色 | ✅ | ✅ | ✅ | ✅ | ✅ | | 光 | ✅ | ✅ | ✅ | ✅ | ✅ | | 空间 | ✅ | ✅ | ✅ | ✅ | ✅ | > 这是 `S6_SELF_REVIEW`：同一 Agent 文本审计，不是独立验收，也不是生成验证。 ## 限制 `photoreal 3D, soft airbrush, pastel, smooth gradient` ## 状态 E2/C；S6 文本审计；S7 BLOCKED；S8 NOT_RUN。 "
+   },
+   {
+    "id": "desc.children-watercolor",
+    "type": "风格深度卡",
+    "title": "童趣水彩",
+    "title_en": "Childrens Watercolour",
+    "path": "50-knowledge-base/03-style-dossiers/desc-children-watercolor.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 童趣水彩 · Childrens Watercolour > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 黄绿/透明水彩/动物/童趣 ## 纯风格提示词 `childrens watercolour, yellow-green, rabbit, transparent wash` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "style.luminism",
+    "type": "风格深度卡",
+    "title": "发光主义",
+    "title_en": "Luminism",
+    "path": "50-knowledge-base/03-style-dossiers/start-luminism.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 发光主义 · Luminism > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 静水/清晰光/低笔触 ## 纯风格提示词 `luminism, still water, clear light, invisible brushwork` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
+   },
+   {
+    "id": "desc.nouveau-poster",
+    "type": "风格深度卡",
+    "title": "新艺术海报",
+    "title_en": "Art Nouveau Poster",
+    "path": "50-knowledge-base/03-style-dossiers/desc-nouveau-poster.md",
+    "style_type": "descriptive_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 新艺术海报 · Art Nouveau Poster > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - whiplash 曲线/黑红米白/平面海报 ## 纯风格提示词 `art nouveau poster, whiplash curve, flat black/red/cream, decorative frame` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
+   },
+   {
+    "id": "style.ukiyo-e",
+    "type": "风格深度卡",
+    "title": "浮世绘",
+    "title_en": "Ukiyo-e",
+    "path": "50-knowledge-base/03-style-dossiers/ukiyo-e-dossier.md",
+    "style_type": "regional_tradition",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [
+     "ukiyo-e",
+     "浮世绘",
+     "江户木版画",
+     "Japanese woodblock print"
+    ],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.shin-hanga",
+      "note": "浮世绘是江户/明治前期木版，强调平面与线；新版画是 20 世纪，吸收西方光影/ atmospheric perspective"
+     },
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.japonism",
+      "note": "日本主义是欧洲对浮世绘的回应/借用，不是浮世绘本身"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.flat-plane",
+      "note": "平涂色块与清晰墨线是核心"
+     }
+    ],
+    "text": " # 浮世绘 · Ukiyo-e > [!abstract] 识别签名 > 不看名字，先看：**均匀细墨线 + 平涂色块 + 无投影 + 平面化空间 + 纸/木版纹理**。 > 如果画面有明显油画体积、真实皮肤高光、统一透视，它就不是浮世绘。 > 如果它是 20 世纪日本版画、带西方光影，它更可能是新版画/创作版画。 ## 1. 识别签名 1. **墨线**：均匀、细、连续的轮廓线；线条由版刻，不是手绘抖动。 2. **平涂**：色块均匀，少渐变；局部有 bokashi（刷版晕染）。 3. **无投影/少明暗**：人物/物体没有油画式体积阴影。 4. **平面空间**：靠位置、遮挡、大小推远；不用线性透视。 5. **图案**：和服/建筑/波浪/云有装饰性重复。 6. **裁切/竖幅**：常见竖幅、偏心、前景遮挡。 7. **题材**：美人、役者、风景、武士、鬼怪、市井。 8. **纸/版痕**：纸纹、压印、套色对位痕迹。 ## 2. 历史来源 - 江户（1603–1868）城市文化、印刷业、歌舞伎、游廓； - 早期墨摺/丹绘/红绘 → 锦绘（多色套印，1765 前后）； - 代表：春信（美人）、写乐（役者）、北斋/广重（风景）、国芳（武士/鬼怪）； - 19 世纪影响欧洲日本主义（Manet、Degas、Van Gogh、Cassatt、Toulouse-Lautrec）。 ## 3. 代表作品（本库 8 张，CC0） | # | 作品 | 作者 | 年代 | 角色 | |---:|---|---|---|---| | 1 | Young Woman Looking at a Pot of Pinks | Suzuki Harunobu | c.1767 | **代表**（已观察） | | 2 | Three Courtesans with a Client | Okumura Masanobu | early 1700s | 代表 | | 3 | The Strange Occurrence of Ukiyo Matahei | Utagawa Kuniyoshi | 1853 | 代表 | | 4 | Fisherman | Yamamoto Kanae | 1906 | 相邻（新版画/创作版画） | | 5 | In the Omnibus | Mary Cassatt | 1890–91 | 跨文化（Japonisme） | | 6 | The Jockey | Toulouse-Lautrec | 1899 | 跨文化（Japonisme） | | 7 | Dragon and Orchard | Arthur Wesley Dow | c.1908 | 跨文化（美国日本主义） | | 8 | An Alphabet: B is for Begg"
+   },
+   {
+    "id": "style.symbolism",
+    "type": "风格深度卡",
+    "title": "象征主义",
+    "title_en": "Symbolism",
+    "path": "50-knowledge-base/03-style-dossiers/start-symbolism.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 象征主义 · Symbolism > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 梦/神话/装饰/平涂 ## 纯风格提示词 `symbolism, dream allegory, flat ornamental space, gold accents` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
    }
   ],
   "references": [
@@ -5740,999 +6778,6 @@
      }
     ],
     "text": " # 控制 · Control > [!abstract] 定义 > 一方通过空间/视线/物件限制另一方。 ## 三种视觉策略 ### 1. 门/桌/椅 - **画面**：用家具形成边界。 - **镜头/构图**：中景/正面 ### 2. 视线俯视 - **画面**：一人站一人坐；高低差。 - **镜头/构图**：低角度/高角度 ### 3. 物件控制 - **画面**：钥匙/手机/账本在谁手里。 - **镜头/构图**：特写/插入 ## 适用条件 控制需要具体机制；不要只拍“坏人脸”。 ## 相关元素/风格 - 元素：element.hard-shadow, element.repeating-space - 风格：style.film-noir, style.baroque ## 提示词模块 `门/桌/椅; 视线俯视; 物件控制` ## 常见俗套 - 把该主题简化成一个颜色/一个道具/一个表情； - 只给结论，不给“人物—空间—材料”的具体关系。 ## 关联 - [[叙事需求索引]] "
-   }
-  ],
-  "styles": [
-   {
-    "id": "desc.isometric-map",
-    "type": "风格深度卡",
-    "title": "等轴测地图",
-    "title_en": "Isometric Map",
-    "path": "50-knowledge-base/03-style-dossiers/desc-isometric-map.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 等轴测地图 · Isometric Map > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 等轴测/青绿橙/河流/房屋 ## 纯风格提示词 `isometric fantasy map, teal/orange, river/forest/houses` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.byzantine",
-    "type": "风格深度卡",
-    "title": "拜占庭艺术",
-    "title_en": "Byzantine Art",
-    "path": "50-knowledge-base/03-style-dossiers/byzantine-dossier.md",
-    "style_type": "regional_tradition",
-    "style_id": null,
-    "evidence": "E3",
-    "status": "image-verified",
-    "grade": "C",
-    "synonyms": [
-     "Byzantine",
-     "拜占庭",
-     "icon painting",
-     "圣像画"
-    ],
-    "relations": [
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.renaissance",
-      "note": "拜占庭用金底/反透视/象征光；文艺复兴用线性透视/自然光/解剖"
-     },
-     {
-      "type": "SIMILAR_TO",
-      "target": "style.romanesque",
-      "note": "都重宗教图像/平面/象征；拜占庭更金底/更程式化"
-     },
-     {
-      "type": "COMPATIBLE_WITH",
-      "target": "element.flat-plane",
-      "note": "金底与色块压平空间"
-     }
-    ],
-    "text": " # 拜占庭艺术 · Byzantine Art > [!abstract] 识别签名 > 不看名字，先看：**金底/金色背景 + 正面或四分之三圣像 + 拉长比例 + 杏仁眼/小嘴 + > 反透视/平面空间 + 金线勾衣 + 蛋彩龟裂**。 > 如果画面有统一消失点、自然皮肤高光、真实解剖，它就不是拜占庭。 ## 1. 识别签名 1. **金底**：金箔/金色背景压平空间；光不是从某处来，而是“神圣的光”。 2. **正面/程式化**：圣像正面或四分之三，目光直视/略偏；手势固定（祝福/指认）。 3. **拉长比例**：手指、鼻子、身体、脖子被拉长；不是解剖写实。 4. **杏仁眼/小嘴**：眼睛大而长，嘴小；面部表情克制。 5. **反透视/平面**：建筑/宝座向观者展开，不收敛到消失点。 6. **金线**：衣褶/光环/边缘用金线勾；不是油画明暗。 7. **矿物色**：朱红、群青、金、赭、白；色块平，少量 modeling。 8. **材质**：木板蛋彩、金箔、马赛克、壁画；龟裂/磨损可见。 ## 2. 历史来源 - 330 年君士坦丁堡建都；东罗马帝国基督教图像体系； - 726–843 圣像破坏运动后，圣像神学确立：图像是“窗户”，不是偶像； - 马赛克/壁画/木板圣像/象牙/珐琅；扩散到希腊、巴尔干、俄罗斯、意大利； - 1453 年君士坦丁堡陷落后，克里特/希腊/俄罗斯继续圣像传统。 ## 3. 代表作品（本库 4 张，CC0） | # | 作品 | 作者 | 年代 | 角色 | |---:|---|---|---|---| | 1 | Icon of the Mother of God and Infant Christ (Virgin Eleousa) | Angelos Akotantos | c.1425–50 | **代表**（已观察） | | 2 | Icon of the New Testament Trinity | 佚名 | c.1450 | 代表 | | 3 | Altar Front | 佚名 | c.540–600 | 代表（雕刻/装饰） | | 4 | Mold for a Eulogia Bread | 佚名 | 600s–900s | 技法/器物（非风格图） | > 只有 3 张代表；第 4 张是器物模具，标 `technique`，不计入风格特征统计。 ## 4. 核心视觉特征 1. 金底/金色光环；空间被压平。 2. 人物正面/程式化，目光与手势指向神圣。 3. 比例拉长（手指/鼻/身），解剖不写实。 4. 杏仁眼、小嘴、长鼻；表情克制。 5. 衣褶用金线/深线勾，色块平。 6. 反透视/多视点：建筑/宝座向观者打开。 7. 光象征化：面部有柔和 modeling，但没有统一光源。 8. 材质：蛋彩+金箔，龟"
-   },
-   {
-    "id": "style.expressionism",
-    "type": "风格深度卡",
-    "title": "表现主义",
-    "title_en": "Expressionism",
-    "path": "50-knowledge-base/03-style-dossiers/expressionism-dossier.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.surrealism",
-      "note": "表现主义重情绪扭曲/社会呐喊；超现实重梦逻辑/物体并置"
-     }
-    ],
-    "text": " # 表现主义 · Expressionism > **0 张本库代表图；E1/D。** 只有定义/方法，不冒充视觉证据。 ## 识别签名 - 形体扭曲/拉长/角状，比例不稳。 - 色彩刺目、不自然、冲突。 - 笔触粗/木刻线/黑块。 - 空间压缩/透视扭曲。 - 情绪：焦虑/愤怒/社会压迫。 ## 提示词 `expressionist painting, angular distorted figures, jarring non-naturalistic colour, rough woodcut-like line, compressed space, psychological pressure` ## 限制 `photoreal 3D, smooth academic finish, pastel, generic fantasy` ## 状态 E1/D：0 图、0 观察；下一批从 Kirchner/Munch/Schiele 等开放/授权图入手。 "
-   },
-   {
-    "id": "style.renaissance",
-    "type": "风格深度卡",
-    "title": "文艺复兴",
-    "title_en": "Renaissance",
-    "path": "50-knowledge-base/03-style-dossiers/start-renaissance.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 文艺复兴 · Renaissance > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 透视/解剖/清晰/均衡 ## 纯风格提示词 `renaissance, linear perspective, anatomical clarity, balanced composition` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
-   },
-   {
-    "id": "desc.retro-trendy",
-    "type": "风格深度卡",
-    "title": "复古潮流",
-    "title_en": "Retro Trendy",
-    "path": "50-knowledge-base/03-style-dossiers/desc-retro-trendy.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 复古潮流 · Retro Trendy > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 红黑/平涂/墨镜/招贴 ## 纯风格提示词 `retro trendy poster, red/black, flat colour, sunglasses girl` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.impressionism",
-    "type": "风格深度卡",
-    "title": "印象派",
-    "title_en": "Impressionism",
-    "path": "50-knowledge-base/03-style-dossiers/impressionism-dossier.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E2",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [
-     "Impressionism",
-     "印象主义",
-     "impressionist painting"
-    ],
-    "relations": [
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.post-impressionism",
-      "note": "印象派让形体溶解在光里；后印象派用结构/象征/主观色重建形体"
-     },
-     {
-      "type": "SIMILAR_TO",
-      "target": "style.realism",
-      "note": "都画日常/外光；印象派更重瞬时色彩，现实主义更重社会观察"
-     },
-     {
-      "type": "COMPATIBLE_WITH",
-      "target": "medium.watercolor",
-      "note": "外光/透明/纸白与水彩逻辑相通；但印象派多为油画"
-     }
-    ],
-    "text": " # 印象派 · Impressionism > [!abstract] 识别签名 > 不看名字，先看：**笔触是断开的、颜色是并置的、轮廓是溶解的、阴影是有颜色的、 > 光是某一天的某一刻**。如果所有边缘都清楚、阴影是黑/灰、颜色是调匀的， > 它更可能是学院派/写实主义。 ## 1. 识别签名 1. **断笔/碎笔**：短促、可见、方向不一的笔触；不是平滑过渡。 2. **光学混色**：纯色并置，让眼睛在远处混；不是先在调色板调匀。 3. **轮廓溶解**：形体边缘被光/空气吃掉；没有硬勾线。 4. **彩色阴影**：阴影用蓝/紫/绿，不是黑；暗部透明。 5. **外光**：天光/水面/雪地的高-key 色彩；阴影也亮。 6. **日常瞬间**：散步、划船、洗衣、咖啡馆、窗外一瞥。 7. **裁切/偏心**：像摄影一样切掉边缘，主体不一定在中心。 ## 2. 历史来源 - 1860s 法国，莫奈、雷诺阿、毕沙罗、西斯莱、德加、莫里索等； - 反对学院派的棕色调、平滑完成度、历史/神话题材； - 受外光写生、日本浮世绘的平面/裁切、摄影的瞬间影响； - 1874 年首次独立展览，评论家借莫奈《印象·日出》讥称“印象派”。 ## 3. 代表作品（本库 8 张，CC0） | # | 作品 | 作者 | 年代 | 角色 | |---:|---|---|---|---| | 1 | The Red Kerchief | Claude Monet | c.1868–73 | **代表**（已观察） | | 2 | Romaine Lacaux | Pierre-Auguste Renoir | 1864 | 代表 | | 3 | Frieze of Dancers | Edgar Degas | c.1895 | 代表 | | 4 | Edge of the Woods Near L'Hermitage | Camille Pissarro | 1879 | 代表 | | 5 | Banks of the Oise at Dawn | Louis Hayet | 1888 | 相邻（新印象派） | | 6 | Adeline Ravoux | Vincent van Gogh | 1890 | 相邻（后印象派） | | 7 | The Call | Paul Gauguin | 1902 | 相邻（后印象派） | | 8 | The Pigeon Tower at Bellevue | Paul Cézanne | 1890 | 相邻（后印象派） | > 8 张里只有 4 张是代表；另外 4 张保留作“印象派 vs 后印象派”比较。 > 这是 R2-B 修复后的诚实口径。 ## 4. 核心视觉特征 1. 笔触断开、可见、方向随形体/光走。 2. 颜色并置而非完全调"
-   },
-   {
-    "id": "desc.poetic-urban",
-    "type": "风格深度卡",
-    "title": "诗意都市",
-    "title_en": "Poetic Urban",
-    "path": "50-knowledge-base/03-style-dossiers/desc-poetic-urban.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 诗意都市 · Poetic Urban > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 粉蓝黄昏/猫/城市/颗粒 ## 纯风格提示词 `poetic urban, pink-blue dusk, cat, skyline, soft grain` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.guochao-architecture",
-    "type": "风格深度卡",
-    "title": "国潮建筑",
-    "title_en": "Guochao Architecture",
-    "path": "50-knowledge-base/03-style-dossiers/desc-guochao-architecture.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 国潮建筑 · Guochao Architecture > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 粉紫/月/对称/楼阁 ## 纯风格提示词 `Chinese fantasy architecture, pink-violet, moon, symmetrical` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.realism",
-    "type": "风格深度卡",
-    "title": "现实主义",
-    "title_en": "Realism",
-    "path": "50-knowledge-base/03-style-dossiers/realism-dossier.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E3",
-    "status": "image-verified",
-    "grade": "B",
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.impressionism",
-      "note": "现实主义重社会观察/叙事清楚；印象派重瞬时色光/轮廓溶解"
-     },
-     {
-      "type": "SIMILAR_TO",
-      "target": "style.ashcan-school",
-      "note": "都画城市/劳动/日常；阿什坎更粗粝/新闻速写"
-     }
-    ],
-    "text": " # 现实主义 · Realism ## 识别签名 1. 可辨认的劳动/日常/社会场景，不是神话/历史伪装。 2. 身体/衣物/工具具体，材料有使用痕迹。 3. 色彩偏土色/低饱和，但不等于灰暗。 4. 构图常是“被看见的一刻”，人物不一定摆拍。 5. 叙事清楚：谁在做什么、和谁、在什么空间。 ## 内部变体 - 美国现实主义：Eakins 划船/拳击、Sloan 城市晾衣、Bellows 拳台（151904/92937/140161）。 - 室内/风俗：Mount 的谷仓拉琴（155783）。 - 社会肖像：Chase/Sargent 的服饰/身份（102578/160289）。 - 诗意风景：Inness 秋日（134072）。 - 暗色象征：Ryder 的死亡骑士（110180）。 ## 共性 vs 可变 **共性**：具体场景、土色/自然光、身体/材料、社会观察。 **可变**：城市/乡村、明亮/暗调、群像/单人、油画/水彩/版画。 **排除**：理想化裸体/神话、平滑学院完成度、纯装饰。 ## 提示词（去名字） `observational oil painting, ordinary labour or social scene, specific bodies and worn tools, earthy low-saturation palette, natural daylight, clear narrative, no idealisation, no mythological costume` ## 三组 **人物**：`a rower in a wooden boat, sweat and fabric, natural light, earthy palette` **场景**：`a city back alley with laundry, brick wall, daylight, observed detail` **道具**：`worn tools on a wooden table, paint and use marks, soft daylight` ## 限制 `idealised nude, mythological costume, academic brown varnish, glossy 3D, HDR` ## 状态 E3/B：8 张 R4 图 OBSERVED；未做跨主体/生成验证。 "
-   },
-   {
-    "id": "style.baroque",
-    "type": "风格深度卡",
-    "title": "巴洛克",
-    "title_en": "Baroque",
-    "path": "50-knowledge-base/03-style-dossiers/baroque-dossier.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E3",
-    "status": "image-verified",
-    "grade": "B",
-    "synonyms": [
-     "Baroque",
-     "巴洛克艺术",
-     "baroque painting",
-     "天主教改革视觉"
-    ],
-    "relations": [
-     {
-      "type": "SUBSTYLE_OF",
-      "target": null,
-      "note": "巴洛克是历史流派，不是某更大流派的子类"
-     },
-     {
-      "type": "SIMILAR_TO",
-      "target": "style.caravaggisti",
-      "note": "共享定向硬光、深暗部、宗教/市井题材；卡拉瓦乔主义更依赖单一光源与街头模特，巴洛克可以更亮、更装饰"
-     },
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.rococo",
-      "note": "巴洛克重重量、运动、宗教戏剧与公共性；洛可可重轻盈、粉彩、私人享乐与装饰曲线"
-     },
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.renaissance",
-      "note": "文艺复兴追求稳定、清晰、可测量的空间；巴洛克追求运动、开放构图、光暗冲突"
-     },
-     {
-      "type": "COMPATIBLE_WITH",
-      "target": "element.chiaroscuro",
-      "note": "巴洛克是明暗对照最典型的历史载体之一"
-     },
-     {
-      "type": "COMPATIBLE_WITH",
-      "target": "element.diagonal-composition",
-      "note": "对角线/螺旋是巴洛克把静态画面变‘事件’的主要手段"
-     }
-    ],
-    "text": " # 巴洛克 · Baroque > [!abstract] 识别签名 > 不看名字，先看五件事： > **一束从画外打来的硬光**、**大片被压死的暗部**、**身体在扭/布在飞**、 > **对角线或螺旋把画面推向前**、**材料（肉、丝绒、金属、大理石）被光摸得很具体**。 > 如果画面均匀明亮、所有角落都清楚，它大概率不是巴洛克。 ## 1. 识别签名 1. **定向光**：一个主导光源从画外斜上方/侧面进入，方向可判断；不是环境漫射。 2. **暗部是结构**：暗不是“没画”，而是把次要信息压掉，只留下事件核心。 3. **运动**：身体扭转、手臂伸出、布褶翻卷、云/烟/水在动；静物也像刚被放下。 4. **对角线**：从左上到右下、或从右下到左上的主势；很少用文艺复兴式稳定三角。 5. **材料感**：皮肤有油润的高光，丝绒吸光，金属有窄高光，石头有重量。 6. **观看者位置**：人物常向画外伸手/看一眼，画面像舞台，观者像被点名。 7. **尺度与戏剧**：宗教/神话事件被放大到接近真人；日常题材也有“事件感”。 ## 2. 历史来源 - 约 1600 年起于罗马，回应宗教改革后的天主教图像需求：图像要**感动人、震慑人**， 而不只是“正确地叙述”。 - 两条主线： - **卡拉瓦乔式**：单一硬光、深暗背景、街头模特演圣徒，强调真实与暴力； - **卡拉奇/学院式**：古典构图、理想化人体、清晰叙事，强调可读与宏大。 - 17 世纪扩散到佛兰德斯（鲁本斯、凡·戴克）、荷兰（伦勃朗、维米尔）、 西班牙（委拉斯开兹）、法国（普桑、拉图尔），并与宫廷绝对主义、反宗教改革、 艺术市场一起变形。 - 18 世纪被洛可可的轻盈趣味取代；19 世纪又作为“戏剧性/材料性”的资源被浪漫主义重取。 ## 3. 代表作品与来源 本卡首选 8 张，全部来自 Cleveland Museum of Art Open Access（CC0）： | # | 作品 | 作者 | 年代 | 类型 | 本卡用途 | |---:|---|---|---|---|---| | 1 | The Crucifixion of Saint Andrew | Caravaggio | 1606–7 | 油画 | 硬光/深暗/对角线/暴力 | | 2 | Saint Peter Repentant | Georges de La Tour | 1645 | 油画 | 单烛光/静物/内省 | | 3 | Diana and Her Nymphs Departing for the Hunt | Peter Paul Rubens | c. 1615 | 油画 | 肉体/红布/运动/神话 | | 4 | A Genoese Lady with Her Child | Anthony van"
-   },
-   {
-    "id": "desc.ink-line-watercolor",
-    "type": "风格深度卡",
-    "title": "墨线水彩",
-    "title_en": "Ink-Line Watercolour",
-    "path": "50-knowledge-base/03-style-dossiers/desc-ink-line-watercolor.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 墨线水彩 · Ink-Line Watercolour > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 墨线+透明水彩/土绿褐/怪趣 ## 纯风格提示词 `ink line + transparent watercolour, earthy green/brown, quirky fairy-tale figure` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.chinese-fantasy",
-    "type": "风格深度卡",
-    "title": "国风幻想",
-    "title_en": "Chinese Fantasy",
-    "path": "50-knowledge-base/03-style-dossiers/desc-chinese-fantasy.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 国风幻想 · Chinese Fantasy > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 红黑金/狐/繁复线 ## 纯风格提示词 `Chinese fantasy, white fox, red/black/gold, intricate line` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.clean-sci-fi",
-    "type": "风格深度卡",
-    "title": "清线科幻",
-    "title_en": "Clean-Line Sci-Fi",
-    "path": "50-knowledge-base/03-style-dossiers/desc-clean-sci-fi.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 清线科幻 · Clean-Line Sci-Fi > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 清线/平涂/银蓝/几何符号 ## 纯风格提示词 `clean line, flat pale colour, silver-blue suit, geometric planet/cross motifs` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.abstract-expressionism",
-    "type": "风格深度卡",
-    "title": "抽象表现主义",
-    "title_en": "Abstract Expressionism",
-    "path": "50-knowledge-base/03-style-dossiers/start-abstract-expressionism.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 抽象表现主义 · Abstract Expressionism > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 行动/滴洒/全场/非具象 ## 纯风格提示词 `abstract expressionism, all-over drips, gestural mark, non-representational` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
-   },
-   {
-    "id": "desc.internet-girl",
-    "type": "风格深度卡",
-    "title": "网络少女日常",
-    "title_en": "Internet Girl Life",
-    "path": "50-knowledge-base/03-style-dossiers/desc-internet-girl.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 网络少女日常 · Internet Girl Life > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 清线/淡色/电脑/猫 ## 纯风格提示词 `clean-line internet girl, laptop and cat, pale colour, everyday` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.yonkoma",
-    "type": "风格深度卡",
-    "title": "日式四格反转",
-    "title_en": "Yonkoma Twist",
-    "path": "50-knowledge-base/03-style-dossiers/desc-yonkoma.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 日式四格反转 · Yonkoma Twist > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 四格/表情变化/黑白/干净线 ## 纯风格提示词 `Japanese four-panel comic, expression shift, clean line, black-and-white` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.gouache-still",
-    "type": "风格深度卡",
-    "title": "厚涂水粉静物",
-    "title_en": "Gouache Still Life",
-    "path": "50-knowledge-base/03-style-dossiers/desc-gouache-still.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 厚涂水粉静物 · Gouache Still Life > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 粉/米/厚涂/茶杯 ## 纯风格提示词 `retro gouache still life, teacup, pink/cream, thick matte paint` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.nabis",
-    "type": "风格深度卡",
-    "title": "纳比派",
-    "title_en": "Les Nabis",
-    "path": "50-knowledge-base/03-style-dossiers/start-nabis.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 纳比派 · Les Nabis > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 平涂/室内/装饰/柔和 ## 纯风格提示词 `les nabis, flat decorative colour, intimate interior, synthetist simplification` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
-   },
-   {
-    "id": "style.tonalism",
-    "type": "风格深度卡",
-    "title": "色调主义",
-    "title_en": "Tonalism",
-    "path": "50-knowledge-base/03-style-dossiers/tonalism-dossier.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "SIMILAR_TO",
-      "target": "style.luminism",
-      "note": "都重空气/光；色调主义更暮色/低对比，发光主义更清晰/高光"
-     }
-    ],
-    "text": " # 色调主义 · Tonalism > **0 张本库代表图；E1/D。** ## 识别签名 - 统一低饱和色调（褐/灰/绿/紫）。 - 暮色/雾/空气，轮廓柔。 - 低对比、弱叙事、静。 - 常是风景/海岸/树林。 ## 提示词 `tonalist landscape, unified muted brown/grey/green palette, twilight mist, soft dissolved contours, low contrast, quiet atmosphere` ## 状态 E1/D：0 图；需补 3–6 张 Inness/Whistler 等开放图。 "
-   },
-   {
-    "id": "style.art-nouveau",
-    "type": "风格深度卡",
-    "title": "新艺术运动",
-    "title_en": "Art Nouveau",
-    "path": "50-knowledge-base/03-style-dossiers/art-nouveau-dossier.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E3",
-    "status": "image-verified",
-    "grade": "B",
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.arts-and-crafts",
-      "note": "工艺美术更中世纪/手工艺/结构；新艺术更曲线/植物/平面装饰"
-     }
-    ],
-    "text": " # 新艺术运动 · Art Nouveau ## 识别签名 1. 连续、鞭状/植物曲线（whiplash）。 2. 平涂装饰色 + 清晰轮廓；不追求油画体积。 3. 植物/花卉/女性身体母题，常与结构融合。 4. 整体艺术：海报/家具/建筑/字体同一语言。 5. 留白/边框/装饰带参与构图。 ## 内部变体 - 海报/版画：Prouvé 装饰研究、Charpentier 阅读女子（74625/155939）。 - 象征/风景：Guilloux 蓝色洪水（162557）。 - 跨文化/公司画派：162495 是相邻，不是核心。 - 新印象派：129371 是相邻，不是新艺术。 ## 提示词 `art nouveau print, continuous whiplash curves, flat decorative colour, clear contour, botanical ornament, female figure integrated with ornament, poster composition, no oil volume` ## 限制 `oil impasto, photoreal 3D, generic floral wallpaper, heavy shadow, HDR` ## 状态 E3/B：5 张 OBSERVED；未做跨主体/生成验证。 "
-   },
-   {
-    "id": "desc.fashion-sketch",
-    "type": "风格深度卡",
-    "title": "时尚速写",
-    "title_en": "Fashion Sketch",
-    "path": "50-knowledge-base/03-style-dossiers/desc-fashion-sketch.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 时尚速写 · Fashion Sketch > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 全身/服装细节/轻淡彩/日常 ## 纯风格提示词 `fashion sketch, full body, garment detail, light wash, everyday` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.showa-cafe",
-    "type": "风格深度卡",
-    "title": "昭和咖啡馆",
-    "title_en": "Showa Cafe",
-    "path": "50-knowledge-base/03-style-dossiers/desc-showa-cafe.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 昭和咖啡馆 · Showa Cafe > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 暖褐/钢笔淡彩/台灯/木桌 ## 纯风格提示词 `Showa cafe, pen and wash, brown/orange, lamp and wood table` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.art-brut",
-    "type": "风格深度卡",
-    "title": "原生艺术",
-    "title_en": "Art Brut",
-    "path": "50-knowledge-base/03-style-dossiers/start-art-brut.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 原生艺术 · Art Brut > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 自学/重复/无透视/强迫 ## 纯风格提示词 `art brut, obsessive repetition, untrained perspective, dense mark-making` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
-   },
-   {
-    "id": "style.metaphysical-art",
-    "type": "风格深度卡",
-    "title": "形而上绘画",
-    "title_en": "Metaphysical Painting",
-    "path": "50-knowledge-base/03-style-dossiers/metaphysical-art-dossier.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.surrealism",
-      "note": "形而上更静/空/建筑；超现实主义更梦/欲望/变形"
-     }
-    ],
-    "text": " # 形而上绘画 · Metaphysical Painting > [!warning] 本卡 0 张本库参考图 > E1/D：不得标 A/B 或 S3。 ## 1. 识别签名 1. 空广场/拱廊/墙/塔；建筑占主导。 2. 长影/黄昏光；光源低、方向长。 3. 人体模型/雕像/无脸人。 4. 物体并置不合逻辑，但画得精确。 5. 透视存在但“错/空”，没有人的活动。 6. 寂静/等待/不安，不解释。 ## 2. 与超现实主义 | 维度 | 形而上 | 超现实主义 | |---|---|---| | 空间 | 空建筑/广场 | 梦/变形/非连续 | | 物体 | 静止/完整/错位 | 变形/悬浮/碎片 | | 光 | 黄昏长影 | 可舞台/无源 | | 情绪 | 寂静/等待 | 欲望/怪诞 | ## 3. 提示词（去名字） `empty Italian piazza with arcades, long evening shadows, mannequin or statue, precise but illogical object juxtaposition, silent, no people, no explanation` ## 4. 限制词 `crowded scene, action, bright noon, generic fantasy, photoreal 3D, HDR, anime` ## 5. 状态 E1/D；0 图、0 观察、0 Prompt 验证。 "
-   },
-   {
-    "id": "desc.naive-adult",
-    "type": "风格深度卡",
-    "title": "拙趣成人手绘",
-    "title_en": "Naive Adult Doodle",
-    "path": "50-knowledge-base/03-style-dossiers/desc-naive-adult.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 拙趣成人手绘 · Naive Adult Doodle > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 粗线/大头/啤酒/白底 ## 纯风格提示词 `naive adult doodle, big head, beer, dog, thick line, flat colour` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.transparent-wash",
-    "type": "风格深度卡",
-    "title": "透明淡彩",
-    "title_en": "Transparent Wash",
-    "path": "50-knowledge-base/03-style-dossiers/desc-transparent-wash.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 透明淡彩 · Transparent Wash > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 纸白/透明叠色/柔边/低饱和 ## 纯风格提示词 `transparent watercolour, paper white, soft edge, pale blue/grey, low saturation` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.eastern-wild-ink",
-    "type": "风格深度卡",
-    "title": "东方妖异墨线",
-    "title_en": "Wild Eastern Ink",
-    "path": "50-knowledge-base/03-style-dossiers/desc-eastern-wild-ink.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 东方妖异墨线 · Wild Eastern Ink > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 狂放墨线/狼/长发/留白 ## 纯风格提示词 `wild eastern ink line, wolf and long-haired figure, black-and-white` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.shanghai-poster",
-    "type": "风格深度卡",
-    "title": "上海月份牌",
-    "title_en": "Shanghai Calendar Poster",
-    "path": "50-knowledge-base/03-style-dossiers/desc-shanghai-poster.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 上海月份牌 · Shanghai Calendar Poster > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 旗袍/老上海/暖色/柔光 ## 纯风格提示词 `Shanghai calendar poster, qipao woman, old city, warm retro colour, soft light` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.healing-life",
-    "type": "风格深度卡",
-    "title": "治愈生活",
-    "title_en": "Healing Life",
-    "path": "50-knowledge-base/03-style-dossiers/desc-healing-life.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 治愈生活 · Healing Life > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 淡彩/猫/书/柔光 ## 纯风格提示词 `healing lifestyle, soft wash, cat and books, warm light` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.ballpoint-note",
-    "type": "风格深度卡",
-    "title": "圆珠笔便签",
-    "title_en": "Ballpoint Note",
-    "path": "50-knowledge-base/03-style-dossiers/desc-ballpoint-note.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 圆珠笔便签 · Ballpoint Note > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 蓝圆珠笔/便签/涂鸦 ## 纯风格提示词 `blue ballpoint sticky-note doodle, child and dog, casual line` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.dark-fantasy",
-    "type": "风格深度卡",
-    "title": "暗黑幻想",
-    "title_en": "Dark Fantasy",
-    "path": "50-knowledge-base/03-style-dossiers/desc-dark-fantasy.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 暗黑幻想 · Dark Fantasy > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 繁复线/黑羽/骷髅/黑白灰 ## 纯风格提示词 `ornate dark fantasy, black feathers/skull, intricate line, grey-black` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.ashcan-school",
-    "type": "风格深度卡",
-    "title": "阿什坎学派",
-    "title_en": "Ashcan School",
-    "path": "50-knowledge-base/03-style-dossiers/start-ashcan-school.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 阿什坎学派 · Ashcan School > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 城市/粗笔/暗调/纪实 ## 纯风格提示词 `ashcan school, gritty city, rapid sketchy brushwork, muddy palette` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
-   },
-   {
-    "id": "desc.pencil-diary",
-    "type": "风格深度卡",
-    "title": "彩铅日记",
-    "title_en": "Coloured-Pencil Diary",
-    "path": "50-knowledge-base/03-style-dossiers/desc-pencil-diary.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 彩铅日记 · Coloured-Pencil Diary > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 彩铅/纸纹/暖色/生活 ## 纯风格提示词 `coloured-pencil diary, paper grain, warm colour, girl and dog` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.surrealism",
-    "type": "风格深度卡",
-    "title": "超现实主义",
-    "title_en": "Surrealism",
-    "path": "50-knowledge-base/03-style-dossiers/surrealism-dossier.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.metaphysical-art",
-      "note": "形而上绘画更静/空/建筑；超现实主义更梦/欲望/变形/并置"
-     },
-     {
-      "type": "COMPATIBLE_WITH",
-      "target": "medium.collage",
-      "note": "拼贴/摄影蒙太奇是超现实主义核心方法"
-     }
-    ],
-    "text": " # 超现实主义 · Surrealism > [!warning] 本卡 0 张本库参考图 > E1/D：有定义/方法，没有本库逐图证据。不得标 A/B 或 S3。 ## 1. 识别签名 1. 精确/写实的局部 + 不可能的总体逻辑。 2. 物体并置/尺度突变/悬浮/变形。 3. 梦的空间：没有出口、透视错、光源不对。 4. 身体碎片/面具/镜像/替身。 5. 偶然技法：拓印、移印、拼贴、自动书写。 6. 情欲/恐惧/无意识，但不解释。 ## 2. 与形而上绘画 | 维度 | 超现实主义 | 形而上绘画 | |---|---|---| | 空间 | 梦/变形/不可能并置 | 空广场/拱廊/长影 | | 情绪 | 欲望/怪诞/无意识 | 寂静/不安/等待 | | 物体 | 变形/悬浮/碎片 | 静止/不合逻辑但完整 | | 光 | 可戏剧/可平 | 黄昏长影 | ## 3. 视觉模块 - 色彩：写实局部色 + 不合理整体；可冷灰/土色。 - 光：精确但无源；长影/舞台光。 - 形：写实解剖 + 变形/悬浮/拼接。 - 空间：非连续/错透视/无出口。 - 材质：油画/摄影/拼贴/物体。 ## 4. 提示词（去名字） `precise realistic rendering of an impossible scene, uncanny object juxtaposition, scale shift, levitation, dream logic with consistent internal rule, sourceless light, no explanation, no generic fantasy` ## 5. 限制词 `generic fantasy, random chaos, glowing magic, photoreal 3D, HDR, anime, no internal logic` ## 6. 状态 E1/D；0 图、0 观察、0 Prompt 验证。下一批从开放/授权超现实主义作品取 6–12 张。 "
-   },
-   {
-    "id": "style.post-impressionism",
-    "type": "风格深度卡",
-    "title": "后印象派",
-    "title_en": "Post-Impressionism",
-    "path": "50-knowledge-base/03-style-dossiers/post-impressionism-dossier.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E2",
-    "status": "image-verified",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.impressionism",
-      "note": "印象派让形体溶解在光里；后印象派用结构/象征/主观色重建形体"
-     }
-    ],
-    "text": " # 后印象派 · Post-Impressionism ## 识别签名 1. 轮廓/形体被重新强化，不再完全溶解。 2. 主观色/任意色，不追求光学真实。 3. 方向性笔触/色块构造画面。 4. 平面化/多视角/象征空间。 ## 证据与变体 - Van Gogh 135299：蓝绿脸/黄发/粗笔触/互补色。 - Gauguin 123168：红地/粉树/平面装饰/象征。 - Cezanne 115405：几何色块/方向笔触/不闭合轮廓。 - Hayet 320778：点彩相邻（新印象派）。 ## 提示词 `post-impressionist oil, strong contour rebuilt, arbitrary/subjective colour, directional brushwork, flattened planes, symbolic space, not optical realism` ## 限制 `optical colour mixture only, dissolved contour, black shadows, photoreal 3D` ## 状态 E2/C：4 张相邻/代表图 OBSERVED；未做独立综合卡（本卡是初步）。 "
-   },
-   {
-    "id": "style.vienna-secession",
-    "type": "风格深度卡",
-    "title": "维也纳分离派",
-    "title_en": "Vienna Secession",
-    "path": "50-knowledge-base/03-style-dossiers/start-vienna-secession.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 维也纳分离派 · Vienna Secession > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 几何装饰/金/整体艺术 ## 纯风格提示词 `vienna secession, geometric gold ornament, flat decorative figure` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
-   },
-   {
-    "id": "desc.dense-eastern",
-    "type": "风格深度卡",
-    "title": "高密度东方奇幻",
-    "title_en": "Dense Eastern Fantasy",
-    "path": "50-knowledge-base/03-style-dossiers/desc-dense-eastern.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 高密度东方奇幻 · Dense Eastern Fantasy > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 高密度/红绿金/装饰/群像 ## 纯风格提示词 `dense eastern fantasy, crowded ornament, red/green/gold, intricate composition` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.clear-youth",
-    "type": "风格深度卡",
-    "title": "清透青春",
-    "title_en": "Clear Youth",
-    "path": "50-knowledge-base/03-style-dossiers/desc-clear-youth.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 清透青春 · Clear Youth > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 蓝白/白鸽/柔光/清透 ## 纯风格提示词 `clear youth, blue-white, white dove, soft light` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.meme-comic",
-    "type": "风格深度卡",
-    "title": "互联网梗漫画",
-    "title_en": "Meme Comic",
-    "path": "50-knowledge-base/03-style-dossiers/desc-meme-comic.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 互联网梗漫画 · Meme Comic > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 粗线/速度线/夸张表情/黑白 ## 纯风格提示词 `meme comic, thick line, speed lines, exaggerated face, black-and-white` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.film-noir",
-    "type": "风格深度卡",
-    "title": "黑色电影",
-    "title_en": "Film Noir",
-    "path": "50-knowledge-base/03-style-dossiers/film-noir-dossier.md",
-    "style_type": "cinematic_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [
-     "film noir",
-     "黑色电影",
-     "noir"
-    ],
-    "relations": [
-     {
-      "type": "COMPATIBLE_WITH",
-      "target": "element.low-key",
-      "note": "低调照明是核心"
-     }
-    ],
-    "text": " # 黑色电影 · Film Noir > [!warning] 本卡尚未建立本库参考图集 > 电影剧照版权复杂；本卡目前 E1/D，只有可靠文本/电影研究，不得标 A/B 或 S3。 > 下一步只用公共领域/明确授权剧照，或建立外链索引而不下载。 ## 1. 识别签名 1. 黑白、低调、硬光；暗部大面积。 2. 百叶窗/栏杆/窗框投影切过人物/墙。 3. 城市夜景、雨、霓虹（后期彩色 noir）、烟雾。 4. 低角度/荷兰角/深焦；人物被框在门/窗/镜中。 5. 道德暧昧、宿命、旁白、蛇蝎美人/侦探。 6. 服装：风衣、软呢帽、香烟、枪。 7. 空间：办公室/公寓/酒吧/码头/车站；夜与雨。 ## 2. 光影参数 - 主光：硬、侧/顶，画外；大面积负补光。 - 暗部：60–90%，但保留轮廓/眼神光。 - 图案光：百叶窗/栅栏/树影投在人物/墙。 - 高光：烟/玻璃/湿路面/金属；小面积。 - 镜头：35–50mm，深焦；低角度。 ## 3. 色彩（黑白/彩色） - 黑白：银灰层次，黑不死、白不过曝。 - 彩色 neo-noir：青蓝/品红/钠黄，湿面反射；仍保留硬光/暗部。 ## 4. 适合 / 不适合 **适合**：犯罪、悬疑、背叛、宿命、城市孤独、调查、蛇蝎美人。 **不适合**：儿童、明亮喜剧、田园、纯抽象、需要全信息可读的广告。 ## 5. 综合提示词（去名字） **中文** ```text 黑白犯罪电影画面：低调硬光，暗部占 70%，百叶窗影切过人物与墙； 低角度/荷兰角，深焦，人物被门框/窗框/镜子框住；风衣/软呢帽/烟雾/湿路面； 高光只在烟、玻璃、金属上；银灰层次，黑不死白不过曝；城市夜景、雨、宿命感。 ``` **English** ```text black-and-white crime film still, low-key hard lighting, 70% shadow, venetian-blind shadows cutting across face and wall, low angle/dutch tilt, deep focus, figure framed by door/window/mirror, trench coat/fedora/smoke/wet street, highlights only on smoke, glass and metal, silver-grey tonality, night city, rain, fatalistic ``` ## 6. 限制词 ```text flat even lighting, high-key, pastel, sunny, clean digital, no shadow, HDR, full-colour neon everywhere, a"
-   },
-   {
-    "id": "style.romanticism",
-    "type": "风格深度卡",
-    "title": "浪漫主义",
-    "title_en": "Romanticism",
-    "path": "50-knowledge-base/03-style-dossiers/romanticism-dossier.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.neoclassicism",
-      "note": "新古典重秩序/清晰；浪漫重情绪/风暴/个体"
-     }
-    ],
-    "text": " # 浪漫主义 · Romanticism > **只有 2 张本地参考，低于 3 张门槛；D 级，不冒充完成。** ## 初步特征 - 戏剧光/风暴/废墟/夜景；尺度差（人小自然大）。 - 历史/英雄/誓言/死亡；情绪高于秩序。 - 笔触较自由，色温偏暖/暗。 ## 证据 - 161708《七首领誓言》：烟雾/废墟/举剑/戏剧光。 - 150851 少女肖像：柔和/暗背景，是**相邻**，不是核心浪漫主义。 ## 提示词 `romantic history painting, storm/ruins, dramatic light, small figures against vast nature, oath/death/heroic gesture, loose brushwork` ## 状态 E1/D：2 张（1 核心 +1 相邻）；需要补 3–6 张风暴/废墟/崇高风景。 "
-   },
-   {
-    "id": "desc.grainy-colour-block",
-    "type": "风格深度卡",
-    "title": "颗粒色块",
-    "title_en": "Grainy Colour Block",
-    "path": "50-knowledge-base/03-style-dossiers/desc-grainy-colour-block.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 颗粒色块 · Grainy Colour Block > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 橙/蓝黑/颗粒/逆光剪影 ## 纯风格提示词 `grainy colour blocks, orange/blue-black, backlit silhouette, dusk city` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.fauvism",
-    "type": "风格深度卡",
-    "title": "野兽派",
-    "title_en": "Fauvism",
-    "path": "50-knowledge-base/03-style-dossiers/start-fauvism.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 野兽派 · Fauvism > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 高饱和任意色/粗笔/平面 ## 纯风格提示词 `fauvism, arbitrary saturated colour, flat areas, bold brushwork` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
-   },
-   {
-    "id": "desc.anxious-line",
-    "type": "风格深度卡",
-    "title": "焦虑线描",
-    "title_en": "Anxious Line",
-    "path": "50-knowledge-base/03-style-dossiers/desc-anxious-line.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 焦虑线描 · Anxious Line > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 细抖线/密集短线/大眼/文字道具 ## 纯风格提示词 `jittery dense ink line, wide eyes, hand-lettered prop, white ground, nervous rhythm` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.magic-realism",
-    "type": "风格深度卡",
-    "title": "魔幻现实主义",
-    "title_en": "Magic Realism",
-    "path": "50-knowledge-base/03-style-dossiers/start-magic-realism.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 魔幻现实主义 · Magic Realism > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 清晰/静止/日常中的异常 ## 纯风格提示词 `magic realism, hyper-clear uncanny ordinary, frozen stillness` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
-   },
-   {
-    "id": "style.color-field",
-    "type": "风格深度卡",
-    "title": "色域绘画",
-    "title_en": "Color Field",
-    "path": "50-knowledge-base/03-style-dossiers/start-color-field.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 色域绘画 · Color Field > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 大色域/软边/无叙事 ## 纯风格提示词 `color field, vast soft-edged colour field, stained canvas` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
-   },
-   {
-    "id": "style.rococo",
-    "type": "风格深度卡",
-    "title": "洛可可",
-    "title_en": "Rococo",
-    "path": "50-knowledge-base/03-style-dossiers/start-rococo.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 洛可可 · Rococo > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 粉彩/曲线/轻/装饰 ## 纯风格提示词 `rococo, pastel palette, rocaille curve, light feathery brushwork` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
-   },
-   {
-    "id": "desc.botanical-pen",
-    "type": "风格深度卡",
-    "title": "精密植物线描",
-    "title_en": "Botanical Pen Line",
-    "path": "50-knowledge-base/03-style-dossiers/desc-botanical-pen.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 精密植物线描 · Botanical Pen Line > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 极细钢笔/植物/身体融合/黑白 ## 纯风格提示词 `intricate botanical pen line, body merging with leaves/birds, black-and-white` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.fashion-woman",
-    "type": "风格深度卡",
-    "title": "时尚女性",
-    "title_en": "Fashion Woman",
-    "path": "50-knowledge-base/03-style-dossiers/desc-fashion-woman.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 时尚女性 · Fashion Woman > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 黑白红/墨镜/花/留白 ## 纯风格提示词 `fashion woman, sunglasses, flowers, black/white/red, white ground` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.medieval-ink",
-    "type": "风格深度卡",
-    "title": "中世纪暗黑墨线",
-    "title_en": "Medieval Dark Ink",
-    "path": "50-knowledge-base/03-style-dossiers/desc-medieval-ink.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 中世纪暗黑墨线 · Medieval Dark Ink > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 黑线/赭褐/角盔/废墟 ## 纯风格提示词 `medieval dark ink, horned figure, ruins, ochre/brown, heavy line` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "desc.children-watercolor",
-    "type": "风格深度卡",
-    "title": "童趣水彩",
-    "title_en": "Childrens Watercolour",
-    "path": "50-knowledge-base/03-style-dossiers/desc-children-watercolor.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 童趣水彩 · Childrens Watercolour > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - 黄绿/透明水彩/动物/童趣 ## 纯风格提示词 `childrens watercolour, yellow-green, rabbit, transparent wash` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.luminism",
-    "type": "风格深度卡",
-    "title": "发光主义",
-    "title_en": "Luminism",
-    "path": "50-knowledge-base/03-style-dossiers/start-luminism.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 发光主义 · Luminism > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 静水/清晰光/低笔触 ## 纯风格提示词 `luminism, still water, clear light, invisible brushwork` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
-   },
-   {
-    "id": "desc.nouveau-poster",
-    "type": "风格深度卡",
-    "title": "新艺术海报",
-    "title_en": "Art Nouveau Poster",
-    "path": "50-knowledge-base/03-style-dossiers/desc-nouveau-poster.md",
-    "style_type": "descriptive_style",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 新艺术海报 · Art Nouveau Poster > 单样本研究；不能声称已确定整个风格的普遍规律。 ## 视觉特征 - whiplash 曲线/黑红米白/平面海报 ## 纯风格提示词 `art nouveau poster, whiplash curve, flat black/red/cream, decorative frame` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 关联 - [[旧手绘50]] "
-   },
-   {
-    "id": "style.ukiyo-e",
-    "type": "风格深度卡",
-    "title": "浮世绘",
-    "title_en": "Ukiyo-e",
-    "path": "50-knowledge-base/03-style-dossiers/ukiyo-e-dossier.md",
-    "style_type": "regional_tradition",
-    "style_id": null,
-    "evidence": "E2",
-    "status": "researched",
-    "grade": "C",
-    "synonyms": [
-     "ukiyo-e",
-     "浮世绘",
-     "江户木版画",
-     "Japanese woodblock print"
-    ],
-    "relations": [
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.shin-hanga",
-      "note": "浮世绘是江户/明治前期木版，强调平面与线；新版画是 20 世纪，吸收西方光影/ atmospheric perspective"
-     },
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.japonism",
-      "note": "日本主义是欧洲对浮世绘的回应/借用，不是浮世绘本身"
-     },
-     {
-      "type": "COMPATIBLE_WITH",
-      "target": "element.flat-plane",
-      "note": "平涂色块与清晰墨线是核心"
-     }
-    ],
-    "text": " # 浮世绘 · Ukiyo-e > [!abstract] 识别签名 > 不看名字，先看：**均匀细墨线 + 平涂色块 + 无投影 + 平面化空间 + 纸/木版纹理**。 > 如果画面有明显油画体积、真实皮肤高光、统一透视，它就不是浮世绘。 > 如果它是 20 世纪日本版画、带西方光影，它更可能是新版画/创作版画。 ## 1. 识别签名 1. **墨线**：均匀、细、连续的轮廓线；线条由版刻，不是手绘抖动。 2. **平涂**：色块均匀，少渐变；局部有 bokashi（刷版晕染）。 3. **无投影/少明暗**：人物/物体没有油画式体积阴影。 4. **平面空间**：靠位置、遮挡、大小推远；不用线性透视。 5. **图案**：和服/建筑/波浪/云有装饰性重复。 6. **裁切/竖幅**：常见竖幅、偏心、前景遮挡。 7. **题材**：美人、役者、风景、武士、鬼怪、市井。 8. **纸/版痕**：纸纹、压印、套色对位痕迹。 ## 2. 历史来源 - 江户（1603–1868）城市文化、印刷业、歌舞伎、游廓； - 早期墨摺/丹绘/红绘 → 锦绘（多色套印，1765 前后）； - 代表：春信（美人）、写乐（役者）、北斋/广重（风景）、国芳（武士/鬼怪）； - 19 世纪影响欧洲日本主义（Manet、Degas、Van Gogh、Cassatt、Toulouse-Lautrec）。 ## 3. 代表作品（本库 8 张，CC0） | # | 作品 | 作者 | 年代 | 角色 | |---:|---|---|---|---| | 1 | Young Woman Looking at a Pot of Pinks | Suzuki Harunobu | c.1767 | **代表**（已观察） | | 2 | Three Courtesans with a Client | Okumura Masanobu | early 1700s | 代表 | | 3 | The Strange Occurrence of Ukiyo Matahei | Utagawa Kuniyoshi | 1853 | 代表 | | 4 | Fisherman | Yamamoto Kanae | 1906 | 相邻（新版画/创作版画） | | 5 | In the Omnibus | Mary Cassatt | 1890–91 | 跨文化（Japonisme） | | 6 | The Jockey | Toulouse-Lautrec | 1899 | 跨文化（Japonisme） | | 7 | Dragon and Orchard | Arthur Wesley Dow | c.1908 | 跨文化（美国日本主义） | | 8 | An Alphabet: B is for Begg"
-   },
-   {
-    "id": "style.symbolism",
-    "type": "风格深度卡",
-    "title": "象征主义",
-    "title_en": "Symbolism",
-    "path": "50-knowledge-base/03-style-dossiers/start-symbolism.md",
-    "style_type": "historical_movement",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [],
-    "relations": [],
-    "text": " # 象征主义 · Symbolism > 第二批启动卡。没有完成 v2 代表图观察，不冒充完成。 ## 初步特征 - 梦/神话/装饰/平涂 ## 纯风格提示词 `symbolism, dream allegory, flat ornamental space, gold accents` ## 限制 `photoreal 3D, generic fantasy, HDR, artist name, style label only` ## 状态 E1/D：定义完成，视觉证据待补。 "
    }
   ],
   "prompts": [
