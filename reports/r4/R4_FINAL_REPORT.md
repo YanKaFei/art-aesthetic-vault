@@ -123,3 +123,11 @@ type: 交付报告
 
 > 本轮没有把 105 张“下载”说成 105 张“研究”，
 > 也没有把 6 张超现实代表图说成“七种缺口全部解决”。
+
+---
+
+## R5-00 更正
+
+R4 的“105 张”包含 14 张 contact sheet；实际新增作品图 **91 张**，
+Reference 卡 **91 张**（补登 4 张 artnouveau2）。全库 Reference **140**，
+OBSERVED **67**，pending **73**。以 `reports/r5/R5_00_CONSISTENCY.md` 为准。

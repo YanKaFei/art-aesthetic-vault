@@ -3,14 +3,14 @@
   "elements": 60,
   "comparisons": 20,
   "methods": 10,
-  "references": 136,
+  "references": 140,
   "mediums": 5,
   "techniques": 4,
   "composites": 4,
   "narratives": 35,
   "styles": 7,
   "prompts": 71,
-  "analyses": 136
+  "analyses": 140
  },
  "items": {
   "elements": [
@@ -1781,6 +1781,48 @@
   ],
   "references": [
    {
+    "id": "ref.r4.artnouveau2.74625",
+    "type": "参考图",
+    "title": "Study for a Decoration for the Salle des Fêtes of the Town Hall of Paris's 11th arrondissement",
+    "title_en": null,
+    "path": "50-knowledge-base/11-references/art-nouveau/r4-artnouveau2-74625.md",
+    "style_type": null,
+    "style_id": "style.art-nouveau",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.art-nouveau",
+      "note": "R4 new reference"
+     }
+    ],
+    "text": " # Study for a Decoration for the Salle des Fêtes of the Town Hall of Paris's 11th arrondissement ![[99-attachments/references-r4/artnouveau2/74625.jpg]] - 来源：https://clevelandart.org/art/2015.453 - 分析：[[analysis.r4.artnouveau2.74625]] "
+   },
+   {
+    "id": "ref.r4.artnouveau2.155939",
+    "type": "参考图",
+    "title": "Young Woman Reading",
+    "title_en": null,
+    "path": "50-knowledge-base/11-references/art-nouveau/r4-artnouveau2-155939.md",
+    "style_type": null,
+    "style_id": "style.art-nouveau",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.art-nouveau",
+      "note": "R4 new reference"
+     }
+    ],
+    "text": " # Young Woman Reading ![[99-attachments/references-r4/artnouveau2/155939.jpg]] - 来源：https://clevelandart.org/art/1991.228 - 分析：[[analysis.r4.artnouveau2.155939]] "
+   },
+   {
     "id": "ref.art-nouveau.155939",
     "type": "参考图",
     "title": "Young Woman Reading",
@@ -1821,6 +1863,27 @@
      }
     ],
     "text": " # Study for a Decoration for the Salle des Fêtes of the Town Hall of Paris's 11th arrondissement ![[99-attachments/references-v2/art-nouveau/74625.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Victor Emile Prouvé (French, 1858–1943) | | 年代 | 1897 | | 类型/技法 | Drawing · watercolor with black chalk framing lines on beige wove paper | | 尺寸 | 900 × 630 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2015.453 | | 原图 | https://openaccess-cdn.clevelandart.org/2015.453/2015.453_web.jpg | | SHA-256 | `65b9a642de785628…` | ## 为什么收进「新艺术运动」 - 入选依据：馆藏元数据中的 `q=art-nouveau` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.art-nouveau.74625`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.art-nouveau` - 图像分析：[[analysis.art-nouveau.74625]] "
+   },
+   {
+    "id": "ref.r4.artnouveau2.162557",
+    "type": "参考图",
+    "title": "The Deluge",
+    "title_en": null,
+    "path": "50-knowledge-base/11-references/art-nouveau/r4-artnouveau2-162557.md",
+    "style_type": null,
+    "style_id": "style.art-nouveau",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.art-nouveau",
+      "note": "R4 new reference"
+     }
+    ],
+    "text": " # The Deluge ![[99-attachments/references-r4/artnouveau2/162557.jpg]] - 来源：https://clevelandart.org/art/2003.19 - 分析：[[analysis.r4.artnouveau2.162557]] "
    },
    {
     "id": "ref.art-nouveau.129371",
@@ -1884,6 +1947,27 @@
      }
     ],
     "text": " # The Deluge ![[99-attachments/references-v2/art-nouveau/162557.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Charles Guilloux (French, 1866–1946) | | 年代 | 1893 | | 类型/技法 | Print · color lithograph | | 尺寸 | 1243 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2003.19 | | 原图 | https://openaccess-cdn.clevelandart.org/2003.19/2003.19_web.jpg | | SHA-256 | `9a79ac8cc940d0a4…` | ## 为什么收进「新艺术运动」 - 入选依据：馆藏元数据中的 `q=art-nouveau` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.art-nouveau.162557`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.art-nouveau` - 图像分析：[[analysis.art-nouveau.162557]] "
+   },
+   {
+    "id": "ref.r4.artnouveau2.129371",
+    "type": "参考图",
+    "title": "The Promenade (Landscape with Cypresses)",
+    "title_en": null,
+    "path": "50-knowledge-base/11-references/art-nouveau/r4-artnouveau2-129371.md",
+    "style_type": null,
+    "style_id": "style.art-nouveau",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.art-nouveau",
+      "note": "R4 new reference"
+     }
+    ],
+    "text": " # The Promenade (Landscape with Cypresses) ![[99-attachments/references-r4/artnouveau2/129371.jpg]] - 来源：https://clevelandart.org/art/1952.209 - 分析：[[analysis.r4.artnouveau2.129371]] "
    },
    {
     "id": "ref.ukiyo-e.168953",
@@ -7009,6 +7093,36 @@
   ],
   "analyses": [
    {
+    "id": "analysis.r4.artnouveau2.74625",
+    "type": "图像分析",
+    "title": "analysis.r4.artnouveau2.74625",
+    "title_en": null,
+    "path": "50-knowledge-base/12-image-analysis/art-nouveau/r4-artnouveau2-74625.md",
+    "style_type": null,
+    "style_id": "style.art-nouveau",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Study for a Decoration for the Salle des Fêtes of the Town Hall of Paris's 11th arrondissement · 测量 ![[99-attachments/references-r4/artnouveau2/74625.jpg]] 只有测量，尚未 OBSERVED。 ## 关联 - [[ref.r4.artnouveau2.74625]] "
+   },
+   {
+    "id": "analysis.r4.artnouveau2.155939",
+    "type": "图像分析",
+    "title": "analysis.r4.artnouveau2.155939",
+    "title_en": null,
+    "path": "50-knowledge-base/12-image-analysis/art-nouveau/r4-artnouveau2-155939.md",
+    "style_type": null,
+    "style_id": "style.art-nouveau",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Young Woman Reading · 测量 ![[99-attachments/references-r4/artnouveau2/155939.jpg]] 只有测量，尚未 OBSERVED。 ## 关联 - [[ref.r4.artnouveau2.155939]] "
+   },
+   {
     "id": "analysis.art-nouveau.155939",
     "type": "图像分析",
     "title": "analysis.art-nouveau.155939",
@@ -7037,6 +7151,21 @@
     "synonyms": [],
     "relations": [],
     "text": " # Study for a Decoration for the Salle des Fêtes · 逐图观察 ![[99-attachments/references-v2/art-nouveau/74625.jpg]] > Victor Emile Prouvé, 1897. OBSERVED 为直接看到的事实；INFERRED/INTERPRETED 明确标注。 ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 900 × 630 px（1.429:1） | | 平均明度 | 187.2 / 255 | | RMS 对比度 | 21.0 | | 平均饱和度 | 0.367 | | 暗部面积（<64） | 0.0% | | 中间调（64–192） | 44.8% | | 高光（≥192） | 55.2% | | 主色（量化） | `#E3C19B` 28.6% `#E1BF96` 22.4% `#BD9B5E` 17.7% `#D8B78E` 15.9% `#DEBA87` 11.0% `#E7CCAC` 4.3% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED - 三位穿长裙的女性在画面中横向展开，衣裙/身体形成连续曲线；背景米色留白。 - 空间：平面/装饰性，人物像浮雕带；没有纵深。 - 色彩：米色底、黄/橙/褐线、少量肤色；低对比。 - 线条：流畅、连续、粗细变化的曲线；衣褶/头发是主要线条。 - 材质：纸本素描/淡彩；线稿为主。 - 光影：几乎平光；靠线/淡色。 - **不确定**：具体场合/是否完成稿。 ## INFERRED Art Nouveau 装饰研究；whiplash 曲线；人物是装饰单元，不是肖像。 ## INTERPRETED 用连续曲线把三个人物连成一条“音乐/舞蹈”的节奏；留白让装饰呼吸。 ## DESIGNED - 五类提示词：[[prompt.art-nouveau.74625.five]] ## 关联 - 参考图：[[ref.art-nouveau.74625]] - 风格：`style.art-nouveau` "
+   },
+   {
+    "id": "analysis.r4.artnouveau2.162557",
+    "type": "图像分析",
+    "title": "analysis.r4.artnouveau2.162557",
+    "title_en": null,
+    "path": "50-knowledge-base/12-image-analysis/art-nouveau/r4-artnouveau2-162557.md",
+    "style_type": null,
+    "style_id": "style.art-nouveau",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # The Deluge · 测量 ![[99-attachments/references-r4/artnouveau2/162557.jpg]] 只有测量，尚未 OBSERVED。 ## 关联 - [[ref.r4.artnouveau2.162557]] "
    },
    {
     "id": "analysis.art-nouveau.129371",
@@ -7082,6 +7211,21 @@
     "synonyms": [],
     "relations": [],
     "text": " # The Deluge · 逐图观察 ![[99-attachments/references-v2/art-nouveau/162557.jpg]] > Charles Guilloux, 1893. OBSERVED 为直接看到的事实；INFERRED/INTERPRETED 明确标注。 ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 1243 × 893 px（1.392:1） | | 平均明度 | 136.6 / 255 | | RMS 对比度 | 60.3 | | 平均饱和度 | 0.241 | | 暗部面积（<64） | 18.1% | | 中间调（64–192） | 51.9% | | 高光（≥192） | 30.1% | | 主色（量化） | `#D1C6AA` 22.9% `#25374B` 21.1% `#525F5F` 15.8% `#838183` 15.1% `#B7AE9D` 13.1% `#DBD0B5` 11.9% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED - 蓝色调风景：水面/岸/树/远处建筑，深色树影倒映；天空/水用平涂/纹理。 - 空间：平面化分层，水/岸/天横向；倒影拉长。 - 色彩：灰蓝、深蓝、淡紫、米白；冷调，低饱和。 - 线条：树/岸轮廓深色，水波用细线/纹理；装饰性。 - 材质：版画/石版；平涂+纹理，纸纹可见。 - 光影：无方向光；靠色阶/倒影。 - **不确定**：具体版种；是否系列之一。 ## INFERRED 象征主义/Art Nouveau 版画；洪水题材但画面安静；蓝色调+倒影。 ## INTERPRETED 用“静”表现灾难后的世界；倒影让空间加倍/虚幻。 ## DESIGNED - 五类提示词：[[prompt.art-nouveau.162557.five]] ## 关联 - 参考图：[[ref.art-nouveau.162557]] - 风格：`style.art-nouveau` "
+   },
+   {
+    "id": "analysis.r4.artnouveau2.129371",
+    "type": "图像分析",
+    "title": "analysis.r4.artnouveau2.129371",
+    "title_en": null,
+    "path": "50-knowledge-base/12-image-analysis/art-nouveau/r4-artnouveau2-129371.md",
+    "style_type": null,
+    "style_id": "style.art-nouveau",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # The Promenade (Landscape with Cypresses) · 测量 ![[99-attachments/references-r4/artnouveau2/129371.jpg]] 只有测量，尚未 OBSERVED。 ## 关联 - [[ref.r4.artnouveau2.129371]] "
    },
    {
     "id": "analysis.ukiyo-e.168953",
