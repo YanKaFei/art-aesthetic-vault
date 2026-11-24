@@ -3,6 +3,8 @@ type: 叙事审美
 id: narrative.absurdity
 name_zh: 荒诞
 name_en: Absurdity
+synonyms: ['荒诞', '会议', '沙漠', '循环', '冷面']
+keywords: ['荒诞', '会议', '沙漠', '循环', '冷面']
 definition: "世界没有给出预期的回应，人仍然按旧规则行动；荒诞来自“规则还在，但失效了”。"
 evidence_level: E2
 knowledge_status: researched

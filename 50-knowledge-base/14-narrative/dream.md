@@ -3,6 +3,8 @@ type: 叙事审美
 id: narrative.dream
 name_zh: 梦境
 name_en: Dream
+synonyms: ['梦', '超现实', '变形', '梦境', '幻觉']
+keywords: ['梦', '超现实', '变形', '梦境', '幻觉']
 definition: "梦不是“奇怪的东西”，而是另一套因果/空间/身份规则；观众要能感到规则，而不是随机。"
 evidence_level: E2
 knowledge_status: researched

@@ -3,6 +3,8 @@ type: 叙事审美
 id: narrative.loneliness
 name_zh: 孤独
 name_en: Loneliness
+synonyms: ['雨夜', '伞', '独居', '城市', '人群', '孤独', '无人回应']
+keywords: ['雨夜', '伞', '独居', '城市', '人群', '孤独', '无人回应']
 definition: "人物与周围世界之间失去可通约的连接；不是“一个人”，而是“连接失效”。"
 evidence_level: E2
 knowledge_status: researched

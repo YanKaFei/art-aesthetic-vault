@@ -3,6 +3,8 @@ type: 叙事审美
 id: narrative.alienation-identity
 name_zh: 疏离与身份
 name_en: Alienation and Identity
+synonyms: ['身份', '镜子', '透明', '城市', '疏离', '异化', '替身']
+keywords: ['身份', '镜子', '透明', '城市', '疏离', '异化', '替身']
 definition: "人物与自己的形象/身体/社会角色之间出现裂缝；不是“换身份”，而是“认不出自己”。"
 evidence_level: E2
 knowledge_status: researched

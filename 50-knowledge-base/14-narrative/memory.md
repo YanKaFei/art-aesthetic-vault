@@ -3,6 +3,8 @@ type: 叙事审美
 id: narrative.memory
 name_zh: 记忆
 name_en: Memory
+synonyms: ['失忆', '母亲', '海边', '旧屋', '照片', '童年', '回忆', '遗忘', '记忆']
+keywords: ['失忆', '母亲', '海边', '旧屋', '照片', '童年', '回忆', '遗忘', '记忆']
 definition: "过去不是被“回放”，而是被现在重新组织；记忆有选择、变形、缺口。"
 evidence_level: E2
 knowledge_status: researched

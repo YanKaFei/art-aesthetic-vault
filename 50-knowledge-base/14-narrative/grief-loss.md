@@ -3,6 +3,8 @@ type: 叙事审美
 id: narrative.grief-loss
 name_zh: 丧失与哀悼
 name_en: Grief and Loss
+synonyms: ['母亲', '死亡', '丧失', '遗物', '空椅', '告别', '哀悼', '葬礼']
+keywords: ['母亲', '死亡', '丧失', '遗物', '空椅', '告别', '哀悼', '葬礼']
 definition: "某个重要的人/物/时间不再存在，但画面里仍留着它的形状。"
 evidence_level: E2
 knowledge_status: researched

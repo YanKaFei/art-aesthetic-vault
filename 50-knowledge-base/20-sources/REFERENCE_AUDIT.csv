@@ -1,0 +1,50 @@
+object_id,style_set,reference_role,representativeness,secondary_styles,audit_note,visual_status,prompt_status
+148758,baroque,representative,high,,Caravaggio tenebrism; core Baroque anchor,observed,five-files
+111691,baroque,representative,high,,Baroque architectural interior; deep perspective and small figures,pending,none
+117032,baroque,contrast,none,style.renaissance,Pre-Baroque Renaissance; kept to contrast stable/even light with Baroque,pending,none
+149107,baroque,representative,high,,Baroque witchcraft/firelight; circular format and silhouettes,pending,none
+150389,baroque,representative,high,,"Classical Baroque; Poussin, clear contours, architectural stage",pending,none
+135661,baroque,representative,high,,"Rubens; flesh, red drapery, diagonal motion",pending,none
+128842,baroque,representative,high,,"La Tour candlelight; single source, introspection",observed,five-in-one
+131819,baroque,representative,high,,Van Dyck court portrait; fabric and dark ground,pending,none
+320778,impressionism,adjacent,medium,style.neo-impressionism,"Neo-impressionist/pointillist; adjacent to Impressionism, not core",pending,none
+125104,impressionism,representative,high,,Degas; Impressionist dance/frieze composition,pending,none
+135299,impressionism,adjacent,none,style.post-impressionism,"Van Gogh; post-impressionist, not Impressionism",pending,none
+135382,impressionism,representative,high,,"Monet; red kerchief, window light, Impressionist colour",pending,none
+121188,impressionism,representative,high,,Renoir early portrait; soft brushwork and light,pending,none
+128392,impressionism,representative,high,,Pissarro landscape; broken brushwork and rural light,pending,none
+123168,impressionism,adjacent,none,style.post-impressionism,"Gauguin; post-impressionist/symbolist, not Impressionism",pending,none
+115405,impressionism,adjacent,medium,style.post-impressionism,"Cezanne; post-impressionist construction, not Impressionism",pending,none
+121035,ukiyo-e,cross_cultural,medium,style.japonism,"Cassatt; Japonisme response, not Japanese ukiyo-e",pending,none
+152517,ukiyo-e,representative,high,,Masanobu; early ukiyo-e courtesan scene,pending,none
+152481,ukiyo-e,representative,high,,"Harunobu; full-colour ukiyo-e, delicate line and flat colour",pending,none
+143299,ukiyo-e,cross_cultural,none,style.japonism,"Toulouse-Lautrec; Japonisme/Western print, not ukiyo-e",pending,none
+95410,ukiyo-e,representative,high,,"Kuniyoshi; late Edo ukiyo-e, dense narrative",pending,none
+161383,ukiyo-e,cross_cultural,medium,style.japonism;style.arts-and-crafts,"Dow; American Japonisme/Arts-and-Crafts print, not Japanese ukiyo-e",observed,five-in-one
+168953,ukiyo-e,adjacent,none,descriptive_style.illustration,"Nicholson; Western alphabet illustration, not ukiyo-e",pending,none
+136225,ukiyo-e,adjacent,medium,style.shin-hanga,"Kanae; shin-hanga/sosaku-hanga, adjacent to ukiyo-e",pending,none
+162495,art-nouveau,adjacent,low,style.company-painting,"Company-school Indian painting; Art Nouveau-adjacent, not core",pending,none
+74625,art-nouveau,representative,high,,"Prouvé; Art Nouveau decorative study, whiplash line",pending,none
+155939,art-nouveau,representative,high,,"Charpentier; Art Nouveau print, embossed/linear",pending,none
+162557,art-nouveau,representative,medium,,"Guilloux; symbolist/Art Nouveau print, blue landscape",pending,none
+129371,art-nouveau,adjacent,none,style.neo-impressionism,"Cross; neo-impressionist landscape, not Art Nouveau",pending,none
+168322,byzantine,representative,high,,"Cretan/Byzantine icon; gold ground, Eleousa",observed,five-in-one
+283088,byzantine,representative,high,,"Byzantine Trinity icon; gold ground, frontal",pending,none
+126030,byzantine,representative,high,,Byzantine altar front; carving/ornament,pending,none
+128158,byzantine,technique,low,,"Eulogia bread mold; technique/object, not a style image",pending,none
+143462,ink-wash,representative,high,,Zhao Zhong ink flowers; Chinese ink painting,pending,none
+145430,ink-wash,representative,high,,"Peng Xu ink plum; literati ink, calligraphic",observed,five-in-one
+329340,ink-wash,comparison,none,medium.watercolor,European wash drawing; not Chinese ink wash,pending,none
+126219,ink-wash,comparison,none,medium.watercolor,European wash drawing; not Chinese ink wash,pending,none
+107189,ink-wash,comparison,none,medium.watercolor,European wash drawing; not Chinese ink wash,pending,none
+141931,ink-wash,comparison,none,medium.watercolor,Dürer wash/body study; not Chinese ink wash,pending,none
+153723,ink-wash,comparison,none,medium.watercolor,European wash drawing; not Chinese ink wash,pending,none
+144216,ink-wash,comparison,none,medium.watercolor,European wash drawing; not Chinese ink wash,pending,none
+172894,watercolor,representative,high,,Demuth watercolour; transparent petals and paper white,pending,none
+110565,watercolor,representative,medium,,Géricault watercolour; rapid wash and motion,pending,none
+173965,watercolor,representative,high,,Hopper watercolour; hard edges and flat washes,pending,none
+131337,watercolor,representative,high,,Homer watercolour; dry brush and sea light,pending,none
+131338,watercolor,representative,high,,Turner watercolour; wet-in-wet atmosphere,observed,five-in-one
+173962,watercolor,representative,medium,,Burchfield watercolour; decorative water marks,pending,none
+159770,watercolor,representative,medium,,John Martin watercolour; dark wash and atmosphere,pending,none
+124733,watercolor,representative,high,,Hoffmann watercolour; fine feather detail and glazing,pending,none

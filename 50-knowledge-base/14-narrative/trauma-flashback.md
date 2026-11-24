@@ -3,6 +3,8 @@ type: 叙事审美
 id: narrative.trauma-flashback
 name_zh: 创伤与闪回
 name_en: Trauma and Flashback
+synonyms: ['呼吸', '老宅', '闪回', '士兵', '惊吓', '创伤', '触发']
+keywords: ['呼吸', '老宅', '闪回', '士兵', '惊吓', '创伤', '触发']
 definition: "过去的事件以感官碎片侵入现在；不是“回忆”，而是“现在被过去占领”。"
 evidence_level: E2
 knowledge_status: researched

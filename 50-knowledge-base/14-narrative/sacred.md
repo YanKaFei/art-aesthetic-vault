@@ -3,6 +3,8 @@ type: 叙事审美
 id: narrative.sacred
 name_zh: 神圣性
 name_en: The Sacred
+synonyms: ['修道院', '修士', '神圣', '仪式', '金', '偶像', '信仰', '祭坛']
+keywords: ['修道院', '修士', '神圣', '仪式', '金', '偶像', '信仰', '祭坛']
 definition: "画面让某个东西显得“不可冒犯/超出日常”，但不一定出现宗教符号。"
 evidence_level: E2
 knowledge_status: researched

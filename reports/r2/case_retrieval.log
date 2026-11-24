@@ -1,0 +1,159 @@
+===== CASE 1: 母亲失忆 海边 旧屋 =====
+L0 知识地图 → L1 叙事需求索引/视觉元素索引 → L2 候选 → L3 参考图 → L4 分析/提示词
+   1  method.style_retrieval_method              风格检索方法  [methods]
+===== CASE 2: 废土修道院 修士 AI 神圣 =====
+L0 知识地图 → L1 叙事需求索引/视觉元素索引 → L2 候选 → L3 参考图 → L4 分析/提示词
+
+[narratives]
+ - narrative.trauma-flashback 创伤与闪回
+ - narrative.alienation-identity 疏离与身份
+ - narrative.loneliness 孤独
+ - narrative.memory 记忆
+ - narrative.sacred 神圣性
+ - narrative.grief-loss 丧失与哀悼
+
+[elements]
+ - element.impasto 厚涂
+ - element.paper-fiber 纸张纤维
+ - element.flat-plane 平面色块
+ - element.granulation 矿物颜料颗粒沉积
+ - element.diagonal-composition 对角/斜线构图
+ - element.dry-brush 干刷飞白
+
+[styles]
+ - style.byzantine 拜占庭艺术
+ - style.impressionism 印象派
+ - style.baroque 巴洛克
+ - style.film-noir 黑色电影
+   7  method.ai_knowledge_guide                  AI 知识库使用总则  [methods]
+   7  ref.ukiyo-e.95410                          The Strange Occurrence of Ukiyo Matahei and his Famous Paintings  [references]
+   7  ref.impressionism.121188                   Romaine Lacaux  [references]
+   7  ref.baroque.128842                         Saint Peter Repentant  [references]
+   7  ref.baroque.148758                         The Crucifixion of Saint Andrew  [references]
+   7  narrative.sacred                           神圣性  [narratives]
+   5  element.film-grain                         胶片颗粒  [elements]
+   5  style.byzantine                            拜占庭艺术  [styles]
+   5  style.impressionism                        印象派  [styles]
+   5  style.baroque                              巴洛克  [styles]
+   2  element.rim-light                          轮廓光/边缘光  [elements]
+   1  element.impasto                            厚涂  [elements]
+   1  element.paper-fiber                        纸张纤维  [elements]
+   1  element.flat-plane                         平面色块  [elements]
+   1  element.granulation                        矿物颜料颗粒沉积  [elements]
+===== CASE 3: 雨夜 伞 悬疑 孤独 =====
+L0 知识地图 → L1 叙事需求索引/视觉元素索引 → L2 候选 → L3 参考图 → L4 分析/提示词
+
+[narratives]
+ - narrative.trauma-flashback 创伤与闪回
+ - narrative.alienation-identity 疏离与身份
+ - narrative.loneliness 孤独
+ - narrative.memory 记忆
+ - narrative.absurdity 荒诞
+ - narrative.sacred 神圣性
+
+[elements]
+ - element.diagonal-composition 对角/斜线构图
+ - element.low-key 低调照明
+
+[styles]
+ - style.film-noir 黑色电影
+   7  narrative.loneliness                       孤独  [narratives]
+   2  narrative.dream                            梦境  [narratives]
+   2  style.film-noir                            黑色电影  [styles]
+   1  element.diagonal-composition               对角/斜线构图  [elements]
+   1  element.low-key                            低调照明  [elements]
+   1  narrative.trauma-flashback                 创伤与闪回  [narratives]
+   1  narrative.alienation-identity              疏离与身份  [narratives]
+   1  narrative.memory                           记忆  [narratives]
+   1  narrative.absurdity                        荒诞  [narratives]
+   1  narrative.sacred                           神圣性  [narratives]
+   1  narrative.grief-loss                       丧失与哀悼  [narratives]
+===== CASE 4: 小熊 怕黑 独自睡觉 =====
+L0 知识地图 → L1 叙事需求索引/视觉元素索引 → L2 候选 → L3 参考图 → L4 分析/提示词
+NO RESULT. Try narrative/element terms, or read 14-narrative/05-elements.
+===== CASE 5: 精卫填海 少女 化鸟 海 =====
+L0 知识地图 → L1 叙事需求索引/视觉元素索引 → L2 候选 → L3 参考图 → L4 分析/提示词
+
+[elements]
+ - element.flat-plane 平面色块
+ - element.granulation 矿物颜料颗粒沉积
+   1  element.flat-plane                         平面色块  [elements]
+   1  element.granulation                        矿物颜料颗粒沉积  [elements]
+   1  method.style_retrieval_method              风格检索方法  [methods]
+   1  medium.watercolor                          水彩  [mediums]
+   1  technique.comic-line                       漫画线描  [techniques]
+===== CASE 6: 老宅 墙壁 呼吸 恐怖 =====
+L0 知识地图 → L1 叙事需求索引/视觉元素索引 → L2 候选 → L3 参考图 → L4 分析/提示词
+
+[narratives]
+ - narrative.trauma-flashback 创伤与闪回
+ - narrative.grief-loss 丧失与哀悼
+
+[elements]
+ - element.unclosed-contour 不闭合线条
+ - element.wet-in-wet 湿画法边缘扩散
+ - element.low-key 低调照明
+   1  element.unclosed-contour                   不闭合线条  [elements]
+   1  element.wet-in-wet                         湿画法边缘扩散  [elements]
+   1  element.low-key                            低调照明  [elements]
+   1  narrative.trauma-flashback                 创伤与闪回  [narratives]
+   1  narrative.grief-loss                       丧失与哀悼  [narratives]
+===== CASE 7: 剪纸 人物 实拍 老城 =====
+L0 知识地图 → L1 叙事需求索引/视觉元素索引 → L2 候选 → L3 参考图 → L4 分析/提示词
+
+[narratives]
+ - narrative.trauma-flashback 创伤与闪回
+ - narrative.alienation-identity 疏离与身份
+ - narrative.loneliness 孤独
+ - narrative.memory 记忆
+ - narrative.absurdity 荒诞
+ - narrative.sacred 神圣性
+
+[styles]
+ - style.byzantine 拜占庭艺术
+ - style.baroque 巴洛克
+ - style.film-noir 黑色电影
+ - style.ukiyo-e 浮世绘
+  15  composite.papercut-liveaction              剪纸 + 实拍  [composites]
+   8  technique.papercut-animation               剪纸动画  [techniques]
+   7  comparison.papercut-vs-puppet              剪纸动画 vs 纸偶/定格动画  [comparisons]
+   2  method.style-taxonomy                      艺术风格分类体系 2.0  [methods]
+   1  comparison.expressionism-vs-abstract       表现主义 vs 抽象表现主义  [comparisons]
+   1  method.visual_consistency_method           视觉一致性方法  [methods]
+   1  method.script_analysis_method              剧本分析方法  [methods]
+   1  method.prompt_writing_method               提示词撰写方法  [methods]
+   1  medium.watercolor                          水彩  [mediums]
+   1  technique.comic-line                       漫画线描  [techniques]
+   1  composite.ink-fluid-digital                墨水扩散 + 数字流体  [composites]
+   1  narrative.trauma-flashback                 创伤与闪回  [narratives]
+   1  narrative.alienation-identity              疏离与身份  [narratives]
+   1  narrative.loneliness                       孤独  [narratives]
+   1  narrative.memory                           记忆  [narratives]
+===== CASE 8: 三渲二 赛博 少女 奔跑 =====
+L0 知识地图 → L1 叙事需求索引/视觉元素索引 → L2 候选 → L3 参考图 → L4 分析/提示词
+  12  technique.three-render-two                 三渲二  [techniques]
+   8  comparison.three-render-two-vs-2d          三渲二 vs 纯二维动画  [comparisons]
+   2  method.style-taxonomy                      艺术风格分类体系 2.0  [methods]
+   1  medium.watercolor                          水彩  [mediums]
+   1  medium.ink-wash                            水墨  [mediums]
+===== CASE 9: 城中村 早餐摊 母女 凌晨 =====
+L0 知识地图 → L1 叙事需求索引/视觉元素索引 → L2 候选 → L3 参考图 → L4 分析/提示词
+NO RESULT. Try narrative/element terms, or read 14-narrative/05-elements.
+===== CASE 10: 麦克白 夫人 梦游 洗手 舞台 =====
+L0 知识地图 → L1 叙事需求索引/视觉元素索引 → L2 候选 → L3 参考图 → L4 分析/提示词
+
+[narratives]
+ - narrative.absurdity 荒诞
+
+[elements]
+ - element.low-key 低调照明
+
+[styles]
+ - style.baroque 巴洛克
+   1  element.low-key                            低调照明  [elements]
+   1  comparison.papercut-vs-puppet              剪纸动画 vs 纸偶/定格动画  [comparisons]
+   1  technique.papercut-animation               剪纸动画  [techniques]
+   1  composite.ink-fluid-digital                墨水扩散 + 数字流体  [composites]
+   1  composite.papercut-liveaction              剪纸 + 实拍  [composites]
+   1  narrative.absurdity                        荒诞  [narratives]
+   1  style.baroque                              巴洛克  [styles]

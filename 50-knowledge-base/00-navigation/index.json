@@ -4,12 +4,12 @@
   "comparisons": 5,
   "methods": 10,
   "references": 49,
-  "mediums": 1,
+  "mediums": 4,
+  "techniques": 4,
   "composites": 4,
   "narratives": 8,
-  "styles": 1,
-  "prompts": 5,
-  "techniques": 1,
+  "styles": 5,
+  "prompts": 10,
   "analyses": 49
  },
  "items": {
@@ -559,7 +559,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.art-nouveau",
+      "note": "Charpentier; Art Nouveau print, embossed/linear"
+     }
+    ],
     "text": " # Young Woman Reading ![[99-attachments/references-v2/art-nouveau/155939.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Alexandre-Louis-Marie Charpentier (French, 1856–1909) | | 年代 | 1896 | | 类型/技法 | Print · embossed color lithograph | | 尺寸 | 1253 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1991.228 | | 原图 | https://openaccess-cdn.clevelandart.org/1991.228/1991.228_web.jpg | | SHA-256 | `9608eabfd7b3989b…` | ## 为什么收进「新艺术运动」 - 入选依据：馆藏元数据中的 `q=art-nouveau` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.art-nouveau.155939`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.art-nouveau` - 图像分析：[[analysis.art-nouveau.155939]] "
    },
    {
@@ -574,7 +580,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.art-nouveau",
+      "note": "Prouvé; Art Nouveau decorative study, whiplash line"
+     }
+    ],
     "text": " # Study for a Decoration for the Salle des Fêtes of the Town Hall of Paris's 11th arrondissement ![[99-attachments/references-v2/art-nouveau/74625.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Victor Emile Prouvé (French, 1858–1943) | | 年代 | 1897 | | 类型/技法 | Drawing · watercolor with black chalk framing lines on beige wove paper | | 尺寸 | 900 × 630 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2015.453 | | 原图 | https://openaccess-cdn.clevelandart.org/2015.453/2015.453_web.jpg | | SHA-256 | `65b9a642de785628…` | ## 为什么收进「新艺术运动」 - 入选依据：馆藏元数据中的 `q=art-nouveau` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.art-nouveau.74625`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.art-nouveau` - 图像分析：[[analysis.art-nouveau.74625]] "
    },
    {
@@ -589,7 +601,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.art-nouveau",
+      "note": "Cross; neo-impressionist landscape, not Art Nouveau"
+     }
+    ],
     "text": " # The Promenade (Landscape with Cypresses) ![[99-attachments/references-v2/art-nouveau/129371.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Henri-Edmond Cross (French, 1856–1910) | | 年代 | 1897 | | 类型/技法 | Print · color lithograph on chine collé | | 尺寸 | 1263 × 883 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1952.209 | | 原图 | https://openaccess-cdn.clevelandart.org/1952.209/1952.209_web.jpg | | SHA-256 | `cd33d4e1d5117796…` | ## 为什么收进「新艺术运动」 - 入选依据：馆藏元数据中的 `q=art-nouveau` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.art-nouveau.129371`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.art-nouveau` - 图像分析：[[analysis.art-nouveau.129371]] "
    },
    {
@@ -604,7 +622,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.art-nouveau",
+      "note": "Company-school Indian painting; Company-school Indian painting; Art Nouveau-adjacent, no local style card yet"
+     }
+    ],
     "text": " # English Babu (Native Indian Clerk) Holding a Hookah ![[99-attachments/references-v2/art-nouveau/162495.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | 佚名 | | 年代 | c. 1890 | | 类型/技法 | Painting · Gum tempera, graphite, ink, and tin on paper | | 尺寸 | 526 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2003.145 | | 原图 | https://openaccess-cdn.clevelandart.org/2003.145/2003.145_web.jpg | | SHA-256 | `eb6779bf56125c61…` | ## 为什么收进「新艺术运动」 - 入选依据：馆藏元数据中的 `q=art-nouveau` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.art-nouveau.162495`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.art-nouveau` - 图像分析：[[analysis.art-nouveau.162495]] "
    },
    {
@@ -619,7 +643,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.art-nouveau",
+      "note": "Guilloux; symbolist/Art Nouveau print, blue landscape"
+     }
+    ],
     "text": " # The Deluge ![[99-attachments/references-v2/art-nouveau/162557.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Charles Guilloux (French, 1866–1946) | | 年代 | 1893 | | 类型/技法 | Print · color lithograph | | 尺寸 | 1243 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2003.19 | | 原图 | https://openaccess-cdn.clevelandart.org/2003.19/2003.19_web.jpg | | SHA-256 | `9a79ac8cc940d0a4…` | ## 为什么收进「新艺术运动」 - 入选依据：馆藏元数据中的 `q=art-nouveau` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.art-nouveau.162557`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.art-nouveau` - 图像分析：[[analysis.art-nouveau.162557]] "
    },
    {
@@ -634,7 +664,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.ukiyo-e",
+      "note": "Nicholson; Western alphabet illustration, not ukiyo-e"
+     }
+    ],
     "text": " # An Alphabet: B is for Beggar ![[99-attachments/references-v2/ukiyo-e/168953.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | William Nicholson (British, 1872–1949) | | 年代 | 1897 | | 类型/技法 | Print · color lithograph | | 尺寸 | 720 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2010.628 | | 原图 | https://openaccess-cdn.clevelandart.org/2010.628/2010.628_web.jpg | | SHA-256 | `332bc1c87a02d5d2…` | ## 为什么收进「浮世绘」 - 入选依据：馆藏元数据中的 `q=ukiyo-e` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ukiyo-e.168953`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.ukiyo-e` - 图像分析：[[analysis.ukiyo-e.168953]] "
    },
    {
@@ -649,7 +685,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.ukiyo-e",
+      "note": "Kuniyoshi; late Edo ukiyo-e, dense narrative"
+     }
+    ],
     "text": " # The Strange Occurrence of Ukiyo Matahei and his Famous Paintings ![[99-attachments/references-v2/ukiyo-e/95410.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Utagawa Kuniyoshi (Japanese, 1797–1861) | | 年代 | 1853 | | 类型/技法 | Print · diptych, color woodblock prints | | 尺寸 | 626 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1916.1160.b | | 原图 | https://openaccess-cdn.clevelandart.org/1916.1160.b/1916.1160.b_web.jpg | | SHA-256 | `413cb1045c9793ed…` | ## 为什么收进「浮世绘」 - 入选依据：馆藏元数据中的 `q=ukiyo-e` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ukiyo-e.95410`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.ukiyo-e` - 图像分析：[[analysis.ukiyo-e.95410]] "
    },
    {
@@ -664,7 +706,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.ukiyo-e",
+      "note": "Dow; American Japonisme/Arts-and-Crafts print, not Japanese ukiyo-e"
+     }
+    ],
     "text": " # Dragon and Orchard ![[99-attachments/references-v2/ukiyo-e/161383.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Arthur Wesley Dow (American, 1857–1922) | | 年代 | c. 1908 | | 类型/技法 | Print · color woodcut | | 尺寸 | 691 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2000.1 | | 原图 | https://openaccess-cdn.clevelandart.org/2000.1/2000.1_web.jpg | | SHA-256 | `bb306f381486e2a7…` | ## 为什么收进「浮世绘」 - 入选依据：馆藏元数据中的 `q=ukiyo-e` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ukiyo-e.161383`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.ukiyo-e` - 图像分析：[[analysis.ukiyo-e.161383]] "
    },
    {
@@ -679,7 +727,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.ukiyo-e",
+      "note": "Masanobu; early ukiyo-e courtesan scene"
+     }
+    ],
     "text": " # Three Courtesans with a Client ![[99-attachments/references-v2/ukiyo-e/152517.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Okumura Masanobu (Japanese, 1686–1764) | | 年代 | early 1700s | | 类型/技法 | Print · color woodblock print | | 尺寸 | 900 × 639 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1985.337 | | 原图 | https://openaccess-cdn.clevelandart.org/1985.337/1985.337_web.jpg | | SHA-256 | `fcef15193f55ed1d…` | ## 为什么收进「浮世绘」 - 入选依据：馆藏元数据中的 `q=ukiyo-e` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ukiyo-e.152517`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.ukiyo-e` - 图像分析：[[analysis.ukiyo-e.152517]] "
    },
    {
@@ -694,7 +748,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.ukiyo-e",
+      "note": "Toulouse-Lautrec; Japonisme/Western print, not ukiyo-e"
+     }
+    ],
     "text": " # The Jockey ![[99-attachments/references-v2/ukiyo-e/143299.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Henri de Toulouse-Lautrec (French, 1864–1901) | | 年代 | 1899 | | 类型/技法 | Print · color lithograph | | 尺寸 | 637 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1967.234 | | 原图 | https://openaccess-cdn.clevelandart.org/1967.234/1967.234_web.jpg | | SHA-256 | `dbaaa096a89a6dcd…` | ## 为什么收进「浮世绘」 - 入选依据：馆藏元数据中的 `q=ukiyo-e` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ukiyo-e.143299`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.ukiyo-e` - 图像分析：[[analysis.ukiyo-e.143299]] "
    },
    {
@@ -709,7 +769,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.ukiyo-e",
+      "note": "Harunobu; full-colour ukiyo-e, delicate line and flat colour"
+     }
+    ],
     "text": " # Young Woman Looking at a Pot of Pinks ![[99-attachments/references-v2/ukiyo-e/152481.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Suzuki Harunobu (Japanese, 1724–1770) | | 年代 | c. 1767 | | 类型/技法 | Print · color woodblock print, with embossing | | 尺寸 | 641 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1985.304 | | 原图 | https://openaccess-cdn.clevelandart.org/1985.304/1985.304_web.jpg | | SHA-256 | `b09bfac9b318f83a…` | ## 为什么收进「浮世绘」 - 入选依据：馆藏元数据中的 `q=ukiyo-e` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ukiyo-e.152481`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.ukiyo-e` - 图像分析：[[analysis.ukiyo-e.152481]] "
    },
    {
@@ -724,7 +790,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.ukiyo-e",
+      "note": "Kanae; shin-hanga/sosaku-hanga, adjacent to ukiyo-e"
+     }
+    ],
     "text": " # Fisherman ![[99-attachments/references-v2/ukiyo-e/136225.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Yamamoto Kanae (Japanese, 1882–1946) | | 年代 | 1906 | | 类型/技法 | Print · woodcut | | 尺寸 | 614 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1960.122 | | 原图 | https://openaccess-cdn.clevelandart.org/1960.122/1960.122_web.jpg | | SHA-256 | `6b8fd4fc3b12b8e4…` | ## 为什么收进「浮世绘」 - 入选依据：馆藏元数据中的 `q=ukiyo-e` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ukiyo-e.136225`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.ukiyo-e` - 图像分析：[[analysis.ukiyo-e.136225]] "
    },
    {
@@ -739,7 +811,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.ukiyo-e",
+      "note": "Cassatt; Japonisme response, not Japanese ukiyo-e"
+     }
+    ],
     "text": " # In the Omnibus ![[99-attachments/references-v2/ukiyo-e/121035.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Mary Cassatt (American, 1844–1926) | | 年代 | 1890–91 | | 类型/技法 | Print · color drypoint and aquatint | | 尺寸 | 666 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1941.71 | | 原图 | https://openaccess-cdn.clevelandart.org/1941.71/1941.71_web.jpg | | SHA-256 | `d06a154db82c5754…` | ## 为什么收进「浮世绘」 - 入选依据：馆藏元数据中的 `q=ukiyo-e` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ukiyo-e.121035`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.ukiyo-e` - 图像分析：[[analysis.ukiyo-e.121035]] "
    },
    {
@@ -754,7 +832,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "medium.ink-wash",
+      "note": "Dürer wash/body study; not Chinese ink wash"
+     }
+    ],
     "text": " # Arm of Eve ![[99-attachments/references-v2/ink-wash/141931.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Albrecht Dürer (German, 1471–1528) | | 年代 | 1507 | | 类型/技法 | Drawing · point of brush and gray and black wash, brush and gray and black wash, heightened with white gouache | | 尺寸 | 720 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1965.470 | | 原图 | https://openaccess-cdn.clevelandart.org/1965.470/1965.470_web.jpg | | SHA-256 | `93e21c2c808abd8b…` | ## 为什么收进「水墨」 - 入选依据：馆藏元数据中的 `q=ink-wash` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ink-wash.141931`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.ink-wash` - 图像分析：[[analysis.ink-wash.141931]] "
    },
    {
@@ -769,7 +853,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "medium.ink-wash",
+      "note": "Peng Xu ink plum; literati ink, calligraphic"
+     }
+    ],
     "text": " # Ink Plum ![[99-attachments/references-v2/ink-wash/145430.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Peng Xu (Chinese, active 1488–1521) | | 年代 | late 1400s–early 1500s | | 类型/技法 | Painting · hanging scroll, ink on silk | | 尺寸 | 467 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1970.80 | | 原图 | https://openaccess-cdn.clevelandart.org/1970.80/1970.80_web.jpg | | SHA-256 | `7f0f8b9258f0481d…` | ## 为什么收进「水墨」 - 入选依据：馆藏元数据中的 `q=ink-wash` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ink-wash.145430`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.ink-wash` - 图像分析：[[analysis.ink-wash.145430]] "
    },
    {
@@ -784,7 +874,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "medium.ink-wash",
+      "note": "European wash drawing; not Chinese ink wash"
+     }
+    ],
     "text": " # Salome with the Head of St. John the Baptist ![[99-attachments/references-v2/ink-wash/126219.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Albrecht Altdorfer (German, c. 1480–1538) | | 年代 | c. 1517 | | 类型/技法 | Drawing · pen and brown ink and brush and brown wash and white gouache; framing lines in pen and black ink | | 尺寸 | 571 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1948.440 | | 原图 | https://openaccess-cdn.clevelandart.org/1948.440/1948.440_web.jpg | | SHA-256 | `62c4ace3a2a657ea…` | ## 为什么收进「水墨」 - 入选依据：馆藏元数据中的 `q=ink-wash` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ink-wash.126219`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.ink-wash` - 图像分析：[[analysis.ink-wash.126219]] "
    },
    {
@@ -799,7 +895,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "medium.ink-wash",
+      "note": "European wash drawing; not Chinese ink wash"
+     }
+    ],
     "text": " # Madonna Nursing the Christ Child ![[99-attachments/references-v2/ink-wash/144216.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Bartolomé Esteban Murillo (Spanish, 1617–1682) | | 年代 | c. 1670–72 | | 类型/技法 | Drawing · pen and brown ink and brush and brown wash over red and black chalk, with traces of white; framing lines in pen and brown ink | | 尺寸 | 648 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1968.66 | | 原图 | https://openaccess-cdn.clevelandart.org/1968.66/1968.66_web.jpg | | SHA-256 | `b0ea22fe28aa8881…` | ## 为什么收进「水墨」 - 入选依据：馆藏元数据中的 `q=ink-wash` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ink-wash.144216`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.ink-wash` - 图像分析：[[analysis.ink-wash.144216]] "
    },
    {
@@ -814,7 +916,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "medium.ink-wash",
+      "note": "Zhao Zhong ink flowers; Chinese ink painting"
+     }
+    ],
     "text": " # Ink Flowers ![[99-attachments/references-v2/ink-wash/143462.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Zhao Zhong (Chinese, second half of the 1300s) | | 年代 | 1361 | | 类型/技法 | Painting · Handscroll; ink on paper | | 尺寸 | 1263 × 268 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1967.36 | | 原图 | https://openaccess-cdn.clevelandart.org/1967.36/1967.36_web.jpg | | SHA-256 | `a7ae0ea1a64dbb76…` | ## 为什么收进「水墨」 - 入选依据：馆藏元数据中的 `q=ink-wash` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ink-wash.143462`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.ink-wash` - 图像分析：[[analysis.ink-wash.143462]] "
    },
    {
@@ -829,7 +937,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "medium.ink-wash",
+      "note": "European wash drawing; not Chinese ink wash"
+     }
+    ],
     "text": " # Three Studies of a Woman Wearing an Elaborate Headdress ![[99-attachments/references-v2/ink-wash/153723.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Anonymous | | 年代 | c. 1500 | | 类型/技法 | Drawing · Pen and brown ink; retouched with brush and brown wash, lead white (partially oxidized) | | 尺寸 | 878 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1987.31 | | 原图 | https://openaccess-cdn.clevelandart.org/1987.31/1987.31_web.jpg | | SHA-256 | `fa7ae5508bf429e9…` | ## 为什么收进「水墨」 - 入选依据：馆藏元数据中的 `q=ink-wash` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ink-wash.153723`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.ink-wash` - 图像分析：[[analysis.ink-wash.153723]] "
    },
    {
@@ -844,7 +958,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "medium.ink-wash",
+      "note": "European wash drawing; not Chinese ink wash"
+     }
+    ],
     "text": " # Venus and Cupid in a Chariot ![[99-attachments/references-v2/ink-wash/107189.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Guercino (Italian, 1591–1666) | | 年代 | 1615–17 | | 类型/技法 | Drawing · Pen and brown ink and brush and brown wash over red chalk | | 尺寸 | 1263 × 827 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1925.1188 | | 原图 | https://openaccess-cdn.clevelandart.org/1925.1188/1925.1188_web.jpg | | SHA-256 | `32c937980fea21da…` | ## 为什么收进「水墨」 - 入选依据：馆藏元数据中的 `q=ink-wash` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ink-wash.107189`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.ink-wash` - 图像分析：[[analysis.ink-wash.107189]] "
    },
    {
@@ -859,7 +979,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "medium.ink-wash",
+      "note": "European wash drawing; not Chinese ink wash"
+     }
+    ],
     "text": " # Nudes in a Landscape (possibly Diana and Callisto) ![[99-attachments/references-v2/ink-wash/329340.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Cornelis van Poelenburch (Dutch, 1594/95–1667) | | 年代 | c. 1642–67 | | 类型/技法 | Drawing · black ink wash over graphite, and red chalk on cream antique laid paper | | 尺寸 | 900 × 710 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2019.11 | | 原图 | https://openaccess-cdn.clevelandart.org/2019.11/2019.11_web.jpg | | SHA-256 | `58b8b55338034b23…` | ## 为什么收进「水墨」 - 入选依据：馆藏元数据中的 `q=ink-wash` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.ink-wash.329340`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.ink-wash` - 图像分析：[[analysis.ink-wash.329340]] "
    },
    {
@@ -874,7 +1000,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.impressionism",
+      "note": "Gauguin; post-impressionist/symbolist, not Impressionism"
+     }
+    ],
     "text": " # The Call ![[99-attachments/references-v2/impressionism/123168.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Paul Gauguin (French, 1848–1903) | | 年代 | 1902 | | 类型/技法 | Painting · oil on canvas | | 尺寸 | 606 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1943.392 | | 原图 | https://openaccess-cdn.clevelandart.org/1943.392/1943.392_web.jpg | | SHA-256 | `3848b74e46adbd5a…` | ## 为什么收进「印象派」 - 入选依据：馆藏元数据中的 `q=impressionism` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.impressionism.123168`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.impressionism` - 图像分析：[[analysis.impressionism.123168]] "
    },
    {
@@ -889,7 +1021,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.impressionism",
+      "note": "Neo-impressionist/pointillist; adjacent to Impressionism, not core"
+     }
+    ],
     "text": " # Banks of the Oise at Dawn ![[99-attachments/references-v2/impressionism/320778.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Louis Hayet (French, 1864–1940) | | 年代 | 1888 | | 类型/技法 | Painting · Oil on canvas | | 尺寸 | 900 × 643 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2019.18 | | 原图 | https://openaccess-cdn.clevelandart.org/2019.18/2019.18_web.jpg | | SHA-256 | `cd5f8fd096470135…` | ## 为什么收进「印象派」 - 入选依据：馆藏元数据中的 `q=impressionism` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.impressionism.320778`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.impressionism` - 图像分析：[[analysis.impressionism.320778]] "
    },
    {
@@ -904,7 +1042,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.impressionism",
+      "note": "Degas; Impressionist dance/frieze composition"
+     }
+    ],
     "text": " # Frieze of Dancers ![[99-attachments/references-v2/impressionism/125104.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Edgar Degas (French, 1834–1917) | | 年代 | c. 1895 | | 类型/技法 | Painting · oil on fabric | | 尺寸 | 900 × 314 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1946.83 | | 原图 | https://openaccess-cdn.clevelandart.org/1946.83/1946.83_web.jpg | | SHA-256 | `5066d947dbd8cfe8…` | ## 为什么收进「印象派」 - 入选依据：馆藏元数据中的 `q=impressionism` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.impressionism.125104`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.impressionism` - 图像分析：[[analysis.impressionism.125104]] "
    },
    {
@@ -919,7 +1063,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.impressionism",
+      "note": "Van Gogh; post-impressionist, not Impressionism"
+     }
+    ],
     "text": " # Adeline Ravoux ![[99-attachments/references-v2/impressionism/135299.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Vincent van Gogh (Dutch, 1853–1890) | | 年代 | 1890 | | 类型/技法 | Painting · oil on fabric | | 尺寸 | 900 × 897 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1958.31 | | 原图 | https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg | | SHA-256 | `110aa4e5a76ae0dd…` | ## 为什么收进「印象派」 - 入选依据：馆藏元数据中的 `q=impressionism` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.impressionism.135299`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.impressionism` - 图像分析：[[analysis.impressionism.135299]] "
    },
    {
@@ -934,7 +1084,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.impressionism",
+      "note": "Cezanne; post-impressionist construction, not Impressionism"
+     }
+    ],
     "text": " # The Pigeon Tower at Bellevue ![[99-attachments/references-v2/impressionism/115405.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Paul Cezanne (French, 1839–1906) | | 年代 | 1890 | | 类型/技法 | Painting · oil on fabric | | 尺寸 | 900 × 723 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1936.19 | | 原图 | https://openaccess-cdn.clevelandart.org/1936.19/1936.19_web.jpg | | SHA-256 | `7068049d30d25632…` | ## 为什么收进「印象派」 - 入选依据：馆藏元数据中的 `q=impressionism` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.impressionism.115405`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.impressionism` - 图像分析：[[analysis.impressionism.115405]] "
    },
    {
@@ -949,7 +1105,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.impressionism",
+      "note": "Monet; red kerchief, window light, Impressionist colour"
+     }
+    ],
     "text": " # The Red Kerchief ![[99-attachments/references-v2/impressionism/135382.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Claude Monet (French, 1840–1926) | | 年代 | c. 1868–73 | | 类型/技法 | Painting · oil on fabric | | 尺寸 | 723 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1958.39 | | 原图 | https://openaccess-cdn.clevelandart.org/1958.39/1958.39_web.jpg | | SHA-256 | `ac1a6162b5249c1b…` | ## 为什么收进「印象派」 - 入选依据：馆藏元数据中的 `q=impressionism` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.impressionism.135382`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.impressionism` - 图像分析：[[analysis.impressionism.135382]] "
    },
    {
@@ -964,7 +1126,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.impressionism",
+      "note": "Pissarro landscape; broken brushwork and rural light"
+     }
+    ],
     "text": " # Edge of the Woods Near L'Hermitage, Pontoise ![[99-attachments/references-v2/impressionism/128392.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Camille Pissarro (French, 1830–1903) | | 年代 | 1879 | | 类型/技法 | Painting · oil on fabric | | 尺寸 | 900 × 690 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1951.356 | | 原图 | https://openaccess-cdn.clevelandart.org/1951.356/1951.356_web.jpg | | SHA-256 | `8523ded8b988852f…` | ## 为什么收进「印象派」 - 入选依据：馆藏元数据中的 `q=impressionism` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.impressionism.128392`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.impressionism` - 图像分析：[[analysis.impressionism.128392]] "
    },
    {
@@ -979,7 +1147,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.impressionism",
+      "note": "Renoir early portrait; soft brushwork and light"
+     }
+    ],
     "text": " # Romaine Lacaux ![[99-attachments/references-v2/impressionism/121188.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Pierre-Auguste Renoir (French, 1841–1919) | | 年代 | 1864 | | 类型/技法 | Painting · oil on fabric | | 尺寸 | 716 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1942.1065 | | 原图 | https://openaccess-cdn.clevelandart.org/1942.1065/1942.1065_web.jpg | | SHA-256 | `ec4f6d5cf25f2a57…` | ## 为什么收进「印象派」 - 入选依据：馆藏元数据中的 `q=impressionism` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.impressionism.121188`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.impressionism` - 图像分析：[[analysis.impressionism.121188]] "
    },
    {
@@ -994,7 +1168,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.baroque",
+      "note": "Van Dyck court portrait; fabric and dark ground"
+     }
+    ],
     "text": " # A Genoese Lady with Her Child ![[99-attachments/references-v2/baroque/131819.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Anthony van Dyck (Flemish, 1599–1641) | | 年代 | c. 1623–25 | | 类型/技法 | Painting · oil on canvas | | 尺寸 | 595 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1954.392 | | 原图 | https://openaccess-cdn.clevelandart.org/1954.392/1954.392_web.jpg | | SHA-256 | `7cfec7d7ea3c9046…` | ## 为什么收进「巴洛克」 - 入选依据：馆藏元数据中的 `q=baroque` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.baroque.131819`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.baroque` - 图像分析：[[analysis.baroque.131819]] "
    },
    {
@@ -1009,7 +1189,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.baroque",
+      "note": "La Tour candlelight; single source, introspection"
+     }
+    ],
     "text": " # Saint Peter Repentant ![[99-attachments/references-v2/baroque/128842.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Georges de La Tour (French, 1593–1652) | | 年代 | 1645 | | 类型/技法 | Painting · oil on canvas | | 尺寸 | 727 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1951.454 | | 原图 | https://openaccess-cdn.clevelandart.org/1951.454/1951.454_web.jpg | | SHA-256 | `68de76204b367e38…` | ## 为什么收进「巴洛克」 - 入选依据：馆藏元数据中的 `q=baroque` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.baroque.128842`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.baroque` - 图像分析：[[analysis.baroque.128842]] "
    },
    {
@@ -1024,7 +1210,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.baroque",
+      "note": "Rubens; flesh, red drapery, diagonal motion"
+     }
+    ],
     "text": " # Diana and Her Nymphs Departing for the Hunt ![[99-attachments/references-v2/baroque/135661.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Peter Paul Rubens (Flemish, 1577–1640) | | 年代 | c. 1615 | | 类型/技法 | Painting · oil on canvas | | 尺寸 | 751 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1959.190 | | 原图 | https://openaccess-cdn.clevelandart.org/1959.190/1959.190_web.jpg | | SHA-256 | `ffd8d51f4cec68c4…` | ## 为什么收进「巴洛克」 - 入选依据：馆藏元数据中的 `q=baroque` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.baroque.135661`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.baroque` - 图像分析：[[analysis.baroque.135661]] "
    },
    {
@@ -1039,7 +1231,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.baroque",
+      "note": "Baroque architectural interior; deep perspective and small figures"
+     }
+    ],
     "text": " # Interior of a Synagogue ![[99-attachments/references-v2/baroque/111691.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Alessandro Magnasco (Italian, 1667–1749) | | 年代 | c. 1725–35 | | 类型/技法 | Painting · oil on canvas | | 尺寸 | 750 × 613 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1930.22 | | 原图 | https://openaccess-cdn.clevelandart.org/1930.22/1930.22_web.jpg | | SHA-256 | `654dd559f5ef4336…` | ## 为什么收进「巴洛克」 - 入选依据：馆藏元数据中的 `q=baroque` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.baroque.111691`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.baroque` - 图像分析：[[analysis.baroque.111691]] "
    },
    {
@@ -1054,7 +1252,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.baroque",
+      "note": "Classical Baroque; Poussin, clear contours, architectural stage"
+     }
+    ],
     "text": " # The Holy Family on the Steps ![[99-attachments/references-v2/baroque/150389.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Nicolas Poussin (French, 1594–1665) | | 年代 | 1648 | | 类型/技法 | Painting · oil on canvas | | 尺寸 | 1263 × 867 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1981.18 | | 原图 | https://openaccess-cdn.clevelandart.org/1981.18/1981.18_web.jpg | | SHA-256 | `75a2c31787736732…` | ## 为什么收进「巴洛克」 - 入选依据：馆藏元数据中的 `q=baroque` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.baroque.150389`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.baroque` - 图像分析：[[analysis.baroque.150389]] "
    },
    {
@@ -1069,7 +1273,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.baroque",
+      "note": "Caravaggio tenebrism; core Baroque anchor"
+     }
+    ],
     "text": " # The Crucifixion of Saint Andrew ![[99-attachments/references-v2/baroque/148758.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Caravaggio (Italian, 1571–1610) | | 年代 | 1606–7 | | 类型/技法 | Painting · oil on canvas | | 尺寸 | 678 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1976.2 | | 原图 | https://openaccess-cdn.clevelandart.org/1976.2/1976.2_web.jpg | | SHA-256 | `7e9481e7e2710076…` | ## 为什么收进「巴洛克」 - 入选依据：馆藏元数据中的 `q=baroque` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.baroque.148758`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.baroque` - 图像分析：[[analysis.baroque.148758]] "
    },
    {
@@ -1084,7 +1294,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.baroque",
+      "note": "Baroque witchcraft/firelight; circular format and silhouettes"
+     }
+    ],
     "text": " # Scenes of Witchcraft: Evening ![[99-attachments/references-v2/baroque/149107.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Salvator Rosa (Italian, 1615–1673) | | 年代 | c. 1645–49 | | 类型/技法 | Painting · oil on canvas | | 尺寸 | 900 × 896 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1977.37.3 | | 原图 | https://openaccess-cdn.clevelandart.org/1977.37.3/1977.37.3_web.jpg | | SHA-256 | `6fac3656c9a87a31…` | ## 为什么收进「巴洛克」 - 入选依据：馆藏元数据中的 `q=baroque` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.baroque.149107`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.baroque` - 图像分析：[[analysis.baroque.149107]] "
    },
    {
@@ -1099,7 +1315,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.baroque",
+      "note": "Pre-Baroque Renaissance; kept to contrast stable/even light with Baroque"
+     }
+    ],
     "text": " # The Sacrifice of Isaac ![[99-attachments/references-v2/baroque/117032.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Andrea del Sarto (Italian, 1486–1530) | | 年代 | c. 1527 | | 类型/技法 | Painting · oil on wood | | 尺寸 | 697 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1937.577 | | 原图 | https://openaccess-cdn.clevelandart.org/1937.577/1937.577_web.jpg | | SHA-256 | `0761a2b91cf29898…` | ## 为什么收进「巴洛克」 - 入选依据：馆藏元数据中的 `q=baroque` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.baroque.117032`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.baroque` - 图像分析：[[analysis.baroque.117032]] "
    },
    {
@@ -1114,7 +1336,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.byzantine",
+      "note": "Cretan/Byzantine icon; gold ground, Eleousa"
+     }
+    ],
     "text": " # Icon of the Mother of God and Infant Christ (Virgin Eleousa) ![[99-attachments/references-v2/byzantine/168322.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Angelos Akotantos (Cretan, died 1450) | | 年代 | c. 1425–50 | | 类型/技法 | Painting · tempera and gold on wood | | 尺寸 | 659 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2010.154 | | 原图 | https://openaccess-cdn.clevelandart.org/2010.154/2010.154_web.jpg | | SHA-256 | `37ecde8d3823c744…` | ## 为什么收进「拜占庭艺术」 - 入选依据：馆藏元数据中的 `q=byzantine` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.byzantine.168322`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.byzantine` - 图像分析：[[analysis.byzantine.168322]] "
    },
    {
@@ -1129,7 +1357,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "USES_TECHNIQUE",
+      "target": "style.byzantine",
+      "note": "Eulogia bread mold; technique/object, not a style image"
+     }
+    ],
     "text": " # Mold for a Eulogia (Blessing) Bread ![[99-attachments/references-v2/byzantine/128158.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | 佚名 | | 年代 | 600s-900s | | 类型/技法 | Sculpture · wood | | 尺寸 | 984 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1951.152 | | 原图 | https://openaccess-cdn.clevelandart.org/1951.152/1951.152_web.jpg | | SHA-256 | `e5a144eeb46b308e…` | ## 为什么收进「拜占庭艺术」 - 入选依据：馆藏元数据中的 `q=byzantine` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.byzantine.128158`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.byzantine` - 图像分析：[[analysis.byzantine.128158]] "
    },
    {
@@ -1144,7 +1378,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.byzantine",
+      "note": "Byzantine Trinity icon; gold ground, frontal"
+     }
+    ],
     "text": " # Icon of the New Testament Trinity ![[99-attachments/references-v2/byzantine/283088.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | 佚名 | | 年代 | c. 1450 | | 类型/技法 | Painting · Tempera and gold on wood panel (poplar) | | 尺寸 | 900 × 527 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/2016.32 | | 原图 | https://openaccess-cdn.clevelandart.org/2016.32/2016.32_web.jpg | | SHA-256 | `04a855d39518cb39…` | ## 为什么收进「拜占庭艺术」 - 入选依据：馆藏元数据中的 `q=byzantine` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.byzantine.283088`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.byzantine` - 图像分析：[[analysis.byzantine.283088]] "
    },
    {
@@ -1159,7 +1399,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "style.byzantine",
+      "note": "Byzantine altar front; carving/ornament"
+     }
+    ],
     "text": " # Altar Front ![[99-attachments/references-v2/byzantine/126030.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | 佚名 | | 年代 | c. 540–600 | | 类型/技法 | Sculpture · marble | | 尺寸 | 1263 × 785 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1948.25 | | 原图 | https://openaccess-cdn.clevelandart.org/1948.25/1948.25_web.jpg | | SHA-256 | `45dcf5a87d785c43…` | ## 为什么收进「拜占庭艺术」 - 入选依据：馆藏元数据中的 `q=byzantine` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.byzantine.126030`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`style.byzantine` - 图像分析：[[analysis.byzantine.126030]] "
    },
    {
@@ -1174,7 +1420,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "medium.watercolor",
+      "note": "Homer watercolour; dry brush and sea light"
+     }
+    ],
     "text": " # Boy with Anchor ![[99-attachments/references-v2/watercolor/131337.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Winslow Homer (American, 1836–1910) | | 年代 | 1873 | | 类型/技法 | Drawing · Watercolor and graphite on paper | | 尺寸 | 900 × 511 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1954.128 | | 原图 | https://openaccess-cdn.clevelandart.org/1954.128/1954.128_web.jpg | | SHA-256 | `058e92f626510d42…` | ## 为什么收进「水彩」 - 入选依据：馆藏元数据中的 `q=watercolor` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.watercolor.131337`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.watercolor` - 图像分析：[[analysis.watercolor.131337]] "
    },
    {
@@ -1189,7 +1441,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "medium.watercolor",
+      "note": "Burchfield watercolour; decorative water marks"
+     }
+    ],
     "text": " # The Sun Through the Trees ![[99-attachments/references-v2/watercolor/173962.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Charles Burchfield (American, 1893–1967) | | 年代 | June 30, 1917 | | 类型/技法 | Drawing · Watercolor and opaque watercolor | | 尺寸 | 730 × 900 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1930.849 | | 原图 | https://openaccess-cdn.clevelandart.org/1930.849/1930.849_web.jpg | | SHA-256 | `955395e0ebbb38f4…` | ## 为什么收进「水彩」 - 入选依据：馆藏元数据中的 `q=watercolor` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.watercolor.173962`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.watercolor` - 图像分析：[[analysis.watercolor.173962]] "
    },
    {
@@ -1204,7 +1462,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "medium.watercolor",
+      "note": "Hoffmann watercolour; fine feather detail and glazing"
+     }
+    ],
     "text": " # Dead Blue Roller ![[99-attachments/references-v2/watercolor/124733.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Hans Hoffmann (German, 1545/50–1591/92) | | 年代 | 1583 | | 类型/技法 | Drawing · watercolor and gouache with touches of gold | | 尺寸 | 530 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1946.217 | | 原图 | https://openaccess-cdn.clevelandart.org/1946.217/1946.217_web.jpg | | SHA-256 | `111af17a56b63bcc…` | ## 为什么收进「水彩」 - 入选依据：馆藏元数据中的 `q=watercolor` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.watercolor.124733`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.watercolor` - 图像分析：[[analysis.watercolor.124733]] "
    },
    {
@@ -1219,7 +1483,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "medium.watercolor",
+      "note": "Turner watercolour; wet-in-wet atmosphere"
+     }
+    ],
     "text": " # Flüelen, from the Lake of Lucerne ![[99-attachments/references-v2/watercolor/131338.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Joseph Mallord William Turner (British, 1775–1851) | | 年代 | 1845 | | 类型/技法 | Drawing · watercolor with gouache and scratch-away | | 尺寸 | 1263 × 772 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1954.129 | | 原图 | https://openaccess-cdn.clevelandart.org/1954.129/1954.129_web.jpg | | SHA-256 | `576f129194bba53a…` | ## 为什么收进「水彩」 - 入选依据：馆藏元数据中的 `q=watercolor` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.watercolor.131338`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.watercolor` - 图像分析：[[analysis.watercolor.131338]] "
    },
    {
@@ -1234,7 +1504,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "medium.watercolor",
+      "note": "Demuth watercolour; transparent petals and paper white"
+     }
+    ],
     "text": " # Amaryllis ![[99-attachments/references-v2/watercolor/172894.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Charles Demuth (American, 1883–1935) | | 年代 | c. 1923 | | 类型/技法 | Drawing · watercolor over graphite | | 尺寸 | 606 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1923.2490 | | 原图 | https://openaccess-cdn.clevelandart.org/1923.2490/1923.2490_web.jpg | | SHA-256 | `13b562b63f802079…` | ## 为什么收进「水彩」 - 入选依据：馆藏元数据中的 `q=watercolor` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.watercolor.172894`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.watercolor` - 图像分析：[[analysis.watercolor.172894]] "
    },
    {
@@ -1249,7 +1525,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "medium.watercolor",
+      "note": "Géricault watercolour; rapid wash and motion"
+     }
+    ],
     "text": " # Fighting Horses ![[99-attachments/references-v2/watercolor/110565.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Théodore Géricault (French, 1791–1824) | | 年代 | c. 1820 | | 类型/技法 | Drawing · watercolor over graphite | | 尺寸 | 1212 × 893 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1929.13 | | 原图 | https://openaccess-cdn.clevelandart.org/1929.13/1929.13_web.jpg | | SHA-256 | `b4b9bcd74150dac2…` | ## 为什么收进「水彩」 - 入选依据：馆藏元数据中的 `q=watercolor` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.watercolor.110565`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.watercolor` - 图像分析：[[analysis.watercolor.110565]] "
    },
    {
@@ -1264,7 +1546,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "medium.watercolor",
+      "note": "Hopper watercolour; hard edges and flat washes"
+     }
+    ],
     "text": " # Lighthouse Village (also known as Cape Elizabeth) ![[99-attachments/references-v2/watercolor/173965.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | Edward Hopper (American, 1882–1967) | | 年代 | 1929 | | 类型/技法 | Drawing · Watercolor with graphite and scraping on paper | | 尺寸 | 900 × 582 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1930.851 | | 原图 | https://openaccess-cdn.clevelandart.org/1930.851/1930.851_web.jpg | | SHA-256 | `0d0667267136619e…` | ## 为什么收进「水彩」 - 入选依据：馆藏元数据中的 `q=watercolor` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.watercolor.173965`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.watercolor` - 图像分析：[[analysis.watercolor.173965]] "
    },
    {
@@ -1279,7 +1567,13 @@
     "status": null,
     "grade": null,
     "synonyms": [],
-    "relations": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "medium.watercolor",
+      "note": "John Martin watercolour; dark wash and atmosphere"
+     }
+    ],
     "text": " # The Valley of the Tyne, My Native Country near Henshaw ![[99-attachments/references-v2/watercolor/159770.jpg]] | 项 | 值 | |---|---| | 机构 | Cleveland Museum of Art | | 作者 | John Martin (British, 1789–1854) | | 年代 | 1842 | | 类型/技法 | Drawing · watercolor, gouache and gum arabic with graphite underdrawing, sanding, and scraping | | 尺寸 | 900 × 434 px | | 许可 | **CC0-1.0 (Cleveland Museum of Art Open Access)** | | 来源 | https://clevelandart.org/art/1997.138 | | 原图 | https://openaccess-cdn.clevelandart.org/1997.138/1997.138_web.jpg | | SHA-256 | `543aaefd72e1be7e…` | ## 为什么收进「水彩」 - 入选依据：馆藏元数据中的 `q=watercolor` 匹配 + 类型/年代筛选 + 作者去重； - 这是一张**风格样本**，不是该风格的唯一代表； - 它是否真的支持本库总结的视觉规律，要等逐图分析（见 `analysis.watercolor.159770`）。 > [!warning] 证据状态 > 元数据已核对（作者/年代/许可/来源），但**视觉分析尚未完成**。 > 在 `visual_status` 变为 `observed` 之前，不要把这张图当作已证明的视觉证据。 ## 关联 - 风格：`medium.watercolor` - 图像分析：[[analysis.watercolor.159770]] "
    }
   ],
@@ -1319,6 +1613,180 @@
      }
     ],
     "text": " # 水彩 · Watercolour > [!abstract] 识别签名 > 纸白参与构图、颜色透明叠出、边缘有水痕/沉淀、没有厚白、笔触被纸纹咬住。 > 如果靠白颜料提亮、所有边缘一样光滑，它更像水粉/丙烯/数字绘画。 ## 1. 核心视觉规律 1. **纸白是最高明度**：亮部常是留白。 2. **透明叠色**：两层颜色互相可见，叠出第三色。 3. **水痕/花边**：湿画法软边，干后出现水线。 4. **颗粒沉淀**：群青、生赭等矿物色沉入纸纹。 5. **纸纹**：粗/中/细纹决定笔触毛边。 6. **干刷飞白**：少水干笔在粗纸上留下断续痕迹。 7. **不可逆**：少修改，保留下笔后果。 8. **哑光/轻/透**：光从纸面反射，不是颜料表面。 ## 2. 技法与画面后果 | 技法 | 做法 | 视觉后果 | 常见失败 | |---|---|---|---| | 湿画法 | 湿纸落色 | 软边、扩散、雾/天空 | 糊成一片 | | 干画法 | 干纸落色 | 硬边、结构 | 边缘太死 | | 干刷 | 少水干笔 | 飞白、粗糙、速度 | 像彩铅 | | 叠染 | 薄色多层 | 透明加深 | 发灰 | | 留白 | 不画/留白液 | 硬/软高光 | 白得生硬 | | 提白 | 湿擦/刮 | 亮部修正 | 伤纸 | | 颗粒 | 矿物色 | 纸纹斑点 | 像数字噪点 | ## 3. 色彩/光影/空间 - **色彩**：透明叠色；湿时饱和、干后变浅 10–20%；阴影用冷透明色，不用黑。 - **光影**：光来自纸白；阴影能看见下层颜色；高光可硬可软。 - **空间**：前景干画/细节，远景湿画/淡色；空气透视自然；留白是构图。 - **造型**：形体靠明度块，线条可断、可不闭合；人物肤色靠叠染，不要平涂。 - **材质**：粗纹/中纹/细纹纸；棉浆沉、木浆亮；表面哑光。 ## 4. 适合 / 不适合 **适合**：记忆、童年、雨雾海、脆弱/短暂/告别、自然观察、城市速写、旅行手帐、抒情场景。 **不适合**：重工业/金属/厚重黑暗奇幻、高精度可修改商业插画、极黑极厚暗部、信息图、塑料霓虹赛博（除非混合媒介）。 ## 5. 相近媒介差异 | 媒介 | 共同 | 关键差异 | |---|---|---| | 水墨 | 水、纸、透明 | 水墨讲墨的浓淡/笔法/一笔成型；水彩讲彩色叠染 | | 水粉 | 水、纸 | 水粉不透明可覆盖；水彩透明靠纸白 | | 丙烯 | 水、薄涂 | 丙烯干后不溶、可厚涂；水彩可重新激活 | | 数字水彩 | 模拟水痕 | 数字可撤销/均匀；真实水彩有纸纹/沉淀/不可逆 | ## 6. 可组合 / 冲突 **可组合**：水彩 + 钢笔线（线负责结构，水彩负责光色）；水彩 + 彩铅（细节）；水彩 + 拼贴（硬边/材料对比）；水彩"
+   },
+   {
+    "id": "medium.gouache",
+    "type": "媒介卡",
+    "title": "水粉",
+    "title_en": "Gouache",
+    "path": "50-knowledge-base/04-mediums/gouache.md",
+    "style_type": "medium",
+    "style_id": null,
+    "evidence": "E0",
+    "status": "legacy-migrated",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [],
+    "text": " # 水粉 · Gouache > [!warning] 占位卡 > 本卡只有定义，没有本库参考图、逐图观察和提示词验证。E0/D，不得优先推荐。 ## 与水彩的差异 | 维度 | 水彩 | 水粉 | |---|---|---| | 透明性 | 透明，靠纸白 | 不透明，可覆盖 | | 提亮 | 留白 | 加白/浅色 | | 修改 | 难 | 较易 | | 表面 | 哑光、薄 | 哑光、可厚 | | 边缘 | 水痕/软边 | 硬边/平涂 | ## 提示词（占位） `opaque gouache, matte flat colour, visible brush, can overpaint, no paper-white reserve` ## 状态 E0/D：无图、无观察、无 Prompt 验证；下一批补 6–12 张 CC0 图。 "
+   },
+   {
+    "id": "medium.ink-wash",
+    "type": "媒介卡",
+    "title": "水墨",
+    "title_en": "Ink Wash",
+    "path": "50-knowledge-base/04-mediums/ink-wash.md",
+    "style_type": "medium",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [
+     "ink wash",
+     "水墨",
+     "墨画",
+     "sumi-e",
+     "shuimo"
+    ],
+    "relations": [
+     {
+      "type": "SIMILAR_TO",
+      "target": "medium.watercolor",
+      "note": "都靠水/纸/透明；水墨用墨的浓淡与笔法，水彩用彩色叠染"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.unclosed-contour",
+      "note": "写意/减笔常以断线、留白提示结构"
+     }
+    ],
+    "text": " # 水墨 · Ink Wash > [!abstract] 识别签名 > 墨分浓淡、笔有中锋/侧锋、纸/绢渗化、留白参与构图、书法性用笔。 > 不是“黑白水彩”，也不是“把颜色去饱和”。 ## 1. 核心视觉规律 1. **墨色分层**：焦/浓/重/淡/清（“五墨”），靠水与墨比例。 2. **笔法**：中锋（圆厚）、侧锋（宽薄）、逆锋（毛涩）、飞白（干笔）。 3. **渗化**：纸/绢吸水，墨边缘有软/硬、毛/光。 4. **留白**：不画的地方是雾/水/天/气，不是“没画完”。 5. **书写性**：一笔成形，少修改；枝干/衣纹像写字。 6. **干湿并置**：湿笔铺面，干笔提骨。 7. **印章/题跋**：构图的色块/文字，不只是签名。 ## 2. 技法与后果 | 技法 | 做法 | 后果 | |---|---|---| | 泼墨 | 大量墨/水 | 大面积渗化，偶发 | | 破墨 | 湿墨上叠不同浓度 | 墨色互相破开 | | 积墨 | 干后反复叠加 | 厚重、层次多 | | 飞白 | 干笔快扫 | 毛涩、速度 | | 减笔 | 少笔提示 | 靠观者补全 | | 工笔 | 细线+层层渲染 | 精细、装饰 | ## 3. 色彩/光影/空间 - 色彩：墨+纸/绢底色；可加少量矿物色（青绿/赭石/朱砂）。 - 光影：无固定光源；靠墨的浓淡与留白。 - 空间：散点/高远/平远；空白推远；不依赖线性透视。 - 造型：写意可夸张/简化；工笔重形准。 - 材质：宣纸/绢；墨粒沉积；老化发褐。 ## 4. 适合 / 不适合 **适合**：山水、花鸟、文人、禅、记忆、雾/雨、留白、书法性动态。 **不适合**：需要强立体/真实皮肤/金属高光；需要全信息可读的信息图；霓虹/赛博（除非混合）。 ## 5. 参考图与污染说明 - 代表：`143462`（Ink Flowers）、`145430`（Ink Plum）。 - 对比：`329340/126219/107189/141931/153723/144216` 是欧洲淡彩/素描， **不是水墨**；保留为“wash drawing 对比”，不参与水墨特征统计。 - 这 6 张标 `reference_role: comparison`，不计入代表图。 ## 6. 综合提示词（去名字） **中文** ```text 水墨画在宣纸/绢上：墨分焦浓重淡清，湿笔铺面、干笔提骨；枝干中锋/侧锋转换， 有飞白与顿挫；花瓣/远山用淡墨或留白；大面积空白是雾/水/气；无固定光源； 墨边缘有渗化，纸/绢有纤维与老化；少量赭石/花青作辅助色；书写性用笔，一笔成形。 ``` **English** ```text ink wash on xuan paper or silk, five tones from charred black to"
+   },
+   {
+    "id": "medium.collage",
+    "type": "媒介卡",
+    "title": "拼贴",
+    "title_en": "Collage",
+    "path": "50-knowledge-base/04-mediums/collage.md",
+    "style_type": "medium",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.flat-plane",
+      "note": "拼贴天然是平面色块/硬边"
+     }
+    ],
+    "text": " # 拼贴 · Collage ## 识别签名 - 不同材料/印刷网点的边界可见； - 剪口/撕边/胶痕/重叠； - 透视/比例/光源不统一； - 图像意义靠并置，不靠绘画统一。 ## 适用 梦境、记忆断裂、政治讽刺、城市噪音、身份拼装、实验动画。 ## 不适用 需要统一光源/真实体积的写实场景；儿童向的柔和叙事（除非刻意反差）。 ## 提示词 `analog collage, cut paper and found photographs, visible scissor edges and glue, mismatched print halftones, abrupt scale shifts, flat overlapping planes, no unified perspective` ## 限制词 `seamless 3D render, unified lighting, photoreal composite, airbrush, no material edges` ## 证据状态 E1/D：有可靠定义，无本库参考图与逐图分析；不得标 A/B。 "
+   }
+  ],
+  "techniques": [
+   {
+    "id": "technique.wet-in-wet",
+    "type": "技法卡",
+    "title": "水彩湿画法",
+    "title_en": "Watercolour Wet-in-Wet",
+    "path": "50-knowledge-base/04-mediums/wet-in-wet.md",
+    "style_type": "technique",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "USES_MEDIUM",
+      "target": "medium.watercolor",
+      "note": "湿画法是水彩媒介的核心技法之一"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.wet-in-wet",
+      "note": "元素卡给出更一般的视觉描述"
+     }
+    ],
+    "text": " # 水彩湿画法 · Wet-in-Wet ## 定义与做法 纸先铺水/先铺湿色，再落色；纸的湿度、颜料浓度、倾斜角度决定扩散。可在湿面上加水/颜料制造 bloom/backrun。 ## 可观察特征 - 边缘软、无硬线；颜色由浓到淡； - 颜料被水推开形成花边/水线； - 相邻颜色在湿面融合； - 干后颜色变浅，边缘留一圈细线； - 纸纹决定扩散方向。 ## 适用 / 不适用 **适合**：天空、雾、雨、水面、记忆、梦、柔软过渡。 **不适合**：建筑硬边、精密结构、需要完全可控的商业插画。 ## 提示词 `wet-in-wet watercolour, soft blooming edges, pigment bleeding into damp paper, water marks/backruns, paper tooth, colours drying lighter, no hard outline` ## 限制词 `hard vector edge, uniform gradient, oil impasto, plastic surface, no paper texture` ## 证据状态 - 参考：Turner 131338（observed）、Burchfield 173962（pending）等； - 观察：1 张；提示词未生成验证；等级 C/E2。 "
+   },
+   {
+    "id": "technique.three-render-two",
+    "type": "技法卡",
+    "title": "三渲二",
+    "title_en": "3D-to-2D / Cel-Shaded 3D",
+    "path": "50-knowledge-base/10-animation/three-render-two.md",
+    "style_type": "technique",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [
+     "三渲二",
+     "3D to 2D",
+     "cel-shaded 3D",
+     "卡通渲染"
+    ],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.anime-cel",
+      "note": "赛璐璐是逐帧手绘/摄影合成；三渲二是三维几何+二维着色"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.flat-plane",
+      "note": "三渲二的核心是平面色块+硬边阴影"
+     },
+     {
+      "type": "CONFLICTS_WITH",
+      "target": "element.impasto",
+      "note": "厚涂笔触与三渲二的干净色块通常冲突，除非做风格化混合"
+     }
+    ],
+    "text": " # 三渲二 · 3D-to-2D > [!abstract] 定义 > 三维提供**稳定的几何、透视、摄像机和运动**；二维提供**色块、描边、有限帧率、手绘瑕疵**。 > 判断是不是三渲二，不看“像不像二维”，而看： > **阴影是不是硬边色阶、描边是否随视角变化、运动是否过于顺滑、材质是否被简化为色块。** ## 1. 识别签名 1. **硬边/阶梯阴影**：明暗交界是清晰色阶，不是连续渐变。 2. **描边**：外轮廓/内轮廓线，粗细可能随距离变化；有时只在外轮廓。 3. **平涂色块**：皮肤/衣服/头发被简化为 2–4 个色阶。 4. **高光形状化**：头发/眼睛的高光是几何形，不是写实反射。 5. **运动太顺**：三维插值导致动作过于平滑，需要抽帧/改曲线。 6. **摄像机自由**：可以复杂运镜，但画面仍是二维语言。 7. **材质简化**：布料/金属/皮肤被压成色块+少量纹理。 ## 2. 与纯二维的差异 | 维度 | 三渲二 | 纯二维 | |---|---|---| | 几何 | 三维模型，透视稳定 | 逐帧绘制，透视可变形 | | 运动 | 骨骼/插值，易过顺 | 手绘节奏，可夸张 | | 线条 | 着色器描边，随视角 | 手绘线，粗细自由 | | 阴影 | 色阶/硬边，可自动 | 手绘色块，可破形 | | 材质 | 简化贴图 | 手绘纹理 | | 修改 | 改参数/模型 | 重画 | | 风险 | “像游戏过场” | “像flash/廉价” | ## 3. 关键参数（提示词可转译） - **色阶数**：2 阶（最卡通）/ 3 阶（常见）/ 4 阶（更写实）。 - **描边**：外轮廓 only / 内外都有 / 粗细随距离 / 颜色（黑/深棕/彩色）。 - **帧率**：12fps（有限）/ 24fps（顺滑）/ 抽帧（2 拍 3）。 - **高光**：几何形/无高光/手绘高光。 - **阴影色**：冷紫/暖褐/纯色，不用黑。 - **材质**：纯色/渐变/手绘纹理/网点。 ## 4. 适用 / 不适用 **适合**：赛博都市、机甲、奇幻、游戏改编、需要复杂运镜的二维风动画、音乐 MV。 **不适合**：需要厚涂油画质感、需要真实皮肤/毛发、需要逐帧变形/夸张拉伸的纯手绘喜剧。 ## 5. 提示词 **中文** ```text 三渲二动画画面：三维几何与摄像机，二维色块着色；皮肤/衣服只有 2–3 个硬边色阶， 阴影是冷紫色块不是黑色；外轮廓有细描边，头发高光是几何形；材质简化为平涂+少量手绘纹理； 动作为有限帧率（12fps 感），但摄像机可以复杂运镜；整体干净、平面、图形化，不是写实 3D。 ``` **English** ```text 3D-to-2D cel-shaded animation, 3D geometry "
+   },
+   {
+    "id": "technique.comic-line",
+    "type": "技法卡",
+    "title": "漫画线描",
+    "title_en": "Comic Line Art",
+    "path": "50-knowledge-base/10-animation/comic-line.md",
+    "style_type": "technique",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.unclosed-contour",
+      "note": "断线/留白是漫画线的叙事工具"
+     }
+    ],
+    "text": " # 漫画线描 · Comic Line Art ## 识别签名 - 线有粗细/速度/压力变化； - 排线/网点/黑块组织明暗； - 轮廓可断、可越界； - 分格/对话框/视线引导叙事； - 人物比例可夸张，但结构自洽。 ## 适用 叙事插画、社论、儿童/成人漫画、分镜、海报。 ## 不适用 需要油画材质/厚涂/真实皮肤高光的写实场景。 ## 提示词 `comic line art, variable-width ink line, hatching and solid blacks, screentone, broken contour, expressive proportion, panel-aware composition, no uniform vector outline` ## 限制词 `uniform vector stroke, airbrush shading, photoreal 3D, oil impasto, no line variation` ## 证据状态 E1/D：无本库参考图与逐图分析；下一步从开放漫画档案取 6–12 张。 "
+   },
+   {
+    "id": "technique.papercut-animation",
+    "type": "技法卡",
+    "title": "剪纸动画",
+    "title_en": "Papercut Animation",
+    "path": "50-knowledge-base/10-animation/papercut-animation.md",
+    "style_type": "technique",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.flat-plane",
+      "note": "平面剪影/色块是核心"
+     }
+    ],
+    "text": " # 剪纸动画 · Papercut Animation ## 识别签名 - 人物是平面/关节偶，侧面或正面； - 剪口/纸毛/接缝可见； - 背景分层，前后景有真实距离； - 透光/背光/剪影； - 动作有逐帧的轻微抖动/替换痕迹。 ## 适用 寓言、民间故事、历史记忆、儿童/实验短片、舞台感。 ## 不适用 写实动作、复杂布料/毛发、真实皮肤。 ## 提示词 `paper cut-out animation, flat jointed character, visible scissor edge and paper fibre, layered side-on set, backlit silhouette, practical shadow, slight frame-by-frame stutter` ## 限制词 `photoreal 3D, volumetric skin, cloth simulation, seamless CGI, no material edge` ## 证据状态 E1/D：无本库参考图与逐图分析；不得标 S3/S4。 "
    }
   ],
   "composites": [
@@ -1395,7 +1863,15 @@
     "evidence": "E2",
     "status": "researched",
     "grade": "C",
-    "synonyms": [],
+    "synonyms": [
+     "呼吸",
+     "老宅",
+     "闪回",
+     "士兵",
+     "惊吓",
+     "创伤",
+     "触发"
+    ],
     "relations": [
      {
       "type": "SUITABLE_FOR",
@@ -1416,7 +1892,15 @@
     "evidence": "E2",
     "status": "researched",
     "grade": "C",
-    "synonyms": [],
+    "synonyms": [
+     "身份",
+     "镜子",
+     "透明",
+     "城市",
+     "疏离",
+     "异化",
+     "替身"
+    ],
     "relations": [
      {
       "type": "SUITABLE_FOR",
@@ -1437,7 +1921,15 @@
     "evidence": "E2",
     "status": "researched",
     "grade": "C",
-    "synonyms": [],
+    "synonyms": [
+     "雨夜",
+     "伞",
+     "独居",
+     "城市",
+     "人群",
+     "孤独",
+     "无人回应"
+    ],
     "relations": [
      {
       "type": "SUITABLE_FOR",
@@ -1458,7 +1950,17 @@
     "evidence": "E2",
     "status": "researched",
     "grade": "C",
-    "synonyms": [],
+    "synonyms": [
+     "失忆",
+     "母亲",
+     "海边",
+     "旧屋",
+     "照片",
+     "童年",
+     "回忆",
+     "遗忘",
+     "记忆"
+    ],
     "relations": [
      {
       "type": "SUITABLE_FOR",
@@ -1479,7 +1981,13 @@
     "evidence": "E2",
     "status": "researched",
     "grade": "C",
-    "synonyms": [],
+    "synonyms": [
+     "荒诞",
+     "会议",
+     "沙漠",
+     "循环",
+     "冷面"
+    ],
     "relations": [
      {
       "type": "SUITABLE_FOR",
@@ -1500,7 +2008,16 @@
     "evidence": "E2",
     "status": "researched",
     "grade": "C",
-    "synonyms": [],
+    "synonyms": [
+     "修道院",
+     "修士",
+     "神圣",
+     "仪式",
+     "金",
+     "偶像",
+     "信仰",
+     "祭坛"
+    ],
     "relations": [
      {
       "type": "SUITABLE_FOR",
@@ -1521,7 +2038,13 @@
     "evidence": "E2",
     "status": "researched",
     "grade": "C",
-    "synonyms": [],
+    "synonyms": [
+     "梦",
+     "超现实",
+     "变形",
+     "梦境",
+     "幻觉"
+    ],
     "relations": [
      {
       "type": "SUITABLE_FOR",
@@ -1542,7 +2065,16 @@
     "evidence": "E2",
     "status": "researched",
     "grade": "C",
-    "synonyms": [],
+    "synonyms": [
+     "母亲",
+     "死亡",
+     "丧失",
+     "遗物",
+     "空椅",
+     "告别",
+     "哀悼",
+     "葬礼"
+    ],
     "relations": [
      {
       "type": "SUITABLE_FOR",
@@ -1554,6 +2086,77 @@
    }
   ],
   "styles": [
+   {
+    "id": "style.byzantine",
+    "type": "风格深度卡",
+    "title": "拜占庭艺术",
+    "title_en": "Byzantine Art",
+    "path": "50-knowledge-base/03-style-dossiers/byzantine-dossier.md",
+    "style_type": "regional_tradition",
+    "style_id": null,
+    "evidence": "E3",
+    "status": "image-verified",
+    "grade": "C",
+    "synonyms": [
+     "Byzantine",
+     "拜占庭",
+     "icon painting",
+     "圣像画"
+    ],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.renaissance",
+      "note": "拜占庭用金底/反透视/象征光；文艺复兴用线性透视/自然光/解剖"
+     },
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.romanesque",
+      "note": "都重宗教图像/平面/象征；拜占庭更金底/更程式化"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.flat-plane",
+      "note": "金底与色块压平空间"
+     }
+    ],
+    "text": " # 拜占庭艺术 · Byzantine Art > [!abstract] 识别签名 > 不看名字，先看：**金底/金色背景 + 正面或四分之三圣像 + 拉长比例 + 杏仁眼/小嘴 + > 反透视/平面空间 + 金线勾衣 + 蛋彩龟裂**。 > 如果画面有统一消失点、自然皮肤高光、真实解剖，它就不是拜占庭。 ## 1. 识别签名 1. **金底**：金箔/金色背景压平空间；光不是从某处来，而是“神圣的光”。 2. **正面/程式化**：圣像正面或四分之三，目光直视/略偏；手势固定（祝福/指认）。 3. **拉长比例**：手指、鼻子、身体、脖子被拉长；不是解剖写实。 4. **杏仁眼/小嘴**：眼睛大而长，嘴小；面部表情克制。 5. **反透视/平面**：建筑/宝座向观者展开，不收敛到消失点。 6. **金线**：衣褶/光环/边缘用金线勾；不是油画明暗。 7. **矿物色**：朱红、群青、金、赭、白；色块平，少量 modeling。 8. **材质**：木板蛋彩、金箔、马赛克、壁画；龟裂/磨损可见。 ## 2. 历史来源 - 330 年君士坦丁堡建都；东罗马帝国基督教图像体系； - 726–843 圣像破坏运动后，圣像神学确立：图像是“窗户”，不是偶像； - 马赛克/壁画/木板圣像/象牙/珐琅；扩散到希腊、巴尔干、俄罗斯、意大利； - 1453 年君士坦丁堡陷落后，克里特/希腊/俄罗斯继续圣像传统。 ## 3. 代表作品（本库 4 张，CC0） | # | 作品 | 作者 | 年代 | 角色 | |---:|---|---|---|---| | 1 | Icon of the Mother of God and Infant Christ (Virgin Eleousa) | Angelos Akotantos | c.1425–50 | **代表**（已观察） | | 2 | Icon of the New Testament Trinity | 佚名 | c.1450 | 代表 | | 3 | Altar Front | 佚名 | c.540–600 | 代表（雕刻/装饰） | | 4 | Mold for a Eulogia Bread | 佚名 | 600s–900s | 技法/器物（非风格图） | > 只有 3 张代表；第 4 张是器物模具，标 `technique`，不计入风格特征统计。 ## 4. 核心视觉特征 1. 金底/金色光环；空间被压平。 2. 人物正面/程式化，目光与手势指向神圣。 3. 比例拉长（手指/鼻/身），解剖不写实。 4. 杏仁眼、小嘴、长鼻；表情克制。 5. 衣褶用金线/深线勾，色块平。 6. 反透视/多视点：建筑/宝座向观者打开。 7. 光象征化：面部有柔和 modeling，但没有统一光源。 8. 材质：蛋彩+金箔，龟"
+   },
+   {
+    "id": "style.impressionism",
+    "type": "风格深度卡",
+    "title": "印象派",
+    "title_en": "Impressionism",
+    "path": "50-knowledge-base/03-style-dossiers/impressionism-dossier.md",
+    "style_type": "historical_movement",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [
+     "Impressionism",
+     "印象主义",
+     "impressionist painting"
+    ],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.post-impressionism",
+      "note": "印象派让形体溶解在光里；后印象派用结构/象征/主观色重建形体"
+     },
+     {
+      "type": "SIMILAR_TO",
+      "target": "style.realism",
+      "note": "都画日常/外光；印象派更重瞬时色彩，现实主义更重社会观察"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "medium.watercolor",
+      "note": "外光/透明/纸白与水彩逻辑相通；但印象派多为油画"
+     }
+    ],
+    "text": " # 印象派 · Impressionism > [!abstract] 识别签名 > 不看名字，先看：**笔触是断开的、颜色是并置的、轮廓是溶解的、阴影是有颜色的、 > 光是某一天的某一刻**。如果所有边缘都清楚、阴影是黑/灰、颜色是调匀的， > 它更可能是学院派/写实主义。 ## 1. 识别签名 1. **断笔/碎笔**：短促、可见、方向不一的笔触；不是平滑过渡。 2. **光学混色**：纯色并置，让眼睛在远处混；不是先在调色板调匀。 3. **轮廓溶解**：形体边缘被光/空气吃掉；没有硬勾线。 4. **彩色阴影**：阴影用蓝/紫/绿，不是黑；暗部透明。 5. **外光**：天光/水面/雪地的高-key 色彩；阴影也亮。 6. **日常瞬间**：散步、划船、洗衣、咖啡馆、窗外一瞥。 7. **裁切/偏心**：像摄影一样切掉边缘，主体不一定在中心。 ## 2. 历史来源 - 1860s 法国，莫奈、雷诺阿、毕沙罗、西斯莱、德加、莫里索等； - 反对学院派的棕色调、平滑完成度、历史/神话题材； - 受外光写生、日本浮世绘的平面/裁切、摄影的瞬间影响； - 1874 年首次独立展览，评论家借莫奈《印象·日出》讥称“印象派”。 ## 3. 代表作品（本库 8 张，CC0） | # | 作品 | 作者 | 年代 | 角色 | |---:|---|---|---|---| | 1 | The Red Kerchief | Claude Monet | c.1868–73 | **代表**（已观察） | | 2 | Romaine Lacaux | Pierre-Auguste Renoir | 1864 | 代表 | | 3 | Frieze of Dancers | Edgar Degas | c.1895 | 代表 | | 4 | Edge of the Woods Near L'Hermitage | Camille Pissarro | 1879 | 代表 | | 5 | Banks of the Oise at Dawn | Louis Hayet | 1888 | 相邻（新印象派） | | 6 | Adeline Ravoux | Vincent van Gogh | 1890 | 相邻（后印象派） | | 7 | The Call | Paul Gauguin | 1902 | 相邻（后印象派） | | 8 | The Pigeon Tower at Bellevue | Paul Cézanne | 1890 | 相邻（后印象派） | > 8 张里只有 4 张是代表；另外 4 张保留作“印象派 vs 后印象派”比较。 > 这是 R2-B 修复后的诚实口径。 ## 4. 核心视觉特征 1. 笔触断开、可见、方向随形体/光走。 2. 颜色并置而非完全调"
+   },
    {
     "id": "style.baroque",
     "type": "风格深度卡",
@@ -1604,9 +2207,100 @@
      }
     ],
     "text": " # 巴洛克 · Baroque > [!abstract] 识别签名 > 不看名字，先看五件事： > **一束从画外打来的硬光**、**大片被压死的暗部**、**身体在扭/布在飞**、 > **对角线或螺旋把画面推向前**、**材料（肉、丝绒、金属、大理石）被光摸得很具体**。 > 如果画面均匀明亮、所有角落都清楚，它大概率不是巴洛克。 ## 1. 识别签名 1. **定向光**：一个主导光源从画外斜上方/侧面进入，方向可判断；不是环境漫射。 2. **暗部是结构**：暗不是“没画”，而是把次要信息压掉，只留下事件核心。 3. **运动**：身体扭转、手臂伸出、布褶翻卷、云/烟/水在动；静物也像刚被放下。 4. **对角线**：从左上到右下、或从右下到左上的主势；很少用文艺复兴式稳定三角。 5. **材料感**：皮肤有油润的高光，丝绒吸光，金属有窄高光，石头有重量。 6. **观看者位置**：人物常向画外伸手/看一眼，画面像舞台，观者像被点名。 7. **尺度与戏剧**：宗教/神话事件被放大到接近真人；日常题材也有“事件感”。 ## 2. 历史来源 - 约 1600 年起于罗马，回应宗教改革后的天主教图像需求：图像要**感动人、震慑人**， 而不只是“正确地叙述”。 - 两条主线： - **卡拉瓦乔式**：单一硬光、深暗背景、街头模特演圣徒，强调真实与暴力； - **卡拉奇/学院式**：古典构图、理想化人体、清晰叙事，强调可读与宏大。 - 17 世纪扩散到佛兰德斯（鲁本斯、凡·戴克）、荷兰（伦勃朗、维米尔）、 西班牙（委拉斯开兹）、法国（普桑、拉图尔），并与宫廷绝对主义、反宗教改革、 艺术市场一起变形。 - 18 世纪被洛可可的轻盈趣味取代；19 世纪又作为“戏剧性/材料性”的资源被浪漫主义重取。 ## 3. 代表作品与来源 本卡首选 8 张，全部来自 Cleveland Museum of Art Open Access（CC0）： | # | 作品 | 作者 | 年代 | 类型 | 本卡用途 | |---:|---|---|---|---|---| | 1 | The Crucifixion of Saint Andrew | Caravaggio | 1606–7 | 油画 | 硬光/深暗/对角线/暴力 | | 2 | Saint Peter Repentant | Georges de La Tour | 1645 | 油画 | 单烛光/静物/内省 | | 3 | Diana and Her Nymphs Departing for the Hunt | Peter Paul Rubens | c. 1615 | 油画 | 肉体/红布/运动/神话 | | 4 | A Genoese Lady with Her Child | Anthony van"
+   },
+   {
+    "id": "style.film-noir",
+    "type": "风格深度卡",
+    "title": "黑色电影",
+    "title_en": "Film Noir",
+    "path": "50-knowledge-base/03-style-dossiers/film-noir-dossier.md",
+    "style_type": "cinematic_style",
+    "style_id": null,
+    "evidence": "E1",
+    "status": "researched",
+    "grade": "D",
+    "synonyms": [
+     "film noir",
+     "黑色电影",
+     "noir"
+    ],
+    "relations": [
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.low-key",
+      "note": "低调照明是核心"
+     }
+    ],
+    "text": " # 黑色电影 · Film Noir > [!warning] 本卡尚未建立本库参考图集 > 电影剧照版权复杂；本卡目前 E1/D，只有可靠文本/电影研究，不得标 A/B 或 S3。 > 下一步只用公共领域/明确授权剧照，或建立外链索引而不下载。 ## 1. 识别签名 1. 黑白、低调、硬光；暗部大面积。 2. 百叶窗/栏杆/窗框投影切过人物/墙。 3. 城市夜景、雨、霓虹（后期彩色 noir）、烟雾。 4. 低角度/荷兰角/深焦；人物被框在门/窗/镜中。 5. 道德暧昧、宿命、旁白、蛇蝎美人/侦探。 6. 服装：风衣、软呢帽、香烟、枪。 7. 空间：办公室/公寓/酒吧/码头/车站；夜与雨。 ## 2. 光影参数 - 主光：硬、侧/顶，画外；大面积负补光。 - 暗部：60–90%，但保留轮廓/眼神光。 - 图案光：百叶窗/栅栏/树影投在人物/墙。 - 高光：烟/玻璃/湿路面/金属；小面积。 - 镜头：35–50mm，深焦；低角度。 ## 3. 色彩（黑白/彩色） - 黑白：银灰层次，黑不死、白不过曝。 - 彩色 neo-noir：青蓝/品红/钠黄，湿面反射；仍保留硬光/暗部。 ## 4. 适合 / 不适合 **适合**：犯罪、悬疑、背叛、宿命、城市孤独、调查、蛇蝎美人。 **不适合**：儿童、明亮喜剧、田园、纯抽象、需要全信息可读的广告。 ## 5. 综合提示词（去名字） **中文** ```text 黑白犯罪电影画面：低调硬光，暗部占 70%，百叶窗影切过人物与墙； 低角度/荷兰角，深焦，人物被门框/窗框/镜子框住；风衣/软呢帽/烟雾/湿路面； 高光只在烟、玻璃、金属上；银灰层次，黑不死白不过曝；城市夜景、雨、宿命感。 ``` **English** ```text black-and-white crime film still, low-key hard lighting, 70% shadow, venetian-blind shadows cutting across face and wall, low angle/dutch tilt, deep focus, figure framed by door/window/mirror, trench coat/fedora/smoke/wet street, highlights only on smoke, glass and metal, silver-grey tonality, night city, rain, fatalistic ``` ## 6. 限制词 ```text flat even lighting, high-key, pastel, sunny, clean digital, no shadow, HDR, full-colour neon everywhere, a"
+   },
+   {
+    "id": "style.ukiyo-e",
+    "type": "风格深度卡",
+    "title": "浮世绘",
+    "title_en": "Ukiyo-e",
+    "path": "50-knowledge-base/03-style-dossiers/ukiyo-e-dossier.md",
+    "style_type": "regional_tradition",
+    "style_id": null,
+    "evidence": "E2",
+    "status": "researched",
+    "grade": "C",
+    "synonyms": [
+     "ukiyo-e",
+     "浮世绘",
+     "江户木版画",
+     "Japanese woodblock print"
+    ],
+    "relations": [
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.shin-hanga",
+      "note": "浮世绘是江户/明治前期木版，强调平面与线；新版画是 20 世纪，吸收西方光影/ atmospheric perspective"
+     },
+     {
+      "type": "DIFFERS_FROM",
+      "target": "style.japonism",
+      "note": "日本主义是欧洲对浮世绘的回应/借用，不是浮世绘本身"
+     },
+     {
+      "type": "COMPATIBLE_WITH",
+      "target": "element.flat-plane",
+      "note": "平涂色块与清晰墨线是核心"
+     }
+    ],
+    "text": " # 浮世绘 · Ukiyo-e > [!abstract] 识别签名 > 不看名字，先看：**均匀细墨线 + 平涂色块 + 无投影 + 平面化空间 + 纸/木版纹理**。 > 如果画面有明显油画体积、真实皮肤高光、统一透视，它就不是浮世绘。 > 如果它是 20 世纪日本版画、带西方光影，它更可能是新版画/创作版画。 ## 1. 识别签名 1. **墨线**：均匀、细、连续的轮廓线；线条由版刻，不是手绘抖动。 2. **平涂**：色块均匀，少渐变；局部有 bokashi（刷版晕染）。 3. **无投影/少明暗**：人物/物体没有油画式体积阴影。 4. **平面空间**：靠位置、遮挡、大小推远；不用线性透视。 5. **图案**：和服/建筑/波浪/云有装饰性重复。 6. **裁切/竖幅**：常见竖幅、偏心、前景遮挡。 7. **题材**：美人、役者、风景、武士、鬼怪、市井。 8. **纸/版痕**：纸纹、压印、套色对位痕迹。 ## 2. 历史来源 - 江户（1603–1868）城市文化、印刷业、歌舞伎、游廓； - 早期墨摺/丹绘/红绘 → 锦绘（多色套印，1765 前后）； - 代表：春信（美人）、写乐（役者）、北斋/广重（风景）、国芳（武士/鬼怪）； - 19 世纪影响欧洲日本主义（Manet、Degas、Van Gogh、Cassatt、Toulouse-Lautrec）。 ## 3. 代表作品（本库 8 张，CC0） | # | 作品 | 作者 | 年代 | 角色 | |---:|---|---|---|---| | 1 | Young Woman Looking at a Pot of Pinks | Suzuki Harunobu | c.1767 | **代表**（已观察） | | 2 | Three Courtesans with a Client | Okumura Masanobu | early 1700s | 代表 | | 3 | The Strange Occurrence of Ukiyo Matahei | Utagawa Kuniyoshi | 1853 | 代表 | | 4 | Fisherman | Yamamoto Kanae | 1906 | 相邻（新版画/创作版画） | | 5 | In the Omnibus | Mary Cassatt | 1890–91 | 跨文化（Japonisme） | | 6 | The Jockey | Toulouse-Lautrec | 1899 | 跨文化（Japonisme） | | 7 | Dragon and Orchard | Arthur Wesley Dow | c.1908 | 跨文化（美国日本主义） | | 8 | An Alphabet: B is for Begg"
    }
   ],
   "prompts": [
+   {
+    "id": "prompt.ukiyo-e.161383.five",
+    "type": "提示词卡",
+    "title": "prompt.ukiyo-e.161383.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/ukiyo-e/161383-five.md",
+    "style_type": null,
+    "style_id": "style.ukiyo-e",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Dragon and Orchard · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`蓝绿色河口/湿地，浅色水道分叉，低山与树丛；平面色块，低饱和，纸边留白；无方向光；版画压印纹理` **English**：`blue-green estuary with pale branching channels, low hills and scrub, flat colour bands, low saturation, paper margin, no directional light, print impression texture` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、色彩组织、光影结构、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, colour organisation, light structure, brushwork/material and spatial logic of the analysed image; remove the specific figure, place and props.` ## C. 视觉元素 - 色：见 OBSERVED 的色彩条目 - 光：见 OBSERVED 的光影条目 - 材质/笔触：见 OBSERVED 的材质条目 - 形/线/空间：见 OBSERVED 的造型与构图条目 ## D. 跨主体迁移 **人物**：`将上述视觉语言用于一个人物，保留媒介/光/色/材质，不改成写实 3D。` **环境**：`将上述视觉语言用于一个空间/风景，保留同样的色阶、笔触与光。` **道具/动物**：`将上述视觉语言用于一个物件或动物，保留同样的材质反应与边缘。` ## E. 限制词 ```text photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only, no material evidence ``` ## 验证状态 - 观察：OBSERVED 完成 - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
+   },
+   {
+    "id": "prompt.ink-wash.145430.five",
+    "type": "提示词卡",
+    "title": "prompt.ink-wash.145430.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/ink-wash/145430-five.md",
+    "style_type": null,
+    "style_id": "style.ink-wash",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Ink Plum · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`墨梅，粗干从左上斜下，细枝与白花；大面积留白；湿笔/干笔/飞白；绢底老化；无方向光` **English**：`ink plum, thick branch sweeping down from upper left, thin twigs and pale blossoms, vast negative space, wet and dry brush, flying white, aged silk ground, no directional light` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、色彩组织、光影结构、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, colour organisation, light structure, brushwork/material and spatial logic of the analysed image; remove the specific figure, place and props.` ## C. 视觉元素 - 色：见 OBSERVED 的色彩条目 - 光：见 OBSERVED 的光影条目 - 材质/笔触：见 OBSERVED 的材质条目 - 形/线/空间：见 OBSERVED 的造型与构图条目 ## D. 跨主体迁移 **人物**：`将上述视觉语言用于一个人物，保留媒介/光/色/材质，不改成写实 3D。` **环境**：`将上述视觉语言用于一个空间/风景，保留同样的色阶、笔触与光。` **道具/动物**：`将上述视觉语言用于一个物件或动物，保留同样的材质反应与边缘。` ## E. 限制词 ```text photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only, no material evidence ``` ## 验证状态 - 观察：OBSERVED 完成 - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
+   },
    {
     "id": "prompt.baroque.148758.full",
     "type": "提示词卡",
@@ -1653,6 +2347,21 @@
     "text": " # 视觉元素提示词 · 分模块 ## 色彩模块 ```text warm black ground, deep umber, ochre flesh, lead white highlights, muted dark red accent, cool brown shadows, low overall saturation, small high-chroma warm lights, glazed transitions ``` ## 光影模块 ```text one hard raking light from upper left, deep layered shadows, narrow reflected light on the right side, no fill light, highlights on chest / knuckles / rope, background swallowed by dark ``` ## 材质模块 ```text oil on canvas, translucent glazes in shadows, slightly thicker paint in the lights, oily skin, matte rough wood, light-absorbing wool / linen, aged varnish warmth ``` ## 造型模块 ```text naturalistic anatomy, heavy body, drooping head, tense hands, shoulders pulled by rope, low viewpoint, body as a diagonal ``` ## 线条模块 ```text no contour line, edges from value contrast, soft shadow edges, hard highlight edges, broad visible brushwork in lights ``` ## 构图模块 ```text X-shaped diagonal armature, body as third diagonal, low viewpoint, figures cropped by bottom edge, visual weight on lit torso, dark repoussoir at lower corners ``` ## 空间模块 ```text shallow stage space, background flattened by darkness, faint horizon at lower right, no architectural detail, vie"
    },
    {
+    "id": "prompt.baroque.128842.five",
+    "type": "提示词卡",
+    "title": "prompt.baroque.128842.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/baroque/128842-five.md",
+    "style_type": null,
+    "style_id": "style.baroque",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Saint Peter Repentant · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`烛光下的老人，双手交握，头微仰；左侧公鸡与油灯；几乎全黑的背景；单一暖光；油画透明暗部与油润皮肤` **English**：`old man in candlelight, clasped hands, head tilted up, rooster and oil lamp at left, near-black background, single warm source, translucent oil shadows, oily skin` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、色彩组织、光影结构、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, colour organisation, light structure, brushwork/material and spatial logic of the analysed image; remove the specific figure, place and props.` ## C. 视觉元素 - 色：见 OBSERVED 的色彩条目 - 光：见 OBSERVED 的光影条目 - 材质/笔触：见 OBSERVED 的材质条目 - 形/线/空间：见 OBSERVED 的造型与构图条目 ## D. 跨主体迁移 **人物**：`将上述视觉语言用于一个人物，保留媒介/光/色/材质，不改成写实 3D。` **环境**：`将上述视觉语言用于一个空间/风景，保留同样的色阶、笔触与光。` **道具/动物**：`将上述视觉语言用于一个物件或动物，保留同样的材质反应与边缘。` ## E. 限制词 ```text photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only, no material evidence ``` ## 验证状态 - 观察：OBSERVED 完成 - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
+   },
+   {
     "id": "prompt.baroque.148758.transfer",
     "type": "提示词卡",
     "title": "prompt.baroque.148758.transfer",
@@ -1681,44 +2390,36 @@
     "synonyms": [],
     "relations": [],
     "text": " # 纯风格提示词 · 去主体/地点/故事 ## 中文 ```text 暗调油画，单一硬光从画外左上方射入，暗部占画面四分之三但保留暖褐层次； 亮部集中在皮肤、胸腹与手，油润半透明；暗部经罩染，透明偏冷褐； 主色为暖黑、深褐、赭石、铅白，局部暗红；没有轮廓线，边缘由明度差形成； 对角线结构，低视角，背景被暗部压平；笔触在亮部可见，整体高完成度； 情绪克制、沉重、带有被观看的紧张。 ``` ## English ```text dark oil painting, single hard light from off-frame upper left, three quarters of the canvas in warm-brown shadow with retained layering, lights concentrated on skin, chest and hands, oily and semi-transparent, shadows built with translucent glazes, warm black / deep umber / ochre / lead white with a muted dark red accent, no outline, edges formed by value contrast, diagonal structure, low viewpoint, background flattened by shadow, visible brushwork in the lights, high finish, restrained, heavy, tense with the feeling of being watched ``` ## 用途 把这段接在任意主体后面；它不包含人物、十字架、圣安德鲁、Caravaggio。 "
-   }
-  ],
-  "techniques": [
+   },
    {
-    "id": "technique.three-render-two",
-    "type": "技法卡",
-    "title": "三渲二",
-    "title_en": "3D-to-2D / Cel-Shaded 3D",
-    "path": "50-knowledge-base/10-animation/three-render-two.md",
-    "style_type": "technique",
-    "style_id": null,
-    "evidence": "E1",
-    "status": "researched",
-    "grade": "D",
-    "synonyms": [
-     "三渲二",
-     "3D to 2D",
-     "cel-shaded 3D",
-     "卡通渲染"
-    ],
-    "relations": [
-     {
-      "type": "DIFFERS_FROM",
-      "target": "style.anime-cel",
-      "note": "赛璐璐是逐帧手绘/摄影合成；三渲二是三维几何+二维着色"
-     },
-     {
-      "type": "COMPATIBLE_WITH",
-      "target": "element.flat-plane",
-      "note": "三渲二的核心是平面色块+硬边阴影"
-     },
-     {
-      "type": "CONFLICTS_WITH",
-      "target": "element.impasto",
-      "note": "厚涂笔触与三渲二的干净色块通常冲突，除非做风格化混合"
-     }
-    ],
-    "text": " # 三渲二 · 3D-to-2D > [!abstract] 定义 > 三维提供**稳定的几何、透视、摄像机和运动**；二维提供**色块、描边、有限帧率、手绘瑕疵**。 > 判断是不是三渲二，不看“像不像二维”，而看： > **阴影是不是硬边色阶、描边是否随视角变化、运动是否过于顺滑、材质是否被简化为色块。** ## 1. 识别签名 1. **硬边/阶梯阴影**：明暗交界是清晰色阶，不是连续渐变。 2. **描边**：外轮廓/内轮廓线，粗细可能随距离变化；有时只在外轮廓。 3. **平涂色块**：皮肤/衣服/头发被简化为 2–4 个色阶。 4. **高光形状化**：头发/眼睛的高光是几何形，不是写实反射。 5. **运动太顺**：三维插值导致动作过于平滑，需要抽帧/改曲线。 6. **摄像机自由**：可以复杂运镜，但画面仍是二维语言。 7. **材质简化**：布料/金属/皮肤被压成色块+少量纹理。 ## 2. 与纯二维的差异 | 维度 | 三渲二 | 纯二维 | |---|---|---| | 几何 | 三维模型，透视稳定 | 逐帧绘制，透视可变形 | | 运动 | 骨骼/插值，易过顺 | 手绘节奏，可夸张 | | 线条 | 着色器描边，随视角 | 手绘线，粗细自由 | | 阴影 | 色阶/硬边，可自动 | 手绘色块，可破形 | | 材质 | 简化贴图 | 手绘纹理 | | 修改 | 改参数/模型 | 重画 | | 风险 | “像游戏过场” | “像flash/廉价” | ## 3. 关键参数（提示词可转译） - **色阶数**：2 阶（最卡通）/ 3 阶（常见）/ 4 阶（更写实）。 - **描边**：外轮廓 only / 内外都有 / 粗细随距离 / 颜色（黑/深棕/彩色）。 - **帧率**：12fps（有限）/ 24fps（顺滑）/ 抽帧（2 拍 3）。 - **高光**：几何形/无高光/手绘高光。 - **阴影色**：冷紫/暖褐/纯色，不用黑。 - **材质**：纯色/渐变/手绘纹理/网点。 ## 4. 适用 / 不适用 **适合**：赛博都市、机甲、奇幻、游戏改编、需要复杂运镜的二维风动画、音乐 MV。 **不适合**：需要厚涂油画质感、需要真实皮肤/毛发、需要逐帧变形/夸张拉伸的纯手绘喜剧。 ## 5. 提示词 **中文** ```text 三渲二动画画面：三维几何与摄像机，二维色块着色；皮肤/衣服只有 2–3 个硬边色阶， 阴影是冷紫色块不是黑色；外轮廓有细描边，头发高光是几何形；材质简化为平涂+少量手绘纹理； 动作为有限帧率（12fps 感），但摄像机可以复杂运镜；整体干净、平面、图形化，不是写实 3D。 ``` **English** ```text 3D-to-2D cel-shaded animation, 3D geometry "
+    "id": "prompt.byzantine.168322.five",
+    "type": "提示词卡",
+    "title": "prompt.byzantine.168322.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/byzantine/168322-five.md",
+    "style_type": null,
+    "style_id": "style.byzantine",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Icon of the Mother of God and Infant Christ (Virgin Eleousa) · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`金底圣母子，脸贴脸；深红披风与橙金圣婴；拉长的手指/鼻子；金箔龟裂；平面象征空间` **English**：`gold-ground Virgin and Child, cheek to cheek, deep red mantle and orange-gold child, elongated fingers and noses, cracked gold leaf, flat symbolic space` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、色彩组织、光影结构、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, colour organisation, light structure, brushwork/material and spatial logic of the analysed image; remove the specific figure, place and props.` ## C. 视觉元素 - 色：见 OBSERVED 的色彩条目 - 光：见 OBSERVED 的光影条目 - 材质/笔触：见 OBSERVED 的材质条目 - 形/线/空间：见 OBSERVED 的造型与构图条目 ## D. 跨主体迁移 **人物**：`将上述视觉语言用于一个人物，保留媒介/光/色/材质，不改成写实 3D。` **环境**：`将上述视觉语言用于一个空间/风景，保留同样的色阶、笔触与光。` **道具/动物**：`将上述视觉语言用于一个物件或动物，保留同样的材质反应与边缘。` ## E. 限制词 ```text photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only, no material evidence ``` ## 验证状态 - 观察：OBSERVED 完成 - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
+   },
+   {
+    "id": "prompt.watercolor.131338.five",
+    "type": "提示词卡",
+    "title": "prompt.watercolor.131338.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/watercolor/131338-five.md",
+    "style_type": null,
+    "style_id": "style.watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Flüelen, from the Lake of Lucerne · 五类反推 > `PROMPT_DESIGNED`：根据逐图观察重建，不是原作提示词；未做生成验证。 ## A. 完整画面 **中文**：`湖港全景，陡崖与远城，船与人；巨大云层开口；暖黄与灰蓝；水彩湿画；纸白高光；大气透视` **English**：`lake harbor panorama, cliff and distant town, boats and tiny figures, vast opening in storm clouds, warm yellow against grey-blue, watercolour wet-in-wet, paper-white highlights, atmospheric depth` ## B. 纯风格（去主体） **中文**：`保持该图的媒介、色彩组织、光影结构、笔触/材质与空间，不保留具体人物/地点/道具。` **English**：`keep the medium, colour organisation, light structure, brushwork/material and spatial logic of the analysed image; remove the specific figure, place and props.` ## C. 视觉元素 - 色：见 OBSERVED 的色彩条目 - 光：见 OBSERVED 的光影条目 - 材质/笔触：见 OBSERVED 的材质条目 - 形/线/空间：见 OBSERVED 的造型与构图条目 ## D. 跨主体迁移 **人物**：`将上述视觉语言用于一个人物，保留媒介/光/色/材质，不改成写实 3D。` **环境**：`将上述视觉语言用于一个空间/风景，保留同样的色阶、笔触与光。` **道具/动物**：`将上述视觉语言用于一个物件或动物，保留同样的材质反应与边缘。` ## E. 限制词 ```text photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name, style label only, no material evidence ``` ## 验证状态 - 观察：OBSERVED 完成 - 提示词：PROMPT_DESIGNED - 跨主体：未生成验证 - 生成：NOT_RUN "
    }
   ],
   "analyses": [
@@ -1840,7 +2541,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Dragon and Orchard · 测量 ![[99-attachments/references-v2/ukiyo-e/161383.jpg]] > [!warning] 这不是完整的视觉分析 > 本页只有 **MEASURED（算法测量）**。主体、笔触方向、光源位置、空间关系等 > **OBSERVED** 字段尚未填写；在看到原图并逐项记录之前，不得把它当成已分析。 ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 691 × 893 px（0.774:1） | | 平均明度 | 144.0 / 255 | | RMS 对比度 | 47.3 | | 平均饱和度 | 0.169 | | 暗部面积（<64） | 1.3% | | 中间调（64–192） | 75.3% | | 高光（≥192） | 23.4% | | 主色（量化） | `#49595A` 24.0% `#899F9C` 23.2% `#728885` 20.4% `#EAD7C3` 20.4% `#5E716F` 8.5% `#D7CAB7` 3.5% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED（待填） - 主体： - 环境： - 光源位置/方向： - 笔触/材质： - 构图/空间： - 文字/签名： ## INFERRED（待填） ## INTERPRETED（待填） ## DESIGNED（待填） ## 关联 - 参考图：[[ref.ukiyo-e.161383]] - 风格：`style.ukiyo-e` "
+    "text": " # Dragon and Orchard · 逐图观察 ![[99-attachments/references-v2/ukiyo-e/161383.jpg]] > Arthur Wesley Dow, c.1908. OBSERVED 为直接看到的事实；INFERRED/INTERPRETED 明确标注。 ## MEASURED 平均明度 144.0；RMS 47.3；暗部 1.3%；高光 23.4% ## OBSERVED - 水域/湿地，浅色水道在深色水面分叉；远处低山，近景树丛/坡地。 - 平面化三段：天/水/地，靠色块而非透视推远。 - 灰蓝/灰绿/米白纸边；低饱和，色相接近，无强暖色。 - 树/坡地有深色块边缘，无细线；色块边缘略毛。 - 木版/胶版印刷感；平涂色块，纸纹/压印可见，边缘留白。 - 几乎无方向光，平光，靠明度块分层。 - **不确定**：版种（木版/石版/手工上色）；是否被裁切。 ## INFERRED 可能是木版/胶版或手工上色；色块分层印刷；受日本浮世绘/工艺美术影响的美国版画，不是日本浮世绘。 ## INTERPRETED 用有限色阶与平面色块构造风景；装饰性大于写实性；标题“Dragon and Orchard”与画面不直接对应，不能拿标题当观察。 ## DESIGNED - 五类提示词：[[prompt.ukiyo-e.161383.five]] ## 关联 - 参考图：[[ref.ukiyo-e.161383]] - 风格：`style.ukiyo-e` "
    },
    {
     "id": "analysis.ukiyo-e.152517",
@@ -1885,7 +2586,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Young Woman Looking at a Pot of Pinks · 测量 ![[99-attachments/references-v2/ukiyo-e/152481.jpg]] > [!warning] 这不是完整的视觉分析 > 本页只有 **MEASURED（算法测量）**。主体、笔触方向、光源位置、空间关系等 > **OBSERVED** 字段尚未填写；在看到原图并逐项记录之前，不得把它当成已分析。 ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 641 × 900 px（0.712:1） | | 平均明度 | 156.7 / 255 | | RMS 对比度 | 23.9 | | 平均饱和度 | 0.248 | | 暗部面积（<64） | 0.7% | | 中间调（64–192） | 94.3% | | 高光（≥192） | 5.0% | | 主色（量化） | `#AB997E` 28.5% `#B9AB93` 25.9% `#BBA480` 18.8% `#887B65` 16.9% `#C6B9A5` 6.3% `#B4A386` 3.6% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED（待填） - 主体： - 环境： - 光源位置/方向： - 笔触/材质： - 构图/空间： - 文字/签名： ## INFERRED（待填） ## INTERPRETED（待填） ## DESIGNED（待填） ## 关联 - 参考图：[[ref.ukiyo-e.152481]] - 风格：`style.ukiyo-e` "
+    "text": " # Young Woman Looking at a Pot of Pinks · 逐图观察 ![[99-attachments/references-v2/ukiyo-e/152481.jpg]] ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 641 × 900 px（0.712:1） | | 平均明度 | 156.7 / 255 | | RMS 对比度 | 23.9 | | 平均饱和度 | 0.248 | | 暗部面积（<64） | 0.7% | | 中间调（64–192） | 94.3% | | 高光（≥192） | 5.0% | | 主色（量化） | `#AB997E` 28.5% `#B9AB93` 25.9% `#BBA480` 18.8% `#887B65` 16.9% `#C6B9A5` 6.3% `#B4A386` 3.6% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED - 女子穿条纹和服站在木廊上，低头看左下角盆栽石竹；左侧水面/鸢尾，右侧障子/廊柱。 - 空间：平面分层，水面/花/廊/人物并置；无线性透视，靠位置与遮挡。 - 色彩：淡黄/灰绿/墨线/少量红；低饱和，色块平涂。 - 线条：细而均匀的墨线勾轮廓；衣纹线条流畅，发型/五官精细。 - 材质：木版画，纸纹/压印可见；色块平，少量手工晕染。 - 光影：无方向光，平光；靠线与色块区分。 - **不确定**：具体版次/是否后期重印；印章/出版商。 ## INFERRED 可能为锦绘（多色木版）；线条由版刻，色块套印；局部手工晕染。 ## INTERPRETED 以“看花”的日常瞬间表现优雅；大面积空白/水面让时间变慢；身体曲线与衣纹是主要视觉节奏。 ## DESIGNED - 综合提示词见风格深度卡；未单独建 Prompt Card（S4 pending）。 ## 关联 - 参考图：[[ref.ukiyo-e.152481]] - 风格：`style.ukiyo-e` "
    },
    {
     "id": "analysis.ukiyo-e.136225",
@@ -1945,7 +2646,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Ink Plum · 测量 ![[99-attachments/references-v2/ink-wash/145430.jpg]] > [!warning] 这不是完整的视觉分析 > 本页只有 **MEASURED（算法测量）**。主体、笔触方向、光源位置、空间关系等 > **OBSERVED** 字段尚未填写；在看到原图并逐项记录之前，不得把它当成已分析。 ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 467 × 893 px（0.523:1） | | 平均明度 | 138.5 / 255 | | RMS 对比度 | 21.7 | | 平均饱和度 | 0.407 | | 暗部面积（<64） | 1.7% | | 中间调（64–192） | 95.6% | | 高光（≥192） | 2.7% | | 主色（量化） | `#9D8358` 33.2% `#A78C62` 20.8% `#AD9267` 20.1% `#826F4C` 13.6% `#C4A87A` 8.0% `#9E8B66` 4.5% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED（待填） - 主体： - 环境： - 光源位置/方向： - 笔触/材质： - 构图/空间： - 文字/签名： ## INFERRED（待填） ## INTERPRETED（待填） ## DESIGNED（待填） ## 关联 - 参考图：[[ref.ink-wash.145430]] - 风格：`medium.ink-wash` "
+    "text": " # Ink Plum · 逐图观察 ![[99-attachments/references-v2/ink-wash/145430.jpg]] > Peng Xu, late 1400s–early 1500s. OBSERVED 为直接看到的事实；INFERRED/INTERPRETED 明确标注。 ## MEASURED 平均明度 138.5；RMS 21.7；暗部 1.7%；中间调 95.6% ## OBSERVED - 一枝梅从左上斜下，粗黑树干、细枝、白色小花；无人物/建筑。 - 大面积空白，枝干偏左，右下留白；非对称。 - 墨黑/灰褐/米黄底；无彩色；花是留白/淡墨。 - 粗干湿笔/泼墨，细枝干笔/顿挫；粗细变化极大；枝干有飞白。 - 墨在绢/纸上；底色老化发褐；笔触边缘有渗透/沉积。 - 无方向光；靠墨的浓淡与留白。 - **不确定**：绢本还是纸本；是否后人添笔/修复。 ## INFERRED 可能为绢本水墨；粗干用湿笔/泼墨，细枝用干笔/中锋；花用留白/淡墨点。 ## INTERPRETED 书法性用笔、少胜多、空白是构图；花不画满，靠观者补全；老枝的“骨力”比花更重要。 ## DESIGNED - 五类提示词：[[prompt.ink-wash.145430.five]] ## 关联 - 参考图：[[ref.ink-wash.145430]] - 风格：`medium.ink-wash` "
    },
    {
     "id": "analysis.ink-wash.126219",
@@ -2125,7 +2826,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # The Red Kerchief · 测量 ![[99-attachments/references-v2/impressionism/135382.jpg]] > [!warning] 这不是完整的视觉分析 > 本页只有 **MEASURED（算法测量）**。主体、笔触方向、光源位置、空间关系等 > **OBSERVED** 字段尚未填写；在看到原图并逐项记录之前，不得把它当成已分析。 ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 723 × 900 px（0.803:1） | | 平均明度 | 84.7 / 255 | | RMS 对比度 | 30.7 | | 平均饱和度 | 0.103 | | 暗部面积（<64） | 28.8% | | 中间调（64–192） | 70.2% | | 高光（≥192） | 1.0% | | 主色（量化） | `#404140` 23.4% `#6C7170` 19.2% `#595954` 19.0% `#343636` 17.4% `#4E443F` 12.8% `#878F91` 8.1% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED（待填） - 主体： - 环境： - 光源位置/方向： - 笔触/材质： - 构图/空间： - 文字/签名： ## INFERRED（待填） ## INTERPRETED（待填） ## DESIGNED（待填） ## 关联 - 参考图：[[ref.impressionism.135382]] - 风格：`style.impressionism` "
+    "text": " # The Red Kerchief · 逐图观察 ![[99-attachments/references-v2/impressionism/135382.jpg]] ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 723 × 900 px（0.803:1） | | 平均明度 | 84.7 / 255 | | RMS 对比度 | 30.7 | | 平均饱和度 | 0.103 | | 暗部面积（<64） | 28.8% | | 中间调（64–192） | 70.2% | | 高光（≥192） | 1.0% | | 主色（量化） | `#404140` 23.4% `#6C7170` 19.2% `#595954` 19.0% `#343636` 17.4% `#4E443F` 12.8% `#878F91` 8.1% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED - 女子穿红色连帽斗篷站在窗外雪地，隔着一扇灰色木框玻璃窗看进来；窗内白色窗帘半掩。 - 空间：窗框/窗帘形成前景，女子在中景，雪地与树在背景；浅空间，玻璃反光。 - 色彩：灰蓝/灰白窗框与窗帘，女子红斗篷是唯一高饱和色；雪地冷白，树影灰绿。 - 线条：无轮廓线，窗框是硬直线；人物边缘靠色块。 - 材质：油画，笔触可见；窗帘/雪/木框用不同厚薄；玻璃有反光。 - 光影：阴天漫射光，无硬阴影；红斗篷在冷灰中跳出来。 - **不确定**：具体年份/是否室外写生；窗框是否后来重画。 ## INFERRED 可能为外光/窗边写生；红斗篷是刻意色彩强调；玻璃反光用薄色叠加。 ## INTERPRETED 用一扇窗把“亲近的人”隔在外面；红色是情感信号，不是装饰；冷灰让红更响。 ## DESIGNED - 综合提示词见风格深度卡；未单独建 Prompt Card（S4 pending）。 ## 关联 - 参考图：[[ref.impressionism.135382]] - 风格：`style.impressionism` "
    },
    {
     "id": "analysis.impressionism.128392",
@@ -2185,7 +2886,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Saint Peter Repentant · 测量 ![[99-attachments/references-v2/baroque/128842.jpg]] > [!warning] 这不是完整的视觉分析 > 本页只有 **MEASURED（算法测量）**。主体、笔触方向、光源位置、空间关系等 > **OBSERVED** 字段尚未填写；在看到原图并逐项记录之前，不得把它当成已分析。 ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 727 × 893 px（0.814:1） | | 平均明度 | 38.4 / 255 | | RMS 对比度 | 20.5 | | 平均饱和度 | 0.194 | | 暗部面积（<64） | 90.3% | | 中间调（64–192） | 9.5% | | 高光（≥192） | 0.1% | | 主色（量化） | `#272520` 24.1% `#151615` 16.9% `#1E1D1A` 16.8% `#191917` 16.3% `#382E27` 15.7% `#654B39` 10.1% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED（待填） - 主体： - 环境： - 光源位置/方向： - 笔触/材质： - 构图/空间： - 文字/签名： ## INFERRED（待填） ## INTERPRETED（待填） ## DESIGNED（待填） ## 关联 - 参考图：[[ref.baroque.128842]] - 风格：`style.baroque` "
+    "text": " # Saint Peter Repentant · 逐图观察 ![[99-attachments/references-v2/baroque/128842.jpg]] > Georges de La Tour, 1645. OBSERVED 为直接看到的事实；INFERRED/INTERPRETED 明确标注。 ## MEASURED 平均明度 38.4；RMS 20.5；暗部 90.3%；高光 0.1% ## OBSERVED - 老年男子坐在暗处，双手交握，头微仰看左上方；左侧桌上一只公鸡，下方油灯/烛台发暖光。 - 浅空间，背景近全黑；人物占 2/3，桌沿与灯在左下形成前景。 - 暖褐/黑/暗红；皮肤暖赭，衣袍深蓝黑；火光是唯一高饱和暖色。 - 无轮廓线，边缘靠明度差；手与脸最清楚。 - 油画暗部透明罩染，亮部油润；布/木/羽毛反光不同。 - 单一低强度暖光从左下/画外来，暗部 90%+，无补光。 - **不确定**：光源到底是油灯还是画外烛光；是否有签名。 ## INFERRED 可能为深色底+罩染；光源可能是画内油灯，也可能是画外烛光；公鸡对应彼得三次不认主的叙事。 ## INTERPRETED 用一束光把悔恨/惊讶从黑暗里切出来；公鸡与灯是叙事道具，不是装饰；暗部让时间变慢。 ## DESIGNED - 五类提示词：[[prompt.baroque.128842.five]] ## 关联 - 参考图：[[ref.baroque.128842]] - 风格：`style.baroque` "
    },
    {
     "id": "analysis.baroque.135661",
@@ -2290,7 +2991,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Icon of the Mother of God and Infant Christ (Virgin Eleousa) · 测量 ![[99-attachments/references-v2/byzantine/168322.jpg]] > [!warning] 这不是完整的视觉分析 > 本页只有 **MEASURED（算法测量）**。主体、笔触方向、光源位置、空间关系等 > **OBSERVED** 字段尚未填写；在看到原图并逐项记录之前，不得把它当成已分析。 ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 659 × 900 px（0.732:1） | | 平均明度 | 89.2 / 255 | | RMS 对比度 | 42.6 | | 平均饱和度 | 0.544 | | 暗部面积（<64） | 35.0% | | 中间调（64–192） | 62.5% | | 高光（≥192） | 2.5% | | 主色（量化） | `#3E2219` 21.8% `#9B794E` 20.1% `#7C4922` 17.8% `#866441` 17.2% `#5B2A1B` 14.6% `#B4A081` 8.6% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED（待填） - 主体： - 环境： - 光源位置/方向： - 笔触/材质： - 构图/空间： - 文字/签名： ## INFERRED（待填） ## INTERPRETED（待填） ## DESIGNED（待填） ## 关联 - 参考图：[[ref.byzantine.168322]] - 风格：`style.byzantine` "
+    "text": " # Icon of the Mother of God and Infant Christ (Virgin Eleousa) · 逐图观察 ![[99-attachments/references-v2/byzantine/168322.jpg]] > Angelos Akotantos, c.1425–50. OBSERVED 为直接看到的事实；INFERRED/INTERPRETED 明确标注。 ## MEASURED 平均明度 89.2；RMS 42.6；饱和 0.544；暗部 35.0% ## OBSERVED - 圣母抱圣婴，脸贴脸；圣母深红头巾/披风，圣婴橙金衣；头部金色光环/星饰。 - 无透视，金底压平空间；人物占满画面。 - 金/深红/橙/褐/少量蓝；金色高反射暖色，红色主色块。 - 轮廓清楚但不锐；衣褶用金线/深线勾；手指/鼻子拉长。 - 木板/蛋彩；金箔/金粉；表面龟裂、磨损、反光。 - 几乎无自然光；面部柔和体积，整体象征性光照。 - **不确定**：具体年代/产地；金箔是否后期修补。 ## INFERRED 蛋彩+金箔；程序化比例/手势；可能经后期修补。 ## INTERPRETED 正面/近景、金底、拉长比例、程序化手势、脸贴脸的情感；不是写实肖像，是可祈祷的图像。 ## DESIGNED - 五类提示词：[[prompt.byzantine.168322.five]] ## 关联 - 参考图：[[ref.byzantine.168322]] - 风格：`style.byzantine` "
    },
    {
     "id": "analysis.byzantine.128158",
@@ -2395,7 +3096,7 @@
     "grade": null,
     "synonyms": [],
     "relations": [],
-    "text": " # Flüelen, from the Lake of Lucerne · 测量 ![[99-attachments/references-v2/watercolor/131338.jpg]] > [!warning] 这不是完整的视觉分析 > 本页只有 **MEASURED（算法测量）**。主体、笔触方向、光源位置、空间关系等 > **OBSERVED** 字段尚未填写；在看到原图并逐项记录之前，不得把它当成已分析。 ## MEASURED（可复算） | 指标 | 值 | |---|---| | 尺寸 | 1263 × 772 px（1.636:1） | | 平均明度 | 171.0 / 255 | | RMS 对比度 | 36.8 | | 平均饱和度 | 0.323 | | 暗部面积（<64） | 0.0% | | 中间调（64–192） | 70.1% | | 高光（≥192） | 29.9% | | 主色（量化） | `#CDB58F` 22.6% `#967753` 20.8% `#E2CDA6` 15.9% `#A69781` 15.9% `#BF9D6A` 13.7% `#F4E5C2` 11.1% | > 测量方法：缩放到 160px 长边，sRGB 亮度 `0.2126R+0.7152G+0.0722B`； > 饱和度 `(max-min)/max`；主色用 PIL median-cut 量化 6 色。 > 这些数字只描述像素分布，不解释风格。 ## OBSERVED（待填） - 主体： - 环境： - 光源位置/方向： - 笔触/材质： - 构图/空间： - 文字/签名： ## INFERRED（待填） ## INTERPRETED（待填） ## DESIGNED（待填） ## 关联 - 参考图：[[ref.watercolor.131338]] - 风格：`medium.watercolor` "
+    "text": " # Flüelen, from the Lake of Lucerne · 逐图观察 ![[99-attachments/references-v2/watercolor/131338.jpg]] > J.M.W. Turner, 1845. OBSERVED 为直接看到的事实；INFERRED/INTERPRETED 明确标注。 ## MEASURED 平均明度 171.0；RMS 36.8；暗部 0%；高光 29.9% ## OBSERVED - 湖/港湾全景，左侧陡崖，远处城镇/教堂尖塔，右下角船与人。 - 大气透视强；前景水面/木筏，中景城镇，远景山与云；天空占一半以上。 - 暖黄/灰蓝/褐；云层中心乳白淡黄，边缘灰紫；水面反射暖光。 - 无硬轮廓；山崖/建筑较干，云/水湿画；纸纹可见。 - 水彩/淡彩，颜色薄透明，亮部靠纸白。 - 光源在云层后/上方，漫射，无单一硬光，暗部很浅。 - **不确定**：是否 later overpainted；是否混合淡彩。 ## INFERRED 可能是水彩+少量淡彩；云层用湿画法/提白；建筑用干笔。 ## INTERPRETED 用“光的开口”组织全景；人是尺度参照，不是叙事中心；崇高感来自天光与尺度差。 ## DESIGNED - 五类提示词：[[prompt.watercolor.131338.five]] ## 关联 - 参考图：[[ref.watercolor.131338]] - 风格：`style.watercolor` "
    },
    {
     "id": "analysis.watercolor.172894",

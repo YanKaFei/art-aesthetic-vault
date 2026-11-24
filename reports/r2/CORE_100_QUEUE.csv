@@ -1,0 +1,101 @@
+priority,batch,id,name_zh,name_en,domain,style_type,existing_slug,action,reference_plan,status
+1,1,style.baroque,巴洛克,Baroque,A,historical_movement,baroque,deepen,CMA+Met,S3-partial
+2,1,style.impressionism,印象派,Impressionism,A,historical_movement,impressionism,deepen,CMA+Met fix pollution,S2
+3,1,technique.wet-in-wet,水彩湿画法,Watercolour Wet-in-Wet,A,technique,new,new,CMA watercolour,S1
+4,1,style.ukiyo-e,浮世绘,Ukiyo-e,B,regional_tradition,ukiyo-e,deepen,CMA+Met fix pollution,S2
+5,1,technique.comic-line,漫画线描,Comic Line Art,B,technique,new,new,open comic archives,S1
+6,1,style.surrealism,超现实主义,Surrealism,C,historical_movement,surrealism,deepen,CMA+Met,S1
+7,1,style.metaphysical-art,形而上绘画,Metaphysical Painting,C,historical_movement,metaphysical-art,deepen,CMA+Met,S1
+8,1,technique.papercut-animation,剪纸动画,Papercut Animation,D,technique,new,new,open animation archives,S0
+9,1,medium.collage,拼贴,Collage,D,medium,new,new,CMA/Wikimedia,S0
+10,1,style.film-noir,黑色电影,Film Noir,E,cinematic_style,film-noir,deepen,PD film stills/Wikimedia,S1
+11,1,technique.three-render-two,三渲二,3D-to-2D,F,technique,new,research,open tech demos,S1
+12,1,style.byzantine,拜占庭艺术,Byzantine Art,G,regional_tradition,byzantine,deepen,CMA,S2
+13,2,style.post-impressionism,后印象派,Post-Impressionism,A,historical_movement,post-impressionism,deepen,CMA+Met,S2
+14,2,style.expressionism,表现主义,Expressionism,A,historical_movement,expressionism,deepen,CMA+Met,S1
+15,2,style.fauvism,野兽派,Fauvism,A,historical_movement,fauvism,deepen,CMA+Met,S1
+16,2,style.symbolism,象征主义,Symbolism,C,historical_movement,symbolism,deepen,CMA+Met,S1
+17,2,style.art-nouveau,新艺术运动,Art Nouveau,A,historical_movement,art-nouveau,deepen,CMA fix pollution,S2
+18,2,style.vienna-secession,维也纳分离派,Vienna Secession,A,historical_movement,vienna-secession,deepen,Met+Wikimedia,S1
+19,2,style.nabis,纳比派,Les Nabis,A,historical_movement,les-nabis,deepen,CMA+Met,S1
+20,2,style.tonalism,色调主义,Tonalism,A,historical_movement,tonalism,deepen,CMA+Met,S2
+21,2,style.luminism,发光主义,Luminism,A,historical_movement,luminism,deepen,CMA+Met,S2
+22,2,style.color-field,色域绘画,Color Field,A,visual_language,color-field,deepen,Met/Wikimedia,S1
+23,2,style.renaissance,文艺复兴,Renaissance,A,historical_movement,renaissance,deepen,CMA+Met,S2
+24,2,style.rococo,洛可可,Rococo,A,historical_movement,rococo,deepen,CMA+Met,S2
+25,2,style.realism,现实主义,Realism,A,historical_movement,realism,deepen,CMA+Met,S2
+26,2,style.ashcan-school,阿什坎学派,Ashcan School,A,historical_movement,ashcan-school,deepen,CMA+Met,S2
+27,2,technique.glazing,透明罩染,Glazing,A,technique,new,new,CMA oil paintings,S0
+28,2,technique.impasto,厚涂,Impasto,A,technique,new,new,CMA oil paintings,S0
+29,2,medium.gouache,水粉,Gouache,A,medium,new,new,CMA/Wikimedia,S0
+30,2,medium.oil,油画,Oil Painting,A,medium,new,new,CMA,S0
+31,3,technique.ligne-claire,清线派,Ligne Claire,B,technique,new,new,open comics,S0
+32,3,style.anime-cel,日式赛璐璐动画,Anime Cel,B,technique,anime-cel,deepen,open animation archives,S2
+33,3,style.shin-hanga,新版画,Shin-hanga,B,regional_tradition,shin-hanga,deepen,CMA+Met,S2
+34,3,technique.stop-motion-puppet,定格木偶动画,Stop-Motion Puppet,D,technique,new,new,open animation archives,S0
+35,3,technique.silhouette-animation,剪影动画,Silhouette Animation,D,technique,new,new,PD silhouettes,S0
+36,3,technique.ink-animation,水墨动画,Ink-Wash Animation,D,technique,new,new,open animation archives,S0
+37,3,technique.experimental-animation,实验动画,Experimental Animation,F,technique,new,new,open festival archives,S0
+38,3,style.art-brut,原生艺术,Art Brut,C,historical_movement,art-brut,deepen,open museum/Wikimedia,S1
+39,3,style.magic-realism,魔幻现实主义,Magic Realism,C,historical_movement,magic-realism,deepen,CMA+Met,S1
+40,3,style.neue-sachlichkeit,新客观主义,New Objectivity,C,historical_movement,new-objectivity,deepen,Met+Wikimedia,S1
+41,3,style.dreamcore,梦核,Dreamcore,C,descriptive_style,dreamcore,deepen,open web/CC0,S1
+42,3,style.gothic-subculture,哥特亚文化,Gothic Subculture,C,descriptive_style,gothic-subculture,deepen,Wikimedia,S1
+43,3,style.art-informel,无形式艺术,Art Informel,C,historical_movement,art-informel,deepen,CMA+Met,S1
+44,3,style.abstract-expressionism,抽象表现主义,Abstract Expressionism,C,historical_movement,abstract-expressionism,deepen,Met/Wikimedia,S1
+45,3,medium.assemblage,集合艺术,Assemblage,D,medium,new,new,CMA/Wikimedia,S0
+46,3,medium.mixed-media,综合材料,Mixed Media,D,medium,new,new,open archives,S0
+47,3,technique.frottage,拓印,Frottage,D,technique,new,new,open archives,S0
+48,3,technique.decalcomania,移印,Decalcomania,D,technique,new,new,open archives,S0
+49,3,technique.photogram,物影照片,Photogram,D,technique,new,new,CMA/Met photos,S0
+50,3,technique.cyanotype,蓝晒法,Cyanotype,D,technique,cyanotype,deepen,CMA+Met,S2
+51,3,technique.wet-plate,湿版摄影,Wet Plate Collodion,D,technique,wet-plate-collodion,deepen,Met/Wikimedia,S1
+52,3,medium.textile,纺织艺术,Textile Art,D,medium,new,new,CMA,S0
+53,3,medium.artist-book,艺术家书,Artist Book,D,medium,new,new,Met/Wikimedia,S0
+54,3,medium.zine,独立杂志,Zine,D,medium,new,new,open archives,S0
+55,3,medium.installation,装置艺术,Installation,D,medium,new,new,open archives,S0
+56,3,style.neorealism,意大利新现实主义,Italian Neorealism,E,cinematic_style,new,new,PD film stills,S0
+57,3,style.german-expressionist-film,德国表现主义电影,German Expressionist Film,E,cinematic_style,new,new,PD film stills,S0
+58,3,style.french-new-wave,法国新浪潮,French New Wave,E,cinematic_style,new,new,PD film stills,S0
+59,3,style.slow-cinema,慢电影,Slow Cinema,E,cinematic_style,new,new,licensed stills/index,S0
+60,3,style.poetic-realism,诗意现实主义,Poetic Realism,E,cinematic_style,new,new,PD film stills,S0
+61,4,style.documentary-photography,纪实摄影,Documentary Photography,E,visual_language,documentary-photography,deepen,Met/CMA,S2
+62,4,style.street-photography,街头摄影,Street Photography,E,visual_language,street-photography,deepen,Met/CMA,S1
+63,4,style.fashion-editorial,时尚编辑摄影,Fashion Editorial,E,visual_language,fashion-editorial,deepen,licensed index,S1
+64,4,style.polaroid-film,宝丽来与胶片,Polaroid & Film,E,medium,polaroid-film,deepen,Wikimedia,S2
+65,4,technique.cinemascope,宽银幕,Cinemascope,E,technique,new,new,PD stills/index,S0
+66,4,technique.handheld,手持摄影,Handheld Camera,E,technique,new,new,PD stills/index,S0
+67,4,technique.long-take,长镜头,Long Take,E,technique,new,new,PD stills/index,S0
+68,4,technique.low-key-lighting,低调照明,Low-Key Lighting,E,technique,new,new,PD stills/CMA,S0
+69,4,style.particle-art,粒子艺术,Particle Art,F,descriptive_style,new,new,open generative art,S0
+70,4,style.fluid-art,流体艺术,Fluid Art,F,descriptive_style,new,new,open generative art,S0
+71,4,style.generative-art,生成艺术,Generative Art,F,descriptive_style,new,new,open code art,S0
+72,4,style.glitch-art,故障艺术,Glitch Art,F,descriptive_style,new,new,open archives,S0
+73,4,style.vaporwave,蒸汽波,Vaporwave,F,descriptive_style,vaporwave,deepen,open web/CC0,S1
+74,4,style.cyberpunk,赛博朋克,Cyberpunk,F,descriptive_style,cyberpunk,deepen,open concept art,S1
+75,4,style.solarpunk,太阳朋克,Solarpunk,F,descriptive_style,solarpunk,deepen,open art,S1
+76,4,style.biopunk,生物朋克,Biopunk,F,descriptive_style,biopunk,deepen,open art,S1
+77,4,style.wasteland,废土风,Wasteland,F,descriptive_style,wasteland,deepen,open art,S1
+78,4,style.y2k,Y2K 千禧美学,Y2K Aesthetic,F,descriptive_style,y2k-aesthetic,deepen,open web,S1
+79,4,style.pixel-art,像素艺术,Pixel Art,F,visual_language,pixel-art,deepen,open game art,S2
+80,4,style.digital-art,数字艺术,Digital Art,F,descriptive_style,digital-art,deepen,open archives,S1
+81,4,technique.projection-mapping,投影映射,Projection Mapping,F,technique,new,new,open documentation,S0
+82,4,technique.data-visualization,数据可视化,Data Visualisation,F,technique,new,new,open datasets,S0
+83,4,medium.ink-wash,水墨,Ink Wash,G,medium,new,deepen,CMA done 2 rep,S3-partial
+84,4,style.gongbi,工笔重彩,Gongbi,G,regional_tradition,gongbi,deepen,Met+CMA,S2
+85,4,style.blue-green-landscape,青绿山水,Blue-Green Landscape,G,regional_tradition,blue-green-landscape,deepen,Met+CMA,S1
+86,4,style.dunhuang-murals,敦煌壁画,Dunhuang Murals,G,regional_tradition,dunhuang-murals,deepen,Wikimedia/open museum,S1
+87,4,style.tibetan-thangka,西藏唐卡,Tibetan Thangka,G,regional_tradition,tibetan-thangka,deepen,Met/Wikimedia,S1
+88,4,style.persian-miniature,波斯细密画,Persian Miniature,G,regional_tradition,persian-miniature,deepen,Met+CMA,S2
+89,4,style.mughal-miniature,莫卧儿细密画,Mughal Miniature,G,regional_tradition,mughal-miniature,deepen,Met+CMA,S2
+90,4,style.islamic-geometric,伊斯兰几何纹样,Islamic Geometric,G,regional_tradition,islamic-geometric,deepen,Met+CMA,S1
+91,4,style.korean-minhwa,韩国民画,Korean Minhwa,G,regional_tradition,korean-minhwa,deepen,Met/Wikimedia,S2
+92,4,style.aboriginal-dot,澳洲原住民点画,Aboriginal Dot Painting,G,regional_tradition,native-art,deepen,Wikimedia/open museum,S1
+93,4,style.african-textile,非洲纺织纹样,African Textile,G,regional_tradition,new,new,CMA/Wikimedia,S0
+94,4,style.chinese-literati,中国文人画,Chinese Literati Painting,G,regional_tradition,new,new,Met+CMA,S0
+95,4,style.japanese-rimpa,琳派,Rimpa,G,regional_tradition,rimpa,deepen,Met+CMA,S1
+96,4,style.arabic-calligraphy,阿拉伯书法,Arabic Calligraphy,G,regional_tradition,arabic-calligraphy,deepen,Met+CMA,S1
+97,4,style.song-academic,宋代院体画,Song Academic Painting,G,regional_tradition,song-academic-painting,deepen,Met+CMA,S1
+98,4,medium.watercolor,水彩,Watercolour,A,medium,new,deepen,CMA done 8,S3-partial
+99,4,style.photorealism,照相写实主义,Photorealism,A,historical_movement,photorealism,deepen,CMA+Met,S1
+100,4,style.hyperrealism,超写实主义,Hyper-Realism,A,historical_movement,hyper-realism,deepen,licensed index,S1
