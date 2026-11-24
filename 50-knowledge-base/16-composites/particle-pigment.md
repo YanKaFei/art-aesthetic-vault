@@ -3,6 +3,7 @@ type: 复合风格
 id: composite.particle-pigment
 name_zh: "粒子 + 颜料解构"
 style_type: composite_style
+synonyms: ['流动颜料', '粒子', '颜料解构', '水彩颗粒']
 definition: "把颜料/墨的扩散拆成粒子/流体，同时保留纸纹/颗粒；不是“发光粒子特效”。"
 evidence_level: E1
 knowledge_status: researched

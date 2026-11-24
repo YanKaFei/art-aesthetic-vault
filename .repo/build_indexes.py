@@ -7,7 +7,7 @@ KB=os.path.join(ROOT,'50-knowledge-base')
 OUT=os.path.join(KB,'00-navigation')
 TYPES={'风格深度卡':'styles','媒介卡':'mediums','技法卡':'techniques','视觉元素':'elements',
        '叙事审美':'narratives','比较卡':'comparisons','复合风格':'composites',
-       '参考图':'references','图像分析':'analyses','提示词卡':'prompts','方法':'methods'}
+       '参考图':'references','图像分析':'analyses','提示词卡':'prompts','方法':'methods','Motion Reference Card':'motions'}
 def load():
     items=collections.defaultdict(list)
     for root,dirs,files in os.walk(KB):
@@ -35,7 +35,7 @@ def main():
     json.dump({'stats':stats,'items':items},open(os.path.join(OUT,'index.json'),'w'),ensure_ascii=False,indent=1)
     titles={'styles':'风格索引','mediums':'媒介索引','techniques':'技法索引','elements':'视觉元素索引',
             'narratives':'叙事需求索引','comparisons':'风格比较索引','composites':'复合风格索引',
-            'references':'参考图索引','analyses':'图像分析索引','prompts':'提示词索引','methods':'方法索引'}
+            'references':'参考图索引','analyses':'图像分析索引','prompts':'提示词索引','methods':'方法索引','motions':'Motion Reference 索引'}
     for k,v in items.items():
         lines=[f'# {titles.get(k,k)}','',f'> 自动生成，共 {len(v)} 条。不要手改；运行 `python3 .repo/build_indexes.py` 重建。','']
         if k=='references':

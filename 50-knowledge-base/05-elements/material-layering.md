@@ -4,6 +4,7 @@ id: element.material-layering
 name_zh: 材料叠层
 name_en: Material Layering
 element_type: material
+synonyms: ['手工材料', '材料叠层', '异常空间']
 definition: "不同材料/色层叠加，边缘/厚度/透明度可见。"
 evidence_level: E1
 knowledge_status: researched

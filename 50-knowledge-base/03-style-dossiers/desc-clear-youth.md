@@ -1,0 +1,29 @@
+---
+type: 风格深度卡
+id: desc.clear-youth
+name_zh: 清透青春
+name_en: Clear Youth
+style_type: descriptive_style
+definition: "清透青春：以单张 handraw 参考为基础的描述性视觉语言，不是历史流派。"
+evidence_level: E1
+knowledge_status: researched
+quality_grade: C
+source_image: "99-attachments/images/handraw/handraw-202.webp"
+updated: 2026-11-24
+---
+
+# 清透青春 · Clear Youth
+
+> 单样本研究；不能声称已确定整个风格的普遍规律。
+
+## 视觉特征
+- 蓝白/白鸽/柔光/清透
+
+## 纯风格提示词
+`clear youth, blue-white, white dove, soft light`
+
+## 限制
+`photoreal 3D, generic fantasy, HDR, artist name, style label only`
+
+## 关联
+- [[旧手绘50]]

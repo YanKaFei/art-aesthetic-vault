@@ -4,6 +4,7 @@ id: element.stable-subject-moving-environment
 name_zh: 主体稳定环境变化
 name_en: Stable Subject, Moving Environment
 element_type: motion
+synonyms: ['人物不变', '环境解构', '主体稳定']
 definition: "人物保持稳定，背景/空间/光不断变化。"
 evidence_level: E1
 knowledge_status: researched
