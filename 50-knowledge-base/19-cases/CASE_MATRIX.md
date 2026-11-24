@@ -65,4 +65,3 @@
 | 58 | 浮世绘 | 海浪卷走一封信 | `grief-loss` | `flat-plane/wet-in-wet` | defined |
 | 59 | 印象派 | 夏日河岸，朋友野餐，光斑 | `memory` | `wet-in-wet/dry-brush` | defined |
 | 60 | 印象派 | 火车站，蒸汽与人群 | `loneliness` | `wet-in-wet/film-grain` | defined |
-| 61 | 印象派 | 花园里最后一朵花 | `grief-loss` | `wet-in-wet/paper-fiber` | defined |
