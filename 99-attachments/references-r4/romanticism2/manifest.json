@@ -1,0 +1,34 @@
+[
+ {
+  "object_id": 150851,
+  "title": "Marie-Yolande de Fitz-James",
+  "artist": "Henri Fantin-Latour (French, 1836–1904)",
+  "date": "1867",
+  "type": "Painting",
+  "technique": "oil on fabric",
+  "institution": "Cleveland Museum of Art",
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "source_url": "https://clevelandart.org/art/1982.256",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1982.256/1982.256_web.jpg",
+  "local_path": "99-attachments/references-r4/romanticism2/150851.jpg",
+  "sha256": "e14192f7300d45de352271608f4184c9f2c861a940e8a9fb15440994bec548d5",
+  "width": 748,
+  "height": 893
+ },
+ {
+  "object_id": 161708,
+  "title": "The Oath of the Seven Chiefs against Thebes",
+  "artist": "Anne-Louis Girodet de Roucy-Trioson (French, 1767–1824)",
+  "date": "c. 1800",
+  "type": "Drawing",
+  "technique": "Black chalks and white chalk with stumping and erasing on light brown wove paper",
+  "institution": "Cleveland Museum of Art",
+  "license": "CC0-1.0 (Cleveland Museum of Art Open Access)",
+  "source_url": "https://clevelandart.org/art/2000.71",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2000.71/2000.71_web.jpg",
+  "local_path": "99-attachments/references-r4/romanticism2/161708.jpg",
+  "sha256": "516492a01481b6eef0ab039c126e70224de4a94974cdc18b5c99995dbbba6e18",
+  "width": 900,
+  "height": 613
+ }
+]

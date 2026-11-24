@@ -1,0 +1,15 @@
+surrealism 3
+collage 8
+papercut 8
+comic 8
+baroque2 8
+impressionism2 8
+watercolor2 8
+ukiyo2 8
+byzantine2 4
+Traceback (most recent call last):
+  File "/Users/coffee/Desktop/知识（能指）库/art-aesthetic-vault/.repo/fetch_cma_r4.py", line 78, in <module>
+    if __name__=='__main__': main()
+  File "/Users/coffee/Desktop/知识（能指）库/art-aesthetic-vault/.repo/fetch_cma_r4.py", line 77, in main
+    json.dump(rows,open(mf,'w'),ensure_ascii=False,indent=1); print(style,len(rows))
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/coffee/Desktop/知识（能指）库/art-aesthetic-vault/99-attachments/references-r4/artnouveau2/manifest.json'

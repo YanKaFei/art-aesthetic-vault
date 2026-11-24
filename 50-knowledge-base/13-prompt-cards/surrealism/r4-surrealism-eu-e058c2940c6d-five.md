@@ -1,0 +1,43 @@
+---
+type: 提示词卡
+id: prompt.r4.surrealism-eu.e058c2940c6d.five
+prompt_type: five-in-one
+reference_id: "ref.r4.surrealism-eu.e058c2940c6d"
+analysis_id: "analysis.r4.surrealism-eu.e058c2940c6d"
+style_id: style.surrealism
+verification: PROMPT_DESIGNED
+language: [zh, en]
+updated: 2026-11-24
+---
+
+# Clouds · 五类反推
+
+## A. 完整画面
+
+**中文**：`灰蓝白抽象地形，黄色眼睛，超现实`
+
+**English**：`grey-blue-white abstract terrain with a yellow eye, surreal`
+
+## B. 纯风格
+
+`keep medium, light/colour, brushwork/material and spatial logic; remove figure/place/props.`
+
+## C. 元素
+
+- 灰蓝/白抽象地形，中央一只黄色眼睛/生物。
+- 灰/蓝/白/黄；冷。
+- 油画/综合材料，肌理。
+
+## D. 跨主体
+
+**人物**：`same medium/light/colour/material, single figure, no photoreal 3D.`
+**环境**：`same language for a space/landscape, keep colour steps, brushwork and light.`
+**道具**：`same language for an object, keep material response and edge.`
+
+## E. 限制词
+
+`photoreal 3D, HDR, uniform digital gradient, plastic surface, generic concept art, artist name, director name, movie name`
+
+## 验证
+
+OBSERVED；PROMPT_DESIGNED；GENERATION NOT_RUN。

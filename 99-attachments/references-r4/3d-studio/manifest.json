@@ -1,0 +1,30 @@
+[
+ {
+  "object_id": "wing-it",
+  "title": "Wing It! still",
+  "artist": "Blender Studio",
+  "date": "2020s",
+  "type": "still",
+  "rights": "CC-BY-4.0",
+  "license": "CC-BY-4.0",
+  "institution": "Blender Studio",
+  "source_url": "https://studio.blender.org/films/wing-it/",
+  "image_url": "https://studio.blender.org/files/public/header/project/1c/60/1c60961bd2b161e546343de8022b05c9.jpg",
+  "local_path": "99-attachments/references-r4/3d-studio/wing-it.jpg",
+  "sha256": "8e887748f0eb5a8ac342d82cf94eeb0cc25d82e1db99dc82ce3b608353412f9f"
+ },
+ {
+  "object_id": "sprite-fright",
+  "title": "Sprite Fright still",
+  "artist": "Blender Studio",
+  "date": "2020s",
+  "type": "still",
+  "rights": "CC-BY-4.0",
+  "license": "CC-BY-4.0",
+  "institution": "Blender Studio",
+  "source_url": "https://studio.blender.org/films/sprite-fright/",
+  "image_url": "https://studio.blender.org/files/public/header/project/ff/3d/ff3d8a8048e767cbc92d6489404924b2.jpg",
+  "local_path": "99-attachments/references-r4/3d-studio/sprite-fright.jpg",
+  "sha256": "d4138acb0eb65c3c6dcb4d52f5b9d8a7d96d1928d3ea8d539470b25ca09f6db3"
+ }
+]
