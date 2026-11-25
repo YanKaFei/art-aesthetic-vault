@@ -25,7 +25,7 @@ def load():
             body=t[m.end():]
             items[key].append({'id':fm.get('id') or rel,'type':ty,'title':fm.get('name_zh') or fm.get('title') or fm.get('id') or fn[:-3],
                 'title_en':fm.get('name_en'),'path':rel,'style_type':fm.get('style_type'),
-                'style_id':fm.get('style_id'),'evidence':fm.get('evidence_level'),'status':fm.get('knowledge_status'),
+                'style_id':fm.get('style_id'),'evidence':fm.get('evidence_level'),'status':fm.get('knowledge_status'),'research_depth':fm.get('research_depth'),'prompt_evidence':fm.get('prompt_evidence'),
                 'grade':fm.get('quality_grade'),'synonyms':fm.get('synonyms') or [],'relations':fm.get('relations') or [],
                 'text':re.sub(r'\s+',' ',body)[:1200]})
     return items

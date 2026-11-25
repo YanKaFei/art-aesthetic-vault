@@ -5,8 +5,9 @@ name_zh: 颗粒色块
 name_en: Grainy Colour Block
 style_type: descriptive_style
 definition: "用有限的大色块与可见颗粒/纸纹组织画面，边缘偏硬，靠色块面积与冷暖对比，而不是细节塑造。"
-evidence_level: E2
-knowledge_status: image-verified
+research_depth: L1_SINGLE_SAMPLE
+evidence_level: E1
+knowledge_status: single-sample-observed
 quality_grade: C
 s6_status: S6_SELF_REVIEW
 generation_status: NOT_RUN

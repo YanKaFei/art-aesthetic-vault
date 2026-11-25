@@ -5,7 +5,8 @@ name_zh: "剪纸 + 实拍"
 style_type: composite_style
 definition: "平面剪纸人物/道具进入实拍空间；用阴影、景深、材质对比让两者同处一个世界。"
 evidence_level: E1
-knowledge_status: researched
+composite_status: COMPOSITE_DESIGNED
+knowledge_status: COMPOSITE_DESIGNED
 quality_grade: C
 updated: 2026-11-24
 ---

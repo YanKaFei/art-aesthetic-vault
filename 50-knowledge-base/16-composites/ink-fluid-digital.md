@@ -5,7 +5,8 @@ name_zh: "墨水扩散 + 数字流体"
 style_type: composite_style
 definition: "用水墨的笔法/墨韵作为输入，用数字流体/生成系统扩展其运动；保留“书写性”，不变成随机噪声。"
 evidence_level: E1
-knowledge_status: researched
+composite_status: COMPOSITE_DESIGNED
+knowledge_status: COMPOSITE_DESIGNED
 quality_grade: C
 updated: 2026-11-24
 ---
