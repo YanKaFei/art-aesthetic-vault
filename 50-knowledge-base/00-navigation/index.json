@@ -4,14 +4,14 @@
   "comparisons": 20,
   "methods": 11,
   "styles": 58,
-  "references": 136,
+  "references": 141,
   "mediums": 5,
   "techniques": 4,
   "composites": 4,
   "narratives": 35,
-  "prompts": 105,
+  "prompts": 110,
   "motions": 5,
-  "analyses": 136
+  "analyses": 141
  },
  "items": {
   "elements": [
@@ -2106,7 +2106,7 @@
     "grade": "C",
     "synonyms": [],
     "relations": [],
-    "text": " # 墨线水彩 · Ink-Line Watercolour > 单样本/少样本示范卡；不是历史流派定论。 ## 参考 - `handraw-044.webp` - `handraw-113.webp` - `handraw-137.webp` - `handraw-147.webp` - `handraw-184.webp` ## 观察到的共性 - 墨线粗细有变化；水彩透明叠色；色块可越界；纸白高光；边缘有水痕/软边。 ## 内部变体 - 044 怪趣童话；113 透明杂志；137 狂放东方；147 诗意都市；184 昭和咖啡馆。 ## 纯风格 · 简洁 `ink line + transparent watercolour, broken contour, off-register colour, paper white, wet soft edges, no opaque fill` ## 纯风格 · 详细 `black/brown ink line of varying weight, transparent watercolour washes, colour crossing the contour, reserved paper white, wet-in-wet soft edges, dry-brush texture, visible paper grain, flat atmospheric space` ## 五类主体（S6 文本审计） - **人物**：`a young botanist in a greenhouse, ink contour + transparent green washes, paper white` - **动物**：`a lean fox in reeds, broken ink line, transparent ochre washes, paper grain` - **室内**：`a narrow kitchen at dawn, ink line + pale blue/grey wash, off-register colour` - **室外**：`a rainy street, loose ink line + transparent grey-blue wash, white paper gaps` - **道具**：`a chipped teapot, ink contour, transparent brown wash, paper-white highlight` ## S6 审计 | 项 | 人物 | 动物 | 室内 | 室外 | 道具 | |---|---|---|---|---|---| | 媒介 | ✅ | ✅ | ✅ | ✅ | ✅ | | 线 | ✅ | ✅ | ✅ "
+    "text": " # 墨线水彩 · Ink-Line Watercolour > [!important] 证据修正 > 旧卡说“5 张参考、墨线+透明水彩”是过宽的。逐张读取后： > **只有 163795、132089、132090 是真正的 pen/black-ink + watercolour；** > 144221/170140 是 graphite/brush + watercolour 的 wash-dominant 邻近变体。 > 因此核心综合只用 3 张，未达到 8–12 张目标。 ## 一、参考图 ### 核心（pen-line + watercolour） - [[ref.inkline.163795]] 牛群/岩石，细灰黑线 + 淡蓝/灰绿/赭水彩。 - [[ref.inkline.132089]] 风暴中的精灵，棕黑细线/密集排线 + 橄榄/蓝灰/锈红。 - [[ref.inkline.132090]] 绿龙/树根，黑棕密集交叉线 + 绿/灰/褐水彩。 ### 邻近变体（wash-dominant，不是核心墨线） - [[ref.inkline.144221]] 洞穴框景，石墨/棕线 + 棕/蓝水彩。 - [[ref.inkline.170140]] 瀑布，石墨/笔线 + 棕/灰/蓝绿。 ## 二、逐图观察（L3） ### 163795 - 线：浅灰黑钢笔线勾岩石/牛群，线细而连续；岩石裂缝/暗部短排线，牛身线较柔。 - 色：淡蓝天空、灰绿岩壁、米白受光岩、赭褐牛、黄绿草地；纸白留高光。 - 材质：透明水彩薄层，无厚涂；线在色层上仍可见。 - 光：柔和日光，牛/石下淡影，无硬边阴影。 - 空间：前景牛群/岩石，中景崖壁，左侧远山/天空；浅纵深。 - 独特：白纸受光岩面与细线形成“线—纸—淡彩”三层。 ### 132089 - 线：棕黑钢笔极细；草地/树/云密集排线，人物线较柔；风用长曲线。 - 色：橄榄绿/赭/蓝灰/锈红；色层薄，纸/板底色透出。 - 材质：钢笔+水彩+刮白/白 gouache；细刮痕；线在色下。 - 光：风暴漫射，无硬影；人物亮度靠纸白/淡彩。 - 空间：前景人物/草，中景树/篱笆，远景风暴天空。 - 独特：云/草/衣摆同向，风的方向由线统一。 ### 132090 - 线：黑/棕钢笔密集，树根/龙鳞/岩石交叉排线；线粗细分层，暗部靠排线。 - 色：绿/灰/褐/黑；水彩薄，纸底色暖；白 gouache 点高光。 - 材质：钢笔+水彩+刮痕；高密度线/色；纸纹可见。 - 光：漫射，无明确光源；体积靠排线/色阶。 - 空间：前景龙/根，中景树/岩石，远景城堡；空间压缩。 - 独特：龙绿与根/石接近，靠线密度区分形体。 ## 三、多图共性（只从 3 张核心） | 特征 | 163795 | 132089 | 132090 | 结论 | "
    },
    {
     "id": "desc.chinese-fantasy",
@@ -2842,6 +2842,111 @@
    }
   ],
   "references": [
+   {
+    "id": "ref.inkline.132089",
+    "type": "参考图",
+    "title": "And Now They Never Meet in Grove or Green",
+    "title_en": null,
+    "path": "50-knowledge-base/11-references/ink-line-watercolor/132089.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "desc.ink-line-watercolor",
+      "note": "core pen-line + watercolour"
+     }
+    ],
+    "text": " # And Now They Never Meet in Grove or Green ![[99-attachments/references-r8/ink-line-watercolor/132089.jpg]] | 项 | 值 | |---|---| | 作者 | Arthur Rackham (British, 1867–1939) | | 年代 | 1908 | | 技法 | pen and black ink and watercolor with scraping and minute touches of white gouache on artist's illustration board | | 许可 | CC0-1.0 | | 来源 | https://clevelandart.org/art/1954.651 | - 分析：[[analysis.inkline.132089]] "
+   },
+   {
+    "id": "ref.inkline.170140",
+    "type": "参考图",
+    "title": "Waterfall between Chiavenna and Mount Splügen",
+    "title_en": null,
+    "path": "50-knowledge-base/11-references/ink-line-watercolor/170140.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "desc.ink-line-watercolor",
+      "note": "wash-dominant variant; graphite/brush line, not core pen-line"
+     }
+    ],
+    "text": " # Waterfall between Chiavenna and Mount Splügen ![[99-attachments/references-r8/ink-line-watercolor/170140.jpg]] | 项 | 值 | |---|---| | 作者 | Francis Towne (British, 1739/40–1816) | | 年代 | 1784 | | 技法 | watercolor with graphite, point of brushwork, and selective glazing | | 许可 | CC0-1.0 | | 来源 | https://clevelandart.org/art/2012.35 | - 分析：[[analysis.inkline.170140]] "
+   },
+   {
+    "id": "ref.inkline.144221",
+    "type": "参考图",
+    "title": "Vesuvius and the Bay of Naples from a Cave",
+    "title_en": null,
+    "path": "50-knowledge-base/11-references/ink-line-watercolor/144221.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "desc.ink-line-watercolor",
+      "note": "wash-dominant variant; graphite/brush line, not core pen-line"
+     }
+    ],
+    "text": " # Vesuvius and the Bay of Naples from a Cave ![[99-attachments/references-r8/ink-line-watercolor/144221.jpg]] | 项 | 值 | |---|---| | 作者 | Adolf von Heydeck (German, 1787–1856) | | 年代 | 1820 | | 技法 | watercolor with graphite; framing lines in pen and black ink | | 许可 | CC0-1.0 | | 来源 | https://clevelandart.org/art/1968.69 | - 分析：[[analysis.inkline.144221]] "
+   },
+   {
+    "id": "ref.inkline.163795",
+    "type": "参考图",
+    "title": "Leigh Tor Rocks at Poundsgate, near New Bridge on the Dart, Devon",
+    "title_en": null,
+    "path": "50-knowledge-base/11-references/ink-line-watercolor/163795.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "desc.ink-line-watercolor",
+      "note": "core pen-line + watercolour"
+     }
+    ],
+    "text": " # Leigh Tor Rocks at Poundsgate, near New Bridge on the Dart, Devon ![[99-attachments/references-r8/ink-line-watercolor/163795.jpg]] | 项 | 值 | |---|---| | 作者 | John White Abbott (British, 1763–1851) | | 年代 | 1800 | | 技法 | watercolor with pen and black ink and traces of graphite underdrawing | | 许可 | CC0-1.0 | | 来源 | https://clevelandart.org/art/2005.200 | - 分析：[[analysis.inkline.163795]] "
+   },
+   {
+    "id": "ref.inkline.132090",
+    "type": "参考图",
+    "title": "The Green Dragon",
+    "title_en": null,
+    "path": "50-knowledge-base/11-references/ink-line-watercolor/132090.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [
+     {
+      "type": "EXEMPLIFIED_BY",
+      "target": "desc.ink-line-watercolor",
+      "note": "core pen-line + watercolour"
+     }
+    ],
+    "text": " # The Green Dragon ![[99-attachments/references-r8/ink-line-watercolor/132090.jpg]] | 项 | 值 | |---|---| | 作者 | Arthur Rackham (British, 1867–1939) | | 年代 | 1910 | | 技法 | pen and black ink and watercolor on paper | | 许可 | CC0-1.0 | | 来源 | https://clevelandart.org/art/1954.652 | - 分析：[[analysis.inkline.132090]] "
+   },
    {
     "id": "ref.art-nouveau.155939",
     "type": "参考图",
@@ -6782,6 +6887,81 @@
   ],
   "prompts": [
    {
+    "id": "prompt.inkline.132089.five",
+    "type": "提示词卡",
+    "title": "prompt.inkline.132089.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/ink-line-watercolor/132089-five.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # And Now They Never Meet in Grove or Green · 五类反推 ## A. 完整画面 **中文**：`棕黑钢笔线极细，草地/树/云用密集排线，人物轮廓线较柔；风用长曲线。 橄榄绿/赭/蓝灰/锈红；色层薄，纸/板底色透出。 风暴漫射光，无硬影；人物亮度靠纸白/淡彩。` **English**：`pen/ink line with transparent watercolour, paper white, visible line under wash` ## B. 纯风格 `pen-and-ink line + transparent watercolour, line remains visible under/over wash, paper white, off-register colour, soft wet edges, no opaque fill` ## C. 元素 - 线：棕黑钢笔线极细，草地/树/云用密集排线，人物轮廓线较柔；风用长曲线。 - 色：橄榄绿/赭/蓝灰/锈红；色层薄，纸/板底色透出。 - 材质：钢笔+水彩+刮白/白 gouache；表面有细刮痕；线在色下。 - 光：风暴漫射光，无硬影；人物亮度靠纸白/淡彩。 - 空间：前景人物/草，中景树/篱笆，远景风暴天空；装饰性纵深。 ## D. 跨主体 `same pen-line + transparent wash for a figure, animal, interior, landscape, or object; keep line visibility and paper white` ## E. 限制 `opaque gouache, thick impasto, smooth vector line, no paper texture, photoreal 3D` ## 验证 L3 观察；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.inkline.163795.five",
+    "type": "提示词卡",
+    "title": "prompt.inkline.163795.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/ink-line-watercolor/163795-five.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Leigh Tor Rocks at Poundsgate, near New Bridge on the Dart, Devon · 五类反推 ## A. 完整画面 **中文**：`浅灰黑钢笔线勾岩石/牛群，线细而连续，岩石裂缝/暗部用短排线；牛身轮廓线较柔。 天空淡蓝水彩，岩壁灰绿/米白，牛群赭褐，草地黄绿；纸白留高光。 日光柔和，牛/石下有淡影；无硬边阴影。` **English**：`pen/ink line with transparent watercolour, paper white, visible line under wash` ## B. 纯风格 `pen-and-ink line + transparent watercolour, line remains visible under/over wash, paper white, off-register colour, soft wet edges, no opaque fill` ## C. 元素 - 线：浅灰黑钢笔线勾岩石/牛群，线细而连续，岩石裂缝/暗部用短排线；牛身轮廓线较柔。 - 色：天空淡蓝水彩，岩壁灰绿/米白，牛群赭褐，草地黄绿；纸白留高光。 - 材质：透明水彩薄层，纸白参与；无厚涂；线条在色层上仍可见。 - 光：日光柔和，牛/石下有淡影；无硬边阴影。 - 空间：前景牛群/岩石，中景崖壁，左侧远山/天空；浅纵深。 ## D. 跨主体 `same pen-line + transparent wash for a figure, animal, interior, landscape, or object; keep line visibility and paper white` ## E. 限制 `opaque gouache, thick impasto, smooth vector line, no paper texture, photoreal 3D` ## 验证 L3 观察；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.inkline.132090.five",
+    "type": "提示词卡",
+    "title": "prompt.inkline.132090.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/ink-line-watercolor/132090-five.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # The Green Dragon · 五类反推 ## A. 完整画面 **中文**：`黑/棕钢笔线密集，树根/龙鳞/岩石用交叉排线；线粗细分层，暗部靠排线。 绿/灰/褐/黑；水彩薄，纸底色暖；白 gouache 点高光。 漫射光，无明确光源；体积靠排线/色阶。` **English**：`pen/ink line with transparent watercolour, paper white, visible line under wash` ## B. 纯风格 `pen-and-ink line + transparent watercolour, line remains visible under/over wash, paper white, off-register colour, soft wet edges, no opaque fill` ## C. 元素 - 线：黑/棕钢笔线密集，树根/龙鳞/岩石用交叉排线；线粗细分层，暗部靠排线。 - 色：绿/灰/褐/黑；水彩薄，纸底色暖；白 gouache 点高光。 - 材质：钢笔+水彩+刮痕；高密度线/色；表面有纸纹。 - 光：漫射光，无明确光源；体积靠排线/色阶。 - 空间：前景龙/根，中景树/岩石，远景城堡；空间压缩。 ## D. 跨主体 `same pen-line + transparent wash for a figure, animal, interior, landscape, or object; keep line visibility and paper white` ## E. 限制 `opaque gouache, thick impasto, smooth vector line, no paper texture, photoreal 3D` ## 验证 L3 观察；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.inkline.170140.five",
+    "type": "提示词卡",
+    "title": "prompt.inkline.170140.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/ink-line-watercolor/170140-five.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Waterfall between Chiavenna and Mount Splügen · 五类反推 ## A. 完整画面 **中文**：`山崖/瀑布用石墨/笔线，线较软；岩石块面靠淡彩/排线。 棕/灰/蓝绿，瀑布留纸白；水彩薄层。 阴天柔光，瀑布/水面亮，岩壁暗。` **English**：`pen/ink line with transparent watercolour, paper white, visible line under wash` ## B. 纯风格 `pen-and-ink line + transparent watercolour, line remains visible under/over wash, paper white, off-register colour, soft wet edges, no opaque fill` ## C. 元素 - 线：山崖/瀑布用石墨/笔线，线较软；岩石块面靠淡彩/排线。 - 色：棕/灰/蓝绿，瀑布留纸白；水彩薄层。 - 材质：水彩+石墨+选择性罩染；纸白高光；无厚涂。 - 光：阴天柔光，瀑布/水面亮，岩壁暗。 - 空间：左崖/右瀑布/前景水，微小人物作尺度；深纵深。 ## D. 跨主体 `same pen-line + transparent wash for a figure, animal, interior, landscape, or object; keep line visibility and paper white` ## E. 限制 `opaque gouache, thick impasto, smooth vector line, no paper texture, photoreal 3D` ## 验证 L3 观察；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
+    "id": "prompt.inkline.144221.five",
+    "type": "提示词卡",
+    "title": "prompt.inkline.144221.five",
+    "title_en": null,
+    "path": "50-knowledge-base/13-prompt-cards/ink-line-watercolor/144221-five.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Vesuvius and the Bay of Naples from a Cave · 五类反推 ## A. 完整画面 **中文**：`洞穴边缘用石墨/棕线勾，内部岩石有排线；外景建筑/山用细线。 洞穴棕/赭，外景淡蓝/灰/白；水彩薄，纸白天空。 外景日光，洞穴暗框；明暗对比强。` **English**：`pen/ink line with transparent watercolour, paper white, visible line under wash` ## B. 纯风格 `pen-and-ink line + transparent watercolour, line remains visible under/over wash, paper white, off-register colour, soft wet edges, no opaque fill` ## C. 元素 - 线：洞穴边缘用石墨/棕线勾，内部岩石有排线；外景建筑/山用细线。 - 色：洞穴棕/赭，外景淡蓝/灰/白；水彩薄，纸白天空。 - 材质：水彩+石墨，外框黑墨线；无厚涂。 - 光：外景日光，洞穴暗框；明暗对比强。 - 空间：洞穴框架前景，建筑/树中景，维苏威/海湾远景。 ## D. 跨主体 `same pen-line + transparent wash for a figure, animal, interior, landscape, or object; keep line visibility and paper white` ## E. 限制 `opaque gouache, thick impasto, smooth vector line, no paper texture, photoreal 3D` ## 验证 L3 观察；PROMPT_DESIGNED；GENERATION NOT_RUN。 "
+   },
+   {
     "id": "prompt.art-nouveau.129371.five",
     "type": "提示词卡",
     "title": "prompt.art-nouveau.129371.five",
@@ -8435,6 +8615,81 @@
    }
   ],
   "analyses": [
+   {
+    "id": "analysis.inkline.132089",
+    "type": "图像分析",
+    "title": "analysis.inkline.132089",
+    "title_en": null,
+    "path": "50-knowledge-base/12-image-analysis/ink-line-watercolor/132089.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # And Now They Never Meet in Grove or Green · L3 逐图研究 ![[99-attachments/references-r8/ink-line-watercolor/132089.jpg]] > 原图 630×893 px；实际逐张读取。 ## OBSERVED - **主体**：棕黑钢笔线极细，草地/树/云用密集排线，人物轮廓线较柔；风用长曲线。 - **线条**：棕黑钢笔线极细，草地/树/云用密集排线，人物轮廓线较柔；风用长曲线。 - **色彩/色层**：橄榄绿/赭/蓝灰/锈红；色层薄，纸/板底色透出。 - **材质/表面**：钢笔+水彩+刮白/白 gouache；表面有细刮痕；线在色下。 - **光影**：风暴漫射光，无硬影；人物亮度靠纸白/淡彩。 - **空间/构图**：前景人物/草，中景树/篱笆，远景风暴天空；装饰性纵深。 ## INFERRED - 可能为钢笔/墨水 + 透明水彩（或石墨+水彩）分层；具体颜料/纸张无法从图确认。 - 线在色层下/上不一，可能先线后色或色后补线。 ## INTERPRETED - 线密度承担质感/体积；色层承担光/空气；纸白是最高明度。 - 不是“水彩加描边”，线/色/纸三者互相让位。 ## DESIGNED - [[prompt.inkline.132089.five]] ## 不确定 - 具体墨水/颜料/纸种；是否后期补线/刮白；扫描色偏。 ## 关联 - [[ref.inkline.132089]] "
+   },
+   {
+    "id": "analysis.inkline.170140",
+    "type": "图像分析",
+    "title": "analysis.inkline.170140",
+    "title_en": null,
+    "path": "50-knowledge-base/12-image-analysis/ink-line-watercolor/170140.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Waterfall between Chiavenna and Mount Splügen · L3 逐图研究 ![[99-attachments/references-r8/ink-line-watercolor/170140.jpg]] > 原图 900×692 px；实际逐张读取。 ## OBSERVED - **主体**：山崖/瀑布用石墨/笔线，线较软；岩石块面靠淡彩/排线。 - **线条**：山崖/瀑布用石墨/笔线，线较软；岩石块面靠淡彩/排线。 - **色彩/色层**：棕/灰/蓝绿，瀑布留纸白；水彩薄层。 - **材质/表面**：水彩+石墨+选择性罩染；纸白高光；无厚涂。 - **光影**：阴天柔光，瀑布/水面亮，岩壁暗。 - **空间/构图**：左崖/右瀑布/前景水，微小人物作尺度；深纵深。 ## INFERRED - 可能为钢笔/墨水 + 透明水彩（或石墨+水彩）分层；具体颜料/纸张无法从图确认。 - 线在色层下/上不一，可能先线后色或色后补线。 ## INTERPRETED - 线密度承担质感/体积；色层承担光/空气；纸白是最高明度。 - 不是“水彩加描边”，线/色/纸三者互相让位。 ## DESIGNED - [[prompt.inkline.170140.five]] ## 不确定 - 具体墨水/颜料/纸种；是否后期补线/刮白；扫描色偏。 ## 关联 - [[ref.inkline.170140]] "
+   },
+   {
+    "id": "analysis.inkline.144221",
+    "type": "图像分析",
+    "title": "analysis.inkline.144221",
+    "title_en": null,
+    "path": "50-knowledge-base/12-image-analysis/ink-line-watercolor/144221.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Vesuvius and the Bay of Naples from a Cave · L3 逐图研究 ![[99-attachments/references-r8/ink-line-watercolor/144221.jpg]] > 原图 1225×893 px；实际逐张读取。 ## OBSERVED - **主体**：洞穴边缘用石墨/棕线勾，内部岩石有排线；外景建筑/山用细线。 - **线条**：洞穴边缘用石墨/棕线勾，内部岩石有排线；外景建筑/山用细线。 - **色彩/色层**：洞穴棕/赭，外景淡蓝/灰/白；水彩薄，纸白天空。 - **材质/表面**：水彩+石墨，外框黑墨线；无厚涂。 - **光影**：外景日光，洞穴暗框；明暗对比强。 - **空间/构图**：洞穴框架前景，建筑/树中景，维苏威/海湾远景。 ## INFERRED - 可能为钢笔/墨水 + 透明水彩（或石墨+水彩）分层；具体颜料/纸张无法从图确认。 - 线在色层下/上不一，可能先线后色或色后补线。 ## INTERPRETED - 线密度承担质感/体积；色层承担光/空气；纸白是最高明度。 - 不是“水彩加描边”，线/色/纸三者互相让位。 ## DESIGNED - [[prompt.inkline.144221.five]] ## 不确定 - 具体墨水/颜料/纸种；是否后期补线/刮白；扫描色偏。 ## 关联 - [[ref.inkline.144221]] "
+   },
+   {
+    "id": "analysis.inkline.163795",
+    "type": "图像分析",
+    "title": "analysis.inkline.163795",
+    "title_en": null,
+    "path": "50-knowledge-base/12-image-analysis/ink-line-watercolor/163795.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # Leigh Tor Rocks at Poundsgate, near New Bridge on the Dart, Devon · L3 逐图研究 ![[99-attachments/references-r8/ink-line-watercolor/163795.jpg]] > 原图 1263×847 px；实际逐张读取。 ## OBSERVED - **主体**：浅灰黑钢笔线勾岩石/牛群，线细而连续，岩石裂缝/暗部用短排线；牛身轮廓线较柔。 - **线条**：浅灰黑钢笔线勾岩石/牛群，线细而连续，岩石裂缝/暗部用短排线；牛身轮廓线较柔。 - **色彩/色层**：天空淡蓝水彩，岩壁灰绿/米白，牛群赭褐，草地黄绿；纸白留高光。 - **材质/表面**：透明水彩薄层，纸白参与；无厚涂；线条在色层上仍可见。 - **光影**：日光柔和，牛/石下有淡影；无硬边阴影。 - **空间/构图**：前景牛群/岩石，中景崖壁，左侧远山/天空；浅纵深。 ## INFERRED - 可能为钢笔/墨水 + 透明水彩（或石墨+水彩）分层；具体颜料/纸张无法从图确认。 - 线在色层下/上不一，可能先线后色或色后补线。 ## INTERPRETED - 线密度承担质感/体积；色层承担光/空气；纸白是最高明度。 - 不是“水彩加描边”，线/色/纸三者互相让位。 ## DESIGNED - [[prompt.inkline.163795.five]] ## 不确定 - 具体墨水/颜料/纸种；是否后期补线/刮白；扫描色偏。 ## 关联 - [[ref.inkline.163795]] "
+   },
+   {
+    "id": "analysis.inkline.132090",
+    "type": "图像分析",
+    "title": "analysis.inkline.132090",
+    "title_en": null,
+    "path": "50-knowledge-base/12-image-analysis/ink-line-watercolor/132090.md",
+    "style_type": null,
+    "style_id": "desc.ink-line-watercolor",
+    "evidence": null,
+    "status": null,
+    "grade": null,
+    "synonyms": [],
+    "relations": [],
+    "text": " # The Green Dragon · L3 逐图研究 ![[99-attachments/references-r8/ink-line-watercolor/132090.jpg]] > 原图 611×893 px；实际逐张读取。 ## OBSERVED - **主体**：黑/棕钢笔线密集，树根/龙鳞/岩石用交叉排线；线粗细分层，暗部靠排线。 - **线条**：黑/棕钢笔线密集，树根/龙鳞/岩石用交叉排线；线粗细分层，暗部靠排线。 - **色彩/色层**：绿/灰/褐/黑；水彩薄，纸底色暖；白 gouache 点高光。 - **材质/表面**：钢笔+水彩+刮痕；高密度线/色；表面有纸纹。 - **光影**：漫射光，无明确光源；体积靠排线/色阶。 - **空间/构图**：前景龙/根，中景树/岩石，远景城堡；空间压缩。 ## INFERRED - 可能为钢笔/墨水 + 透明水彩（或石墨+水彩）分层；具体颜料/纸张无法从图确认。 - 线在色层下/上不一，可能先线后色或色后补线。 ## INTERPRETED - 线密度承担质感/体积；色层承担光/空气；纸白是最高明度。 - 不是“水彩加描边”，线/色/纸三者互相让位。 ## DESIGNED - [[prompt.inkline.132090.five]] ## 不确定 - 具体墨水/颜料/纸种；是否后期补线/刮白；扫描色偏。 ## 关联 - [[ref.inkline.132090]] "
+   },
    {
     "id": "analysis.art-nouveau.155939",
     "type": "图像分析",

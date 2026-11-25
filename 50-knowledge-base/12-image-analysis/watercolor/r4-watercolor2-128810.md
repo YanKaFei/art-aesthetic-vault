@@ -3,6 +3,7 @@ type: 图像分析
 id: analysis.r4.watercolor2.128810
 reference_id: "ref.r4.watercolor2.128810"
 style_id: medium.watercolor
+research_depth: L1_CONTACT_SHEET_OR_BATCH
 analysis_level: observed
 observed_status: complete
 inferred_status: partial

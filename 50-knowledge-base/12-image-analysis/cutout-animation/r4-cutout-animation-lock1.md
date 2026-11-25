@@ -3,6 +3,7 @@ type: 图像分析
 id: analysis.r4.cutout-animation.lock1
 reference_id: "ref.r4.cutout-animation.lock1"
 style_id: technique.papercut-animation
+research_depth: L1_CONTACT_SHEET_OR_BATCH
 analysis_level: measured-only
 observed_status: pending
 inferred_status: pending

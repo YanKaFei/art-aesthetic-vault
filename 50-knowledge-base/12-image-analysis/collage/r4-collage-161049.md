@@ -3,6 +3,7 @@ type: 图像分析
 id: analysis.r4.collage.161049
 reference_id: "ref.r4.collage.161049"
 style_id: medium.collage
+research_depth: L1_CONTACT_SHEET_OR_BATCH
 analysis_level: measured-only
 observed_status: pending
 inferred_status: pending

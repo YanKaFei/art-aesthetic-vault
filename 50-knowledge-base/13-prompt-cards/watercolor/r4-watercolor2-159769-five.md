@@ -5,6 +5,7 @@ prompt_type: five-in-one
 reference_id: "ref.r4.watercolor2.159769"
 analysis_id: "analysis.r4.watercolor2.159769"
 style_id: medium.watercolor
+prompt_evidence: TEMPLATE_DERIVED
 verification: PROMPT_DESIGNED
 language: [zh, en]
 updated: 2026-11-24

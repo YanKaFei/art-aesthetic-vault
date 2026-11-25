@@ -5,6 +5,7 @@ prompt_type: five-in-one
 reference_id: "ref.r4.realism2.155783"
 analysis_id: "analysis.r4.realism2.155783"
 style_id: style.realism
+prompt_evidence: TEMPLATE_DERIVED
 verification: PROMPT_DESIGNED
 language: [zh, en]
 updated: 2026-11-24

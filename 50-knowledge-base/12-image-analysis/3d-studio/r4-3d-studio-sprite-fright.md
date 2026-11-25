@@ -3,6 +3,7 @@ type: 图像分析
 id: analysis.r4.3d-studio.sprite-fright
 reference_id: "ref.r4.3d-studio.sprite-fright"
 style_id: technique.three-render-two
+research_depth: L1_CONTACT_SHEET_OR_BATCH
 analysis_level: measured-only
 observed_status: pending
 inferred_status: pending

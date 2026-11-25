@@ -3,6 +3,7 @@ type: 图像分析
 id: analysis.r4.papercut.141207
 reference_id: "ref.r4.papercut.141207"
 style_id: medium.papercut
+research_depth: L1_CONTACT_SHEET_OR_BATCH
 analysis_level: measured-only
 observed_status: pending
 inferred_status: pending

@@ -3,6 +3,7 @@ type: 图像分析
 id: analysis.r4.byzantine2.136862
 reference_id: "ref.r4.byzantine2.136862"
 style_id: style.byzantine
+research_depth: L1_CONTACT_SHEET_OR_BATCH
 analysis_level: observed
 observed_status: complete
 inferred_status: partial

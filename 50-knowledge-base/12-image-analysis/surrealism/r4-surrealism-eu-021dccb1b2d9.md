@@ -3,6 +3,7 @@ type: 图像分析
 id: analysis.r4.surrealism-eu.021dccb1b2d9
 reference_id: "ref.r4.surrealism-eu.021dccb1b2d9"
 style_id: style.surrealism
+research_depth: L1_CONTACT_SHEET_OR_BATCH
 analysis_level: observed
 observed_status: complete
 inferred_status: partial

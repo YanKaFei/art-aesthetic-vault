@@ -5,6 +5,7 @@ prompt_type: five-in-one
 reference_id: "ref.r4.surrealism-eu.021dccb1b2d9"
 analysis_id: "analysis.r4.surrealism-eu.021dccb1b2d9"
 style_id: style.surrealism
+prompt_evidence: TEMPLATE_DERIVED
 verification: PROMPT_DESIGNED
 language: [zh, en]
 updated: 2026-11-24
