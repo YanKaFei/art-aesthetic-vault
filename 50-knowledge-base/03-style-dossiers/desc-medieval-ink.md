@@ -4,7 +4,7 @@ id: desc.medieval-ink
 name_zh: 中世纪墨线与版画（原“中世纪暗黑墨线”）
 name_en: Medieval Ink and Print
 style_type: composite_historical_entry
-definition: "中世纪/早期现代线刻与墨线视觉入口：线条（木刻/铜版/手绘）承担结构、排线与灰度；暗黑只是部分样本效果，宗教怪诞是题材而非风格。基于 8 张核心 L3。"
+definition: "中世纪、晚期哥特及早期文艺复兴的线刻与墨线视觉入口：线条（木刻/铜版/手绘）承担结构、排线与灰度；暗黑只是部分样本效果，宗教怪诞是题材而非风格。基于 8 张核心 L3。"
 evidence_level: E3
 knowledge_status: image-verified
 quality_grade: B
@@ -21,6 +21,9 @@ updated: 2026-11-26
 > 原“中世纪暗黑墨线”把**时期、媒介、黑白、宗教怪诞、暗黑效果**混成一个风格。
 > 8 张核心中：7 张版画偏黑白，1 张手抄本明亮彩色；**“暗黑”不是必要条件**。
 > 保留 ID，显示名改为“中世纪墨线与版画”。
+> 8 张是**上位视觉知识入口**的研究样本，不代表单一同质风格已有 8 张代表图。
+> 木刻线/铜版排线各 3 张，属初步多样本；手绘色木刻/手抄本墨线各 1 张，标 `SINGLE_SAMPLE_VARIANT`。
+> 排线产生稳定或不稳定感是条件性观察；现代暗黑幻想保持 `COMPOSITE_DESIGNED`。
 
 ## 一、核心参考（8）
 
