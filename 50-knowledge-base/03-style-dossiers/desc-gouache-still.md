@@ -5,8 +5,10 @@ name_zh: 厚涂水粉
 name_en: Thick Gouache
 style_type: medium
 definition: "不透明水粉/厚涂：颜色可覆盖、表面哑光、笔触有厚度；靠色块和笔触塑形，不靠透明叠色。"
-evidence_level: E2
-knowledge_status: image-verified
+research_depth: L1_SINGLE_SAMPLE
+evidence_review: EVIDENCE_REVIEW_REQUIRED
+evidence_level: E1
+knowledge_status: single-sample-observed
 quality_grade: C
 s6_status: S6_SELF_REVIEW
 generation_status: NOT_RUN

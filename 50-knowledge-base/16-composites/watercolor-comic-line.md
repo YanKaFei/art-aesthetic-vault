@@ -5,6 +5,7 @@ name_zh: "水彩 + 漫画线描"
 style_type: composite_style
 synonyms: ['高饱和水彩', '漫画线条', '流动颜料', '水彩漫画']
 definition: "用漫画/速写的线负责结构，水彩负责光色与材质；线可以断、可以不贴色块边缘。"
+evidence_review: EVIDENCE_REVIEW_REQUIRED
 evidence_level: E1
 composite_status: COMPOSITE_DESIGNED
 knowledge_status: COMPOSITE_DESIGNED

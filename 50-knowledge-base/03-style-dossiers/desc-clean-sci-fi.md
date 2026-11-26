@@ -5,8 +5,10 @@ name_zh: 清线科幻
 name_en: Clean-Line Sci-Fi
 style_type: descriptive_style
 definition: "用干净等宽/微变化的线、平涂淡色和几何符号构造未来感；靠留白与图形，不靠写实渲染。"
-evidence_level: E2
-knowledge_status: image-verified
+research_depth: L1_SINGLE_SAMPLE
+evidence_review: EVIDENCE_REVIEW_REQUIRED
+evidence_level: E1
+knowledge_status: single-sample-observed
 quality_grade: C
 s6_status: S6_SELF_REVIEW
 generation_status: NOT_RUN

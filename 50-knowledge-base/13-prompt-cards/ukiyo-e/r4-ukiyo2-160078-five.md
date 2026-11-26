@@ -6,6 +6,7 @@ reference_id: "ref.r4.ukiyo2.160078"
 analysis_id: "analysis.r4.ukiyo2.160078"
 style_id: style.ukiyo-e
 prompt_evidence: TEMPLATE_DERIVED
+evidence_review: EVIDENCE_REVIEW_REQUIRED
 verification: PROMPT_DESIGNED
 language: [zh, en]
 updated: 2026-11-24

@@ -6,6 +6,7 @@ reference_id: "ref.r4.realism2.102578"
 analysis_id: "analysis.r4.realism2.102578"
 style_id: style.realism
 prompt_evidence: TEMPLATE_DERIVED
+evidence_review: EVIDENCE_REVIEW_REQUIRED
 verification: PROMPT_DESIGNED
 language: [zh, en]
 updated: 2026-11-24

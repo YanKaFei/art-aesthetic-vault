@@ -1,4 +1,5 @@
 ---
+evidence_review: EVIDENCE_REVIEW_REQUIRED
 type: 方法
 title: 六种风格的多图综合（R5）
 updated: 2026-11-24

@@ -6,6 +6,7 @@ reference_id: "ref.r4.baroque2.143784"
 analysis_id: "analysis.r4.baroque2.143784"
 style_id: style.baroque
 prompt_evidence: TEMPLATE_DERIVED
+evidence_review: EVIDENCE_REVIEW_REQUIRED
 verification: PROMPT_DESIGNED
 language: [zh, en]
 updated: 2026-11-24

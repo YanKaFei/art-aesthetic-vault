@@ -5,8 +5,10 @@ name_zh: 东方幻想墨线
 name_en: Eastern Fantasy Ink
 style_type: descriptive_style
 definition: "狂放/精细墨线 + 东方母题（狐/妖/楼阁/云）+ 红黑金/青绿；可写意可高密度。"
-evidence_level: E2
-knowledge_status: image-verified
+research_depth: L1_SINGLE_SAMPLE
+evidence_review: EVIDENCE_REVIEW_REQUIRED
+evidence_level: E1
+knowledge_status: single-sample-observed
 quality_grade: C
 s6_status: S6_SELF_REVIEW
 generation_status: NOT_RUN

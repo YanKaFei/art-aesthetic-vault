@@ -5,8 +5,10 @@ name_zh: 中世纪暗黑墨线
 name_en: Medieval Dark Ink
 style_type: descriptive_style
 definition: "厚重黑线、赭褐/灰黑、角盔/废墟/乌鸦等母题，带木刻/手抄本式的暗黑叙事；不是“哥特滤镜”。"
-evidence_level: E2
-knowledge_status: image-verified
+research_depth: L1_SINGLE_SAMPLE
+evidence_review: EVIDENCE_REVIEW_REQUIRED
+evidence_level: E1
+knowledge_status: single-sample-observed
 quality_grade: C
 s6_status: S6_SELF_REVIEW
 generation_status: NOT_RUN

@@ -5,8 +5,10 @@ name_zh: 上海月份牌
 name_en: Shanghai Calendar Poster
 style_type: descriptive_style
 definition: "上海月份牌：以单张 handraw 参考为基础的描述性视觉语言，不是历史流派。"
+research_depth: L1_SINGLE_SAMPLE
+evidence_review: EVIDENCE_REVIEW_REQUIRED
 evidence_level: E1
-knowledge_status: researched
+knowledge_status: single-sample-observed
 quality_grade: C
 source_image: "99-attachments/images/handraw/handraw-194.webp"
 updated: 2026-11-24

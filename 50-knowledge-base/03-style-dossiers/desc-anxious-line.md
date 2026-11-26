@@ -5,8 +5,10 @@ name_zh: 焦虑线描
 name_en: Anxious Line
 style_type: descriptive_style
 definition: "用抖动、密集、不均匀的黑线和高对比白底表现紧张/自嘲/失控；线本身是情绪，不是干净轮廓。"
-evidence_level: E2
-knowledge_status: image-verified
+research_depth: L1_SINGLE_SAMPLE
+evidence_review: EVIDENCE_REVIEW_REQUIRED
+evidence_level: E1
+knowledge_status: single-sample-observed
 quality_grade: C
 s6_status: S6_SELF_REVIEW
 generation_status: NOT_RUN

@@ -1,4 +1,5 @@
 ---
+evidence_review: EVIDENCE_REVIEW_REQUIRED
 type: 方法
 title: 风格内部变体（R6）
 updated: 2026-11-24

@@ -6,6 +6,7 @@ reference_id: "ref.r4.watercolor2.147393"
 analysis_id: "analysis.r4.watercolor2.147393"
 style_id: medium.watercolor
 prompt_evidence: TEMPLATE_DERIVED
+evidence_review: EVIDENCE_REVIEW_REQUIRED
 verification: PROMPT_DESIGNED
 language: [zh, en]
 updated: 2026-11-24

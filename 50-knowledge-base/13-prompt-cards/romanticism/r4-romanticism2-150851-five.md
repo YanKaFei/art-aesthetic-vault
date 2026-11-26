@@ -6,6 +6,7 @@ reference_id: "ref.r4.romanticism2.150851"
 analysis_id: "analysis.r4.romanticism2.150851"
 style_id: style.romanticism
 prompt_evidence: TEMPLATE_DERIVED
+evidence_review: EVIDENCE_REVIEW_REQUIRED
 verification: PROMPT_DESIGNED
 language: [zh, en]
 updated: 2026-11-24

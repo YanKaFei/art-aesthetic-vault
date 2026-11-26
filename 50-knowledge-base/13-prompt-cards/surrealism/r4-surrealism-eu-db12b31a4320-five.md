@@ -6,6 +6,7 @@ reference_id: "ref.r4.surrealism-eu.db12b31a4320"
 analysis_id: "analysis.r4.surrealism-eu.db12b31a4320"
 style_id: style.surrealism
 prompt_evidence: TEMPLATE_DERIVED
+evidence_review: EVIDENCE_REVIEW_REQUIRED
 verification: PROMPT_DESIGNED
 language: [zh, en]
 updated: 2026-11-24
