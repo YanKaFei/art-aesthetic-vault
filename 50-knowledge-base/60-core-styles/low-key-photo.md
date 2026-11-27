@@ -35,7 +35,8 @@ updated: 2026-11-27
 | P7 | 夜间车/房屋，单 practical 灯 | 17.5 | 96.1% | 0.3% | 24.9 |
 | P8 | 暗环境人脸，局部侧光 | 60.2 | 68.4% | 0.0% | 41.6 |
 
-> 测量：PIL `L` 直方图；mean/dark/bright/std 仅描述当前数字帧，不等于照度/曝光/光比/ISO/镜头参数。全部 UNKNOWN。
+> 测量：PIL `L` 直方图（sRGB→灰度按 ITU-R 601 luma 近似）；暗部阈值 <64，亮部 >191；mean/dark/bright/std 仅描述当前数字帧，不等于照度/曝光/光比/ISO/镜头参数。全部 UNKNOWN。
+> 不以 mean 单独判低调/高调；不以 std 单独判高反差；暗部面积、局部反差、整体反差分开。
 
 ## 二、机制/子类型
 
@@ -61,9 +62,9 @@ updated: 2026-11-27
 ## 四、提示词
 
 **中文简洁**：`大面积暗部，局部方向光/硬光，亮区集中在脸/手/物体；背景压暗但保留结构；不是欠曝，不强制黑白/雨夜/霓虹。`
-**中文详细**：`画面 70–95% 为暗部，亮区小且集中；可见光从一侧/局部来，阴影方向一致；主体边缘与暗背景分离，暗部保留材质/结构；高光在脸/手/道具；可硬边或软边；不强制黑白、雨夜、霓虹、犯罪题材。`
+**中文详细**：`画面暗部面积可很大（70–95% 为可选创作参数，不是必要条件），亮区小且集中；可见光从一侧/局部来，阴影方向一致；主体边缘与暗背景分离，暗部保留材质/结构；高光在脸/手/道具；可硬边或软边；不强制黑白、雨夜、霓虹、犯罪题材。`
 **English concise**：`large dark field, small local directional/hard light, highlight on face/hands/object, dark but readable background; not underexposure; no forced noir props.`
-**English detailed**：`70–95% shadow, small concentrated highlight, visible side/local light with consistent shadow direction, subject separated from dark ground, shadow detail retained, specular on face/hands/prop, hard or soft edge; no forced monochrome/rain/neon/crime.`
+**English detailed**：`large shadow area (70–95% is an optional design parameter, not a requirement), small concentrated highlight, visible side/local light with consistent shadow direction, subject separated from dark ground, shadow detail retained, specular on face/hands/prop, hard or soft edge; no forced monochrome/rain/neon/crime.`
 
 ## 五、五类主体（S6）
 
