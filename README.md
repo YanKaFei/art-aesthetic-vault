@@ -8,13 +8,13 @@
 
 `203 张参考` · `196 件作品` · `80 张 L3 深度研究` · `10 种示范风格` · `172 张提示词卡`
 
-[![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault/stargazers)
-[![License](https://img.shields.io/github/license/YanKaFei/art-aesthetic-vault?style=flat-square)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
+[![License](https://img.shields.io/github/license/YanKaFei/art-aesthetic-vault-2.0?style=flat-square)](LICENSE)
 [![Obsidian](https://img.shields.io/badge/Obsidian-vault-7C3AED?style=flat-square&logo=obsidian)](https://obsidian.md)
-[![Release](https://img.shields.io/github/v/release/YanKaFei/art-aesthetic-vault?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault/releases/tag/v2.0.0)
+[![Release](https://img.shields.io/github/v/release/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/tag/v2.0.0)
 [![UAT](https://img.shields.io/badge/UAT-waiting%20for%20script-B08D57?style=flat-square)](reports/r8/R8_UAT_TASK.md)
 
-[中文](README.md) ｜ [English](#english) ｜ [10 风格地图](50-knowledge-base/00-navigation/R8第一阶段10风格.md) ｜ [版本审计](reports/r8/R8_RELEASE_AUDIT.md)
+[中文](README.md) ｜ [English](README.en.md) ｜ [10 风格地图](50-knowledge-base/00-navigation/R8第一阶段10风格.md) ｜ [版本审计](reports/r8/R8_RELEASE_AUDIT.md)
 
 </div>
 
@@ -22,11 +22,11 @@
 
 ## 60 秒看完
 
-<a href="https://github.com/YanKaFei/art-aesthetic-vault/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">
+<a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">
   <img src="docs/media/preview.gif" width="100%" alt="60 秒视频预览：10 种风格与使用方式">
 </a>
 
-<p align="center"><sub>▶ 内嵌为 6 秒 GIF 预览；<a href="https://github.com/YanKaFei/art-aesthetic-vault/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">点此播放完整 60 秒 MP4</a>（GitHub README 不保证内嵌 MP4）。</sub></p>
+<p align="center"><sub>▶ 内嵌为 6 秒 GIF 预览；<a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">点此播放完整 60 秒 MP4</a>（GitHub README 不保证内嵌 MP4）。</sub></p>
 
 ---
 
@@ -72,6 +72,31 @@
 - PRIVATE_RESEARCH 电影帧：**8**（low-key，不发布）
 
 ---
+
+## 1.0 → 2.0：从“规模”到“证据”
+
+| 维度 | 1.0（README.v1 口径） | 2.0（冻结审计） |
+|---|---|---|
+| 组织方式 | 421 画派 · 274 手绘 · 100 电影 · 157 运镜，按名称与七层模板 | 60 张风格卡 · 10 种深度示范 · 203 refs · 196 件去重作品 |
+| 研究深度 | 名称 + 图 + 七层模板，缺逐图证据 | **80 张 L3** 逐图研究；**123 张旧 L1/未标** 明确降级 |
+| 提示词 | 七层模板为主 | **172 张**：85 张 IMAGE_DERIVED +87 张 TEMPLATE_DERIVED |
+| 权利 | 混合来源，未逐项分层 | CC0 183 · CC-BY 8 · CC BY-SA 6 · PD 3 · NC 3 · 私人 8 |
+| 验证 | 没有 S6/S7/S8 的真实状态 | S6 自审；**S7 BLOCKED；S8 NOT_RUN** |
+| 创作流程 | 风格 / 图层查询 | 剧本 → 3–5 方案 → 用户确认 → 资产 / 15s / UAT |
+| 质量标准 | 数量与覆盖面 | 12 项门禁、证据等级、可复核区域、反例 |
+
+**2.0 提升的不是“风格词更多”，而是：**
+
+- 从“有多少风格”变成“每个风格有多少证据”；
+- 从 contact sheet 变成 80 张逐图 L3；
+- 从“看起来像”变成可复核的区域、许可、反例；
+- 从“都完成了”变成明确的有限样本、BLOCKED、NOT_RUN；
+- 从风格名变成人物/动物/室内/室外/道具五类提示词；
+- 从静态文档变成 60 秒视频、Release、A/B UAT 任务。
+
+> 1.0 是规模索引；2.0 是证据样板。两者不是替代关系，2.0 把“凭什么”补上了。
+
+全库共 **60 张风格卡**；下面 10 张是完成深度研究的示范入口。
 
 ## 10 种示范风格
 
@@ -233,28 +258,11 @@ README 媒体使用 CC0 / Public Domain 图像，不含私人帧。
 
 ---
 
-## English
+## 如果它有用
 
-**Art Aesthetic Vault 2.0** is an evidence-first art-direction knowledge base for AI film/illustration work.
-
-It separates what is actually studied from what is only theory:
-
-- **203 reference cards / 196 unique works**;
-- **80 L3 image studies** with per-image evidence;
-- **172 prompt cards**;
-- **10 demonstrated styles**, 9 with 8+ core references, 1 limited;
-- L0–L6 research depth, S0–S8 maturity;
-- **S6 self-review only; S7 blocked; S8 not run**;
-- public CC0/CC BY-SA references and private film frames kept separate.
-
-Start with the [10-style map](50-knowledge-base/00-navigation/R8第一阶段10风格.md), or run:
-
-```bash
-python3 .repo/kb.py search "ink-line watercolor"
-python3 .repo/kb.py show desc.ink-line-watercolor
-```
-
----
+<a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers">
+  <img src="docs/media/star.jpg" width="100%" alt="What makes it look like that? 不是名字，是证据。Star the archive.">
+</a>
 
 <div align="center">
 
@@ -262,3 +270,14 @@ python3 .repo/kb.py show desc.ink-line-watercolor
 它不会让风格词变多，但会让“凭什么说它像”变得可查。
 
 </div>
+
+---
+
+## DSH ecosystem
+
+- [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) — 服装视觉知识库
+- [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) — 艺术风格库
+- [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) — ASCII 电影引擎
+- [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) — ASCII / 动态字体导演
+- [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) — 2D 动画 MV 工坊
+- [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) — 虚拟女主角图鉴
