@@ -26,7 +26,7 @@ It is not finished: 9/10 styles have 8+ core references; one (clean-line sci-fi)
 
 I’d especially value feedback from people who do film/illustration art direction: what would make the per-image evidence more useful, and what would make the “3–5 proposals” workflow actually usable on a real script?
 
-Repo: https://github.com/YanKaFei/art-aesthetic-vault-2.0
+Repo: https://github.com/YanKaFei/art-aesthetic-vault
 
 ## Reddit
 
@@ -39,7 +39,7 @@ I use Obsidian because the knowledge is mostly links, images, and evidence notes
 
 The part I’m unsure about: how much structure is too much for an Obsidian vault? I tried to keep it as Markdown + properties, no plugin required.
 
-Repo: https://github.com/YanKaFei/art-aesthetic-vault-2.0
+Repo: https://github.com/YanKaFei/art-aesthetic-vault
 
 ### r/ArtHistory
 **Title**：An evidence-first art reference vault: separating “observed” from “inferred”
@@ -48,7 +48,7 @@ I’m building a reference base where every claim is tagged: observed in the ima
 
 I’d like art historians to poke holes in the method, especially where visual description slides into interpretation.
 
-Repo: https://github.com/YanKaFei/art-aesthetic-vault-2.0
+Repo: https://github.com/YanKaFei/art-aesthetic-vault
 
 ### r/Filmmakers
 **Title**：A free art-direction knowledge base for AI previz (with honest limits)
@@ -57,13 +57,13 @@ Not a prompt marketplace. It’s a vault of per-image studies + prompt modules f
 
 If you have a short script, I’m looking for a real UAT: A/B two independent sessions, blind scoring, no pre-filled “pass”.
 
-Repo: https://github.com/YanKaFei/art-aesthetic-vault-2.0
+Repo: https://github.com/YanKaFei/art-aesthetic-vault
 
 ## Discord / Slack / 社群
 
 只在允许分享的 `#showcase` / `#resources` 频道发一次：
 
-> I made an evidence-first art reference vault for AI film/illustration: 203 refs, 80 per-image L3 studies, 10 style dossiers. It explicitly marks what is verified vs. theory vs. limited sample. If you do previz or art direction, I’d love a real script to test the A/B workflow. Repo: https://github.com/YanKaFei/art-aesthetic-vault-2.0
+> I made an evidence-first art reference vault for AI film/illustration: 203 refs, 80 per-image L3 studies, 10 style dossiers. It explicitly marks what is verified vs. theory vs. limited sample. If you do previz or art direction, I’d love a real script to test the A/B workflow. Repo: https://github.com/YanKaFei/art-aesthetic-vault
 
 不要 DM 陌生人；不要重复贴；不要假装普通用户。
 
@@ -71,7 +71,7 @@ Repo: https://github.com/YanKaFei/art-aesthetic-vault-2.0
 
 1/ I built an art-style knowledge base that refuses to call a contact sheet “deep research”.
 203 refs · 196 works · 80 L3 image studies · 172 prompt cards · 10 styles.
-Repo: https://github.com/YanKaFei/art-aesthetic-vault-2.0
+Repo: https://github.com/YanKaFei/art-aesthetic-vault
 
 2/ Each style card has:
 - reference + license
@@ -99,7 +99,7 @@ Repo: https://github.com/YanKaFei/art-aesthetic-vault-2.0
 每种风格都有：参考图 → 逐图看线条/颜色/材质/空间 → 共性矩阵 → 提示词 → 证据等级。  
 现在有 10 种示范、203 张参考、80 张逐图深研。  
 也明确写了：哪些只有 3 张、哪些是私人电影帧不能发、哪些还没做生成验证。  
-仓库在 GitHub：YanKaFei/art-aesthetic-vault-2.0  
+仓库在 GitHub：YanKaFei/art-aesthetic-vault  
 想找真实短剧本做一次盲测。
 
 ### B站（视频简介）
@@ -108,7 +108,7 @@ Repo: https://github.com/YanKaFei/art-aesthetic-vault-2.0
 视频 60 秒：10 种风格、证据分层、怎么用。  
 仓库是 Obsidian + Markdown + 一个轻量 CLI；不是软件平台。  
 重点不是“风格多”，是“每张图有没有真的看过、结论有没有证据”。  
-GitHub：YanKaFei/art-aesthetic-vault-2.0
+GitHub：YanKaFei/art-aesthetic-vault
 
 ### 知乎（回答/文章）
 **标题**：如何让 AI 真正理解一种艺术风格，而不是只会堆风格词？
@@ -116,7 +116,7 @@ GitHub：YanKaFei/art-aesthetic-vault-2.0
 我的做法是把“风格”拆成可审计的层：参考图 → 逐图观察 → 多图共性 → 提示词 → 证据等级。  
 并明确区分：L3 深度研究、L1 线索、理论、原创复合设计。  
 现在 10 种示范里 9 种有 8 张以上核心参考；清线科幻只有 3 张，标 FAIL。  
-仓库：https://github.com/YanKaFei/art-aesthetic-vault-2.0
+仓库：https://github.com/YanKaFei/art-aesthetic-vault
 
 ## Awesome list / 社区 PR
 
