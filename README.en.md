@@ -128,7 +128,15 @@ There are **60 style cards** in total; the 10 below are the deep-demo entrances.
 
 2.0 did not renumber them or count them as new evidence; they remain the 1.0 **index and toolbox**. 2.0 adds per-image L3, rights layers and UAT on top.
 
+[![1.0 is still here · 14s](docs/media/legacy-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4)
+
+<p align="center"><sub>14s · 421 movements / 274 handraw / 100 films / 157 shots · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4">MP4</a></sub></p>
+
 ## How to use
+
+[![How to use · 17s](docs/media/workflow-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4)
+
+<p align="center"><sub>17s · Obsidian / CLI / Skill + script to assets · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4">MP4</a></sub></p>
 
 ### Obsidian
 
@@ -186,6 +194,10 @@ Do not lock a style before the user confirms. Do not call an L1 note L3.
 
 > **80 L3 are real image studies; 123 legacy references are not.**  
 > The difference is in the index, not left to the reader to guess.
+
+[![Five layers · 14s](docs/media/evidence-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4)
+
+<p align="center"><sub>14s · reference → L3 → matrix → prompt → limits · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4">MP4</a></sub></p>
 
 ---
 

@@ -115,6 +115,10 @@
 
 完整入口：[R8 第一阶段 10 风格](50-knowledge-base/00-navigation/R8第一阶段10风格.md)
 
+[![10 种语言 · 14 秒](docs/media/styles-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/styles-preview.mp4)
+
+<p align="center"><sub>14 秒 · 10 种语言 / 9 种达到 8 张下限 / 1 种有限样本 · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/styles-preview.mp4">MP4</a></sub></p>
+
 ---
 
 ## 1.0 没有消失：四条轴还在
@@ -140,7 +144,15 @@
 2.0 没有把这些旧卡重新编号，也没有把它们塞进新的证据统计；它们仍然是 1.0 的**索引与工具箱**。
 2.0 只在其上补了 10 种风格的逐图 L3、权利分层和 UAT。
 
+[![1.0 没有消失 · 14 秒](docs/media/legacy-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4)
+
+<p align="center"><sub>14 秒 · 421 画派 / 274 手绘 / 100 电影 / 157 镜头 · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4">MP4</a></sub></p>
+
 ## 怎么用
+
+[![怎么用 · 17 秒](docs/media/workflow-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4)
+
+<p align="center"><sub>17 秒 · Obsidian / CLI / Skill + 剧本到资产 · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4">MP4</a></sub></p>
 
 ### 1. 当 Obsidian 仓库读
 
@@ -201,6 +213,10 @@ python3 .repo/kb.py stats
 
 > **80 张 L3 是真实读图；123 张旧参考不是。**  
 > 这个区别写在索引里，不靠读者猜。
+
+[![五层证据 · 14 秒](docs/media/evidence-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4)
+
+<p align="center"><sub>14 秒 · 参考图 → L3 → 矩阵 → 提示词 → 限制 · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4">MP4</a></sub></p>
 
 ---
 
