@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/hero.png" width="100%" alt="Art Aesthetic Vault 2.0 · 艺术审美风格库">
+<img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · 艺术审美风格库">
 
 # Bibliothèque d'esthétiques artistiques 2.0
 
@@ -20,6 +20,8 @@
 
 `203 références` · `196 œuvres` · `80 études L3 approfondies` · `10 styles de démonstration` · `172 fiches de prompts`
 
+<img src="docs/media/films/stats.png" width="100%" alt="203 references · 196 unique works · 80 L3 · 10 styles" />
+
 [![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
 [![License](https://img.shields.io/github/license/YanKaFei/art-aesthetic-vault-2.0?style=flat-square)](LICENSE)
 [![Obsidian](https://img.shields.io/badge/Obsidian-vault-7C3AED?style=flat-square&logo=obsidian)](https://obsidian.md)
@@ -31,11 +33,43 @@
 
 ---
 
-## Le tour en 60 secondes
+## Trois films, trois façons d’entrer
 
-[![60 秒视频预览](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
+Même papier, encre, or et cinabre — trois médias : l’espace, la typographie, un rouleau. Aucun n’est « un diaporama avec un peu de mouvement » : le mouvement est la première langue.
 
-<p align="center"><sub>▶ Intégré ici sous forme de GIF basse fréquence de 60 secondes ; <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">cliquez ici pour lire le MP4 complet de 60 secondes</a> (un MP4 intégré n'est pas garanti dans un README GitHub).</sub></p>
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/01-the-vault.mp4"><img src="docs/media/films/01-the-vault.gif" width="100%" alt="01 · THE VAULT"></a>
+<br><b>01 · THE VAULT</b>
+<br><sub>three.js · 40 s · 1080p30</sub>
+<br><sub>Une archive sombre, un seul plan</sub>
+<br><a href="docs/media/films/01-the-vault.mp4"><sub>▶ film complet</sub></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/02-not-the-name.mp4"><img src="docs/media/films/02-not-the-name.gif" width="100%" alt="02 · NOT THE NAME."></a>
+<br><b>02 · NOT THE NAME.</b>
+<br><sub>code-animation-design-studio · 38 s · 1080p30</sub>
+<br><sub>Neuf mouvements, coupes franches, une thèse</sub>
+<br><a href="docs/media/films/02-not-the-name.mp4"><sub>▶ film complet</sub></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/03-ten-breaths.mp4"><img src="docs/media/films/03-ten-breaths.gif" width="100%" alt="03 · TEN BREATHS"></a>
+<br><b>03 · TEN BREATHS</b>
+<br><sub>Python / PIL / numpy · 40 s · 1080p30</sub>
+<br><sub>Un rouleau de 25 mètres, avancé au souffle</sub>
+<br><a href="docs/media/films/03-ten-breaths.mp4"><sub>▶ film complet</sub></a>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>▶ Les GIF se lisent automatiquement ; cliquez sur l’image ou « film complet » pour la version 1080p. Les trois ont une bande-son originale.</sub></p>
+
+<details><summary><sub>Ancien film de 60 s (remplacé)</sub></summary>
+
+[![60-second preview](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
+
+</details>
 
 ---
 

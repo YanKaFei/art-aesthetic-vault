@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/hero.png" width="100%" alt="Art Aesthetic Vault 2.0 · 예술 심미 스타일 라이브러리">
+<img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · 예술 심미 스타일 라이브러리">
 
 # 예술 심미 스타일 라이브러리 2.0
 
@@ -20,6 +20,8 @@
 
 `레퍼런스 203장` · `작품 196점` · `L3 심층 연구 80장` · `시연 스타일 10종` · `프롬프트 카드 172장`
 
+<img src="docs/media/films/stats.png" width="100%" alt="203 references · 196 unique works · 80 L3 · 10 styles" />
+
 [![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
 [![License](https://img.shields.io/github/license/YanKaFei/art-aesthetic-vault-2.0?style=flat-square)](LICENSE)
 [![Obsidian](https://img.shields.io/badge/Obsidian-vault-7C3AED?style=flat-square&logo=obsidian)](https://obsidian.md)
@@ -31,11 +33,43 @@
 
 ---
 
-## 60초 요약
+## 세 편의 영화, 세 가지 방식
 
-[![60초 영상 미리보기](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
+같은 종이·먹·금·주인(朱印), 세 가지 매체: 공간, 타이포그래피, 두루마리. 세 편 모두 "정지된 슬라이드에 약간의 움직임"이 아니라, 움직임 자체가 첫 번째 언어입니다.
 
-<p align="center"><sub>▶ 내장된 것은 60초 전체를 담은 저프레임 GIF입니다; <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">60초 전체 MP4는 여기서 재생</a>하세요 (GitHub README는 MP4 내장을 보장하지 않습니다).</sub></p>
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/01-the-vault.mp4"><img src="docs/media/films/01-the-vault.gif" width="100%" alt="01 · THE VAULT"></a>
+<br><b>01 · THE VAULT</b>
+<br><sub>three.js · 40 s · 1080p30</sub>
+<br><sub>어두운 아카이브, 원 테이크</sub>
+<br><a href="docs/media/films/01-the-vault.mp4"><sub>▶ 전체 영상</sub></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/02-not-the-name.mp4"><img src="docs/media/films/02-not-the-name.gif" width="100%" alt="02 · NOT THE NAME."></a>
+<br><b>02 · NOT THE NAME.</b>
+<br><sub>code-animation-design-studio · 38 s · 1080p30</sub>
+<br><sub>아홉 개의 동작, 하드 컷, 하나의 논제</sub>
+<br><a href="docs/media/films/02-not-the-name.mp4"><sub>▶ 전체 영상</sub></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/03-ten-breaths.mp4"><img src="docs/media/films/03-ten-breaths.gif" width="100%" alt="03 · TEN BREATHS"></a>
+<br><b>03 · TEN BREATHS</b>
+<br><sub>Python / PIL / numpy · 40 s · 1080p30</sub>
+<br><sub>25미터 두루마리, 호흡으로 이동</sub>
+<br><a href="docs/media/films/03-ten-breaths.mp4"><sub>▶ 전체 영상</sub></a>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>▶ GIF 미리보기는 자동 재생됩니다; 화면이나 “전체 영상”을 누르면 1080p 원본을 볼 수 있습니다. 세 편 모두 원본 사운드트랙이 있습니다.</sub></p>
+
+<details><summary><sub>이전 60초 정적 슬라이드 영상 (대체됨)</sub></summary>
+
+[![60-second preview](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
+
+</details>
 
 ---
 

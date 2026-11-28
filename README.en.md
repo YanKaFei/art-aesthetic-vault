@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/hero.png" width="100%" alt="Art Aesthetic Vault 2.0">
+<img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · three reworked films">
 
 # Art Aesthetic Vault 2.0
 
@@ -19,6 +19,8 @@
 
 `203 references` · `196 unique works` · `80 L3 image studies` · `10 demonstrated styles` · `172 prompt cards`
 
+<img src="docs/media/films/stats.png" width="100%" alt="203 references · 196 unique works · 80 L3 · 10 styles" />
+
 [![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
 [![License](https://img.shields.io/github/license/YanKaFei/art-aesthetic-vault-2.0?style=flat-square)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/tag/v2.0.0)
@@ -30,11 +32,46 @@
 
 ---
 
-## Watch the 60-second film
+<sub>01 / FILMS</sub>
+
+## Three ways to move a vault
+
+Same paper, ink, gold and cinnabar — three media: space, type, and a handscroll. None of these is a slide deck with a little motion added; motion is the first language.
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/01-the-vault.mp4"><img src="docs/media/films/01-the-vault.gif" width="100%" alt="The Vault · three.js"></a>
+<br><b>01 · THE VAULT</b>
+<br><sub>three.js · 40 s · 1080p30</sub>
+<br><sub>A dark archive, one continuous take</sub>
+<br><a href="docs/media/films/01-the-vault.mp4"><sub>▶ full film</sub></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/02-not-the-name.mp4"><img src="docs/media/films/02-not-the-name.gif" width="100%" alt="Not the Name. · code animation"></a>
+<br><b>02 · NOT THE NAME.</b>
+<br><sub>code-animation-design-studio · 38 s · 1080p30</sub>
+<br><sub>Nine movements, hard cuts, one thesis</sub>
+<br><a href="docs/media/films/02-not-the-name.mp4"><sub>▶ full film</sub></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/03-ten-breaths.mp4"><img src="docs/media/films/03-ten-breaths.gif" width="100%" alt="Ten Breaths · handscroll"></a>
+<br><b>03 · TEN BREATHS</b>
+<br><sub>Python / PIL / numpy · 40 s · 1080p30</sub>
+<br><sub>A 25-metre handscroll, panned by breath</sub>
+<br><a href="docs/media/films/03-ten-breaths.mp4"><sub>▶ full film</sub></a>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>▶ GIF previews autoplay; click a frame or “full film” for the 1080p cut. All three have original procedural scores.</sub></p>
+
+<details>
+<summary><sub>Old 60-second static-slide film (superseded)</sub></summary>
 
 [![60-second preview](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
 
-<p align="center"><sub>Inline full 60s low-fps GIF · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">watch the full 60s MP4</a> (GitHub README does not reliably embed MP4).</sub></p>
+</details>
 
 ---
 

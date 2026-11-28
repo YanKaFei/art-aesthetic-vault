@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/hero.png" width="100%" alt="Art Aesthetic Vault 2.0 · 艺术审美风格库">
+<img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · 艺术审美风格库">
 
 # アート美学スタイル・ライブラリ 2.0
 
@@ -20,6 +20,8 @@
 
 `203 点の参考` · `196 件の作品` · `80 点の L3 深掘り研究` · `10 種の模範スタイル` · `172 枚のプロンプトカード`
 
+<img src="docs/media/films/stats.png" width="100%" alt="203 references · 196 unique works · 80 L3 · 10 styles" />
+
 [![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
 [![License](https://img.shields.io/github/license/YanKaFei/art-aesthetic-vault-2.0?style=flat-square)](LICENSE)
 [![Obsidian](https://img.shields.io/badge/Obsidian-vault-7C3AED?style=flat-square&logo=obsidian)](https://obsidian.md)
@@ -31,11 +33,43 @@
 
 ---
 
-## 60 秒で全体像
+## 3本の映像、3つの見方
 
-[![60 秒の動画プレビュー](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
+同じ紙・墨・金・朱印、3つのメディア：空間、タイポグラフィ、巻物。どれも「静的なスライドに少し動きを足した」ものではなく、動きそのものが第一言語です。
 
-<p align="center"><sub>▶ 60 秒の全編を低フレームレートの GIF で埋め込んでいます；<a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">完全版の 60 秒 MP4 はこちらで再生できます</a>（GitHub の README では MP4 の埋め込みは保証されません）。</sub></p>
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/01-the-vault.mp4"><img src="docs/media/films/01-the-vault.gif" width="100%" alt="01 · THE VAULT"></a>
+<br><b>01 · THE VAULT</b>
+<br><sub>three.js · 40 s · 1080p30</sub>
+<br><sub>暗いアーカイブ、ワンテイク</sub>
+<br><a href="docs/media/films/01-the-vault.mp4"><sub>▶ 全編</sub></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/02-not-the-name.mp4"><img src="docs/media/films/02-not-the-name.gif" width="100%" alt="02 · NOT THE NAME."></a>
+<br><b>02 · NOT THE NAME.</b>
+<br><sub>code-animation-design-studio · 38 s · 1080p30</sub>
+<br><sub>9つの動き、ハードカット、1つの主張</sub>
+<br><a href="docs/media/films/02-not-the-name.mp4"><sub>▶ 全編</sub></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="docs/media/films/03-ten-breaths.mp4"><img src="docs/media/films/03-ten-breaths.gif" width="100%" alt="03 · TEN BREATHS"></a>
+<br><b>03 · TEN BREATHS</b>
+<br><sub>Python / PIL / numpy · 40 s · 1080p30</sub>
+<br><sub>25メートルの巻物、呼吸で移動</sub>
+<br><a href="docs/media/films/03-ten-breaths.mp4"><sub>▶ 全編</sub></a>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>▶ GIF プレビューは自動再生されます。画面または「全編」をクリックすると 1080p の本編が見られます。3本ともオリジナルのサウンドトラック付きです。</sub></p>
+
+<details><summary><sub>旧・60秒の静的スライド映像（代替済み）</sub></summary>
+
+[![60-second preview](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
+
+</details>
 
 ---
 
