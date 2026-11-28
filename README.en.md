@@ -74,7 +74,7 @@ This vault makes the knowledge auditable:
 
 | Dimension | 1.0 (README.v1) | 2.0 (frozen audit) |
 |---|---|---|
-| Organisation | 421 movements · 274 handraw · 100 films · 157 shots, name + seven layers | 60 style cards · 10 deep demos · 203 refs · 196 unique works |
+| Organisation | 421 movements · 274 handraw · 100 films · 157 shots · 746 images / 686 notes, name + seven layers | 60 style cards · 10 deep demos · 203 refs · 196 unique works |
 | Depth | images + templates, no per-image evidence | **80 L3** per-image studies; **123 legacy** explicitly downgraded |
 | Prompts | seven-layer template | **172**: 85 IMAGE_DERIVED + 87 TEMPLATE_DERIVED |
 | Rights | mixed, not itemised | CC0 183 · CC-BY 8 · CC BY-SA 6 · PD 3 · NC 3 · private 8 |
