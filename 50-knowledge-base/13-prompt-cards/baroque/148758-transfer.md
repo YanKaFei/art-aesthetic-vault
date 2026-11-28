@@ -1,6 +1,7 @@
 ---
 type: 提示词卡
 id: prompt.baroque.148758.transfer
+prompt_evidence: IMAGE_DERIVED
 prompt_type: cross-subject
 reference_id: "ref.baroque.148758"
 analysis_id: "analysis.baroque.148758"
