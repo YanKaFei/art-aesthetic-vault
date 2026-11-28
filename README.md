@@ -77,28 +77,66 @@
 
 ## 不是风格词，是十套可核对的视觉语法
 
-<img src="docs/media/styles-grid-clean.png" width="100%" alt="10 种示范风格：墨线水彩、颗粒色块、焦虑线描、清线科幻、水粉、中世纪墨线、超现实空间、新艺术、低调摄影、东方墨线">
-
 <table>
 <tr>
-<td width="50%"><b>01</b> <a href="50-knowledge-base/03-style-dossiers/desc-ink-line-watercolor.md">墨线水彩</a> <sub>8+3</sub><br><sub>线是结构，纸白与透明水彩是第二层</sub></td>
-<td width="50%"><b>02</b> <a href="50-knowledge-base/03-style-dossiers/desc-grainy-colour-block.md">颗粒色块</a> <sub>8</sub><br><sub>石版颗粒 vs 色粉纸齿，两种机制不混</sub></td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-ink-line-watercolor.md"><img src="docs/media/styles/01-ink-line.jpg" width="100%" alt="墨线水彩"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-ink-line-watercolor.md">01 · 墨线水彩</a></b> <sub>8+3</sub>
+<br><sub>线是结构，纸白与透明水彩是第二层</sub>
+</td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-grainy-colour-block.md"><img src="docs/media/styles/02-grainy.jpg" width="100%" alt="颗粒色块"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-grainy-colour-block.md">02 · 颗粒色块</a></b> <sub>8</sub>
+<br><sub>石版颗粒 vs 色粉纸齿，两种机制不混</sub>
+</td>
 </tr>
 <tr>
-<td><b>03</b> <a href="50-knowledge-base/03-style-dossiers/desc-anxious-line.md">焦虑线描</a> <sub>9</sub><br><sub>稀疏断线也能紧张；不是“越乱越焦虑”</sub></td>
-<td><b>04</b> <a href="50-knowledge-base/03-style-dossiers/desc-clean-sci-fi.md">清线科幻</a> <sub>3+3</sub><br><sub><b>有限样本</b>：同创作者/同宇宙；G1 FAIL</sub></td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-anxious-line.md"><img src="docs/media/styles/03-anxious.jpg" width="100%" alt="焦虑线描"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-anxious-line.md">03 · 焦虑线描</a></b> <sub>9</sub>
+<br><sub>稀疏断线也能紧张；不是“越乱越焦虑”</sub>
+</td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-clean-sci-fi.md"><img src="docs/media/styles/04-clean-sci-fi.jpg" width="100%" alt="清线科幻"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-clean-sci-fi.md">04 · 清线科幻</a></b> <sub>3+3</sub>
+<br><sub>有限样本：同创作者/同宇宙；G1 FAIL</sub>
+</td>
 </tr>
 <tr>
-<td><b>05</b> <a href="50-knowledge-base/03-style-dossiers/desc-gouache-still.md">水粉与不透明</a> <sub>8</sub><br><sub>不透明覆盖 ≠ 实体厚涂；静物不是必要</sub></td>
-<td><b>06</b> <a href="50-knowledge-base/03-style-dossiers/desc-medieval-ink.md">中世纪墨线/版画</a> <sub>8</sub><br><sub>木刻/铜版/手抄本分开；暗黑不是必要</sub></td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-gouache-still.md"><img src="docs/media/styles/05-gouache.jpg" width="100%" alt="水粉与不透明"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-gouache-still.md">05 · 水粉与不透明</a></b> <sub>8</sub>
+<br><sub>不透明覆盖 ≠ 实体厚涂；静物不是必要</sub>
+</td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-medieval-ink.md"><img src="docs/media/styles/06-medieval.jpg" width="100%" alt="中世纪墨线/版画"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-medieval-ink.md">06 · 中世纪墨线/版画</a></b> <sub>8</sub>
+<br><sub>木刻/铜版/手抄本分开；暗黑不是必要</sub>
+</td>
 </tr>
 <tr>
-<td><b>07</b> <a href="50-knowledge-base/03-style-dossiers/demo-surreal-space.md">超现实空间</a> <sub>8</sub><br><sub>不可能建筑 + 生物形态/宇宙场</sub></td>
-<td><b>08</b> <a href="50-knowledge-base/03-style-dossiers/demo-art-nouveau-core.md">新艺术装饰</a> <sub>8</sub><br><sub>曲线/植物/女性/金色都不是必要</sub></td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/demo-surreal-space.md"><img src="docs/media/styles/07-surreal.jpg" width="100%" alt="超现实空间"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/demo-surreal-space.md">07 · 超现实空间</a></b> <sub>8</sub>
+<br><sub>不可能建筑 + 生物形态/宇宙场</sub>
+</td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/demo-art-nouveau-core.md"><img src="docs/media/styles/08-nouveau.jpg" width="100%" alt="新艺术装饰"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/demo-art-nouveau-core.md">08 · 新艺术装饰</a></b> <sub>8</sub>
+<br><sub>曲线/植物/女性/金色都不是必要</sub>
+</td>
 </tr>
 <tr>
-<td><b>09</b> <a href="50-knowledge-base/60-core-styles/low-key-photo.md">低调高反差</a> <sub>8 私人</sub><br><sub>暗部 ≠ 低调；mean/std 不单独判定</sub></td>
-<td><b>10</b> <a href="50-knowledge-base/03-style-dossiers/desc-eastern-wild-ink.md">东方墨线/工笔</a> <sub>8</sub><br><sub>中国/日本分开；没有现代幻想核心</sub></td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/60-core-styles/low-key-photo.md"><img src="docs/media/styles/09-low-key.jpg" width="100%" alt="低调高反差"></a>
+<br><b><a href="50-knowledge-base/60-core-styles/low-key-photo.md">09 · 低调高反差</a></b> <sub>8 私人</sub>
+<br><sub>暗部 ≠ 低调；mean/std 不单独判定</sub>
+</td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-eastern-wild-ink.md"><img src="docs/media/styles/10-eastern.jpg" width="100%" alt="东方墨线/工笔"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-eastern-wild-ink.md">10 · 东方墨线/工笔</a></b> <sub>8</sub>
+<br><sub>中国/日本分开；没有现代幻想核心</sub>
+</td>
 </tr>
 </table>
 
@@ -199,34 +237,13 @@ python3 .repo/kb.py stats
 
 </details>
 
----
 
-<a name="ecosystem"></a>
-
-<sub>07 / ECOSYSTEM · 生态</sub>
-
-## 视觉生态矩阵
-
-八个仓库，一条从剧本到屏幕的生产链。每个仓库单独成立；放在一起，可以组合成完整的美术—服装—分镜—生成—剪辑流程。
-
-| 模块 | 它是什么 |
-|---|---|
-| [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) | 服装视觉知识库：结构、材质、单品与完整造型 |
-| [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) | 艺术风格库：把视觉语言拆成可核对的参考与提示词 |
-| [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) | ASCII 电影引擎：240×120 字符帧，确定性渲染 |
-| [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) | ASCII / 动态字体导演：把一句话编译成变形链 |
-| [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) | 2D 动画 MV 工作室：一张角色图、一首歌、一支成片 |
-| [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) | 虚拟女主角图鉴：132 个角色，设计与传播拆解 |
-| [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | 代码动画工作室：MotionIR → Remotion → MP4 |
-| [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | 编剧与剧本诊断：14 道证据型 QC 门 |
-
-<p align="center"><sub>Visual Ecosystem Matrix · 八个仓库，各自成立，也能组合。</sub></p>
 
 ---
 
 <a name="dsh"></a>
 
-<sub>08 / MADE WITH DSH · 制作</sub>
+<sub>07 / MADE WITH DSH · 制作</sub>
 
 ## Built with DeepSeek Harness
 
@@ -289,3 +306,26 @@ README 版式与图版规范：[docs/design/README-DESIGN.md](docs/design/README
 它不会让风格词变多，但会让“凭什么说它像”变得可查。
 
 </div>
+
+---
+
+<a name="ecosystem"></a>
+
+<sub>08 / ECOSYSTEM · 生态</sub>
+
+## 视觉生态矩阵
+
+八个仓库，一条从剧本到屏幕的生产链。每个仓库单独成立；放在一起，可以组合成完整的美术—服装—分镜—生成—剪辑流程。
+
+| 模块 | 它是什么 |
+|---|---|
+| [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) | 服装视觉知识库：结构、材质、单品与完整造型 |
+| [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) | 艺术风格库：把视觉语言拆成可核对的参考与提示词 |
+| [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) | ASCII 电影引擎：240×120 字符帧，确定性渲染 |
+| [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) | ASCII / 动态字体导演：把一句话编译成变形链 |
+| [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) | 2D 动画 MV 工作室：一张角色图、一首歌、一支成片 |
+| [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) | 虚拟女主角图鉴：132 个角色，设计与传播拆解 |
+| [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | 代码动画工作室：MotionIR → Remotion → MP4 |
+| [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | 编剧与剧本诊断：14 道证据型 QC 门 |
+
+<p align="center"><sub>Visual Ecosystem Matrix · 八个仓库，各自成立，也能组合。</sub></p>

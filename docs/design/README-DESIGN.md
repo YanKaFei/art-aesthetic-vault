@@ -52,6 +52,7 @@
 | `docs/media/films/plate-01-what-is.png` | 一张图讲清：203 refs → 80 L3 → 172 prompts |
 | `docs/media/films/evidence-bar.png` | 80 / 203 证据条 |
 | `docs/media/films/stats.png` | 203 / 196 / 80 / 10 数字条 |
+| `docs/media/styles/*.jpg` | 10 张 640×800 风格卡（图 + 链接在下方） |
 
 ## 4. README 版式
 
@@ -60,6 +61,7 @@
 - 三条片不作为「入口」并列；分别插在 `它是什么`、`证据`、`十种语言` 三节，作为图 01/02/03。
 - GIF 宽 78%，接近原生 600–640px，不放大；图注用 Menlo，链接完整片。
 - 数据用图版，不堆表格；长表放 `<details>`。
+- 十种语言用 2 列图卡：图在上，标题/链接/一句话在下；不做“图一张、链接另起一表”。
 - 结尾恢复 `视觉生态矩阵`，再落 Star。
 
 ## 5. GitHub 限制

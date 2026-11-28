@@ -77,28 +77,66 @@ Evidence as typography: the claim, L0–L6, ten languages, the 9/10 limit. <a hr
 
 ## Not style words: ten visual grammars you can check
 
-<img src="docs/media/styles-grid-clean.png" width="100%" alt="Ten demonstrated styles: ink-line watercolour, grainy colour block, anxious line, clean sci-fi, gouache, medieval ink, surreal space, Art Nouveau, low-key, Eastern ink">
-
 <table>
 <tr>
-<td width="50%"><b>01</b> <a href="50-knowledge-base/03-style-dossiers/desc-ink-line-watercolor.md">Ink-Line Watercolour</a> <sub>8+3</sub><br><sub>line is structure; paper white and wash are the second layer</sub></td>
-<td width="50%"><b>02</b> <a href="50-knowledge-base/03-style-dossiers/desc-grainy-colour-block.md">Grainy Colour Block</a> <sub>8</sub><br><sub>lithograph grain vs pastel tooth: two mechanisms, not one</sub></td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-ink-line-watercolor.md"><img src="docs/media/styles/01-ink-line.jpg" width="100%" alt="Ink-Line Watercolour"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-ink-line-watercolor.md">01 · Ink-Line Watercolour</a></b> <sub>8+3</sub>
+<br><sub>line is structure; paper white and wash are the second layer</sub>
+</td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-grainy-colour-block.md"><img src="docs/media/styles/02-grainy.jpg" width="100%" alt="Grainy Colour Block"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-grainy-colour-block.md">02 · Grainy Colour Block</a></b> <sub>8</sub>
+<br><sub>lithograph grain vs pastel tooth: two mechanisms, not one</sub>
+</td>
 </tr>
 <tr>
-<td><b>03</b> <a href="50-knowledge-base/03-style-dossiers/desc-anxious-line.md">Anxious Line</a> <sub>9</sub><br><sub>sparse broken lines can hold tension; more noise is not more anxiety</sub></td>
-<td><b>04</b> <a href="50-knowledge-base/03-style-dossiers/desc-clean-sci-fi.md">Clean-Line Sci-Fi</a> <sub>3+3</sub><br><sub><b>finite sample</b>: same creator, same universe; G1 FAIL</sub></td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-anxious-line.md"><img src="docs/media/styles/03-anxious.jpg" width="100%" alt="Anxious Line"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-anxious-line.md">03 · Anxious Line</a></b> <sub>9</sub>
+<br><sub>sparse broken lines can hold tension; more noise is not more anxiety</sub>
+</td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-clean-sci-fi.md"><img src="docs/media/styles/04-clean-sci-fi.jpg" width="100%" alt="Clean-Line Sci-Fi"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-clean-sci-fi.md">04 · Clean-Line Sci-Fi</a></b> <sub>3+3</sub>
+<br><sub>finite sample: same creator, same universe; G1 FAIL</sub>
+</td>
 </tr>
 <tr>
-<td><b>05</b> <a href="50-knowledge-base/03-style-dossiers/desc-gouache-still.md">Gouache</a> <sub>8</sub><br><sub>opaque covering ≠ thick impasto; a still life is not required</sub></td>
-<td><b>06</b> <a href="50-knowledge-base/03-style-dossiers/desc-medieval-ink.md">Medieval Ink</a> <sub>8</sub><br><sub>woodcut, engraving and manuscript are separate; darkness is optional</sub></td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-gouache-still.md"><img src="docs/media/styles/05-gouache.jpg" width="100%" alt="Gouache"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-gouache-still.md">05 · Gouache</a></b> <sub>8</sub>
+<br><sub>opaque covering ≠ thick impasto; a still life is not required</sub>
+</td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-medieval-ink.md"><img src="docs/media/styles/06-medieval.jpg" width="100%" alt="Medieval Ink"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-medieval-ink.md">06 · Medieval Ink</a></b> <sub>8</sub>
+<br><sub>woodcut, engraving and manuscript are separate; darkness is optional</sub>
+</td>
 </tr>
 <tr>
-<td><b>07</b> <a href="50-knowledge-base/03-style-dossiers/demo-surreal-space.md">Surreal Space</a> <sub>8</sub><br><sub>impossible architecture + biomorphic / cosmic field</sub></td>
-<td><b>08</b> <a href="50-knowledge-base/03-style-dossiers/demo-art-nouveau-core.md">Art Nouveau</a> <sub>8</sub><br><sub>curve, plant, figure and gold are each optional</sub></td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/demo-surreal-space.md"><img src="docs/media/styles/07-surreal.jpg" width="100%" alt="Surreal Space"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/demo-surreal-space.md">07 · Surreal Space</a></b> <sub>8</sub>
+<br><sub>impossible architecture + biomorphic / cosmic field</sub>
+</td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/demo-art-nouveau-core.md"><img src="docs/media/styles/08-nouveau.jpg" width="100%" alt="Art Nouveau"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/demo-art-nouveau-core.md">08 · Art Nouveau</a></b> <sub>8</sub>
+<br><sub>curve, plant, figure and gold are each optional</sub>
+</td>
 </tr>
 <tr>
-<td><b>09</b> <a href="50-knowledge-base/60-core-styles/low-key-photo.md">Low-Key</a> <sub>8 private</sub><br><sub>a dark area is not low-key; mean/std alone do not decide</sub></td>
-<td><b>10</b> <a href="50-knowledge-base/03-style-dossiers/desc-eastern-wild-ink.md">Eastern Ink</a> <sub>8</sub><br><sub>China and Japan are separated; no modern fantasy core in the sample</sub></td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/60-core-styles/low-key-photo.md"><img src="docs/media/styles/09-low-key.jpg" width="100%" alt="Low-Key"></a>
+<br><b><a href="50-knowledge-base/60-core-styles/low-key-photo.md">09 · Low-Key</a></b> <sub>8 private</sub>
+<br><sub>a dark area is not low-key; mean/std alone do not decide</sub>
+</td>
+<td width="50%" valign="top">
+<a href="50-knowledge-base/03-style-dossiers/desc-eastern-wild-ink.md"><img src="docs/media/styles/10-eastern.jpg" width="100%" alt="Eastern Ink"></a>
+<br><b><a href="50-knowledge-base/03-style-dossiers/desc-eastern-wild-ink.md">10 · Eastern Ink</a></b> <sub>8</sub>
+<br><sub>China and Japan are separated; no modern fantasy core in the sample</sub>
+</td>
 </tr>
 </table>
 
@@ -199,34 +237,13 @@ script analysis → 3–5 materially different proposals → user confirmation �
 
 </details>
 
----
 
-<a name="ecosystem"></a>
-
-<sub>07 / ECOSYSTEM</sub>
-
-## Visual Ecosystem Matrix
-
-Eight repositories, one production chain from script to screen. Each works alone; together they compose.
-
-| Module | What it is |
-|---|---|
-| [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) | Costume visual knowledge base: structure, material, garments and full looks |
-| [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) | Art style vault: visual language as verifiable references and prompts |
-| [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) | ASCII cinema engine: 240×120 character frames, deterministic rendering |
-| [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) | ASCII / kinetic-type director: compile one line into a transformation chain |
-| [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) | 2D anime MV studio: one character image, one song, one finished film |
-| [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) | Virtual heroine atlas: 132 characters, design and virality dissected |
-| [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | Code-animation studio: MotionIR → Remotion → MP4 |
-| [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | Screenwriting and script diagnosis: 14 evidence-based QC gates |
-
-<p align="center"><sub>Visual Ecosystem Matrix · eight repositories, each works alone, together they compose.</sub></p>
 
 ---
 
 <a name="dsh"></a>
 
-<sub>08 / MADE WITH DSH</sub>
+<sub>07 / MADE WITH DSH</sub>
 
 ## Built with DeepSeek Harness
 
@@ -289,3 +306,26 @@ Code and text: MIT. Image rights follow each work's reference card; MIT does not
 It will not add more style words. It will make “why does it look like that?” checkable.
 
 </div>
+
+---
+
+<a name="ecosystem"></a>
+
+<sub>08 / ECOSYSTEM</sub>
+
+## Visual Ecosystem Matrix
+
+Eight repositories, one production chain from script to screen. Each works alone; together they compose.
+
+| Module | What it is |
+|---|---|
+| [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) | Costume visual knowledge base: structure, material, garments and full looks |
+| [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) | Art style vault: visual language as verifiable references and prompts |
+| [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) | ASCII cinema engine: 240×120 character frames, deterministic rendering |
+| [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) | ASCII / kinetic-type director: compile one line into a transformation chain |
+| [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) | 2D anime MV studio: one character image, one song, one finished film |
+| [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) | Virtual heroine atlas: 132 characters, design and virality dissected |
+| [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | Code-animation studio: MotionIR → Remotion → MP4 |
+| [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | Screenwriting and script diagnosis: 14 evidence-based QC gates |
+
+<p align="center"><sub>Visual Ecosystem Matrix · eight repositories, each works alone, together they compose.</sub></p>
