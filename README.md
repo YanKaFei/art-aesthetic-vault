@@ -22,9 +22,7 @@
 
 ## 60 秒看完
 
-<a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">
-  <img src="docs/media/preview.gif" width="100%" alt="60 秒视频预览：10 种风格与使用方式">
-</a>
+[![60 秒视频预览](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
 
 <p align="center"><sub>▶ 内嵌为 6 秒 GIF 预览；<a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">点此播放完整 60 秒 MP4</a>（GitHub README 不保证内嵌 MP4）。</sub></p>
 

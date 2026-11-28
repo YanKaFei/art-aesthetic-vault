@@ -21,9 +21,7 @@
 
 ## Watch the 60-second film
 
-<a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">
-  <img src="docs/media/preview.gif" width="100%" alt="60-second preview">
-</a>
+[![60-second preview](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
 
 <p align="center"><sub>Inline GIF preview · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">watch the full 60s MP4</a> (GitHub README does not reliably embed MP4).</sub></p>
 
