@@ -23,7 +23,7 @@
 
 [![60-second preview](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
 
-<p align="center"><sub>Inline GIF preview · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">watch the full 60s MP4</a> (GitHub README does not reliably embed MP4).</sub></p>
+<p align="center"><sub>Inline full 60s low-fps GIF · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">watch the full 60s MP4</a> (GitHub README does not reliably embed MP4).</sub></p>
 
 ---
 
@@ -105,6 +105,28 @@ There are **60 style cards** in total; the 10 below are the deep-demo entrances.
 | 10 | [East Asian ink / fine line](50-knowledge-base/03-style-dossiers/desc-eastern-wild-ink.md) | 8 | Chinese/Japanese traditions separated |
 
 ---
+
+## 1.0 is still here: the four axes
+
+2.0 is an **evidence layer**, not a deletion of 1.0. The old directories, cards and images are still in the repo:
+
+<table>
+<tr>
+<td width="50%"><img src="99-attachments/readme/axis-1-movements.jpg" width="100%"><br><b><a href="10-movements/">Movements · 421</a></b><br><sub>names, seven layers, palettes</sub></td>
+<td width="50%"><img src="99-attachments/readme/axis-2-handraw.jpg" width="100%"><br><b><a href="30-handraw-style/styles_200_reorganized.md">Handraw · 274</a></b><br><sub>numbered references + catalogue</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="99-attachments/readme/axis-3-films.jpg" width="100%"><br><b><a href="40-films/">Films · 100</a></b><br><sub>director → film</sub></td>
+<td width="50%"><img src="99-attachments/readme/axis-4-shots.jpg" width="100%"><br><b><a href="45-shots/">Shots · 157</a></b><br><sub>camera recipes and parameters</sub></td>
+</tr>
+</table>
+
+**The shot cards did not disappear.** `45-shots/` still has **159 Markdown files / 157 camera recipes**, e.g.
+[`color-block-step-wipe`](45-shots/transition/color-block-step-wipe.md),
+[`bubble-swarm-takeover`](45-shots/transition/bubble-swarm-takeover.md),
+[`line-carry-transition`](45-shots/transition/line-carry-transition.md).
+
+2.0 did not renumber them or count them as new evidence; they remain the 1.0 **index and toolbox**. 2.0 adds per-image L3, rights layers and UAT on top.
 
 ## How to use
 

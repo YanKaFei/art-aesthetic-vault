@@ -24,7 +24,7 @@
 
 [![60 秒视频预览](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
 
-<p align="center"><sub>▶ 内嵌为 6 秒 GIF 预览；<a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">点此播放完整 60 秒 MP4</a>（GitHub README 不保证内嵌 MP4）。</sub></p>
+<p align="center"><sub>▶ 内嵌为完整 60 秒低帧率 GIF；<a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">点此播放完整 60 秒 MP4</a>（GitHub README 不保证内嵌 MP4）。</sub></p>
 
 ---
 
@@ -116,6 +116,29 @@
 完整入口：[R8 第一阶段 10 风格](50-knowledge-base/00-navigation/R8第一阶段10风格.md)
 
 ---
+
+## 1.0 没有消失：四条轴还在
+
+2.0 是**证据层**，不是把 1.0 删掉。旧的目录、卡片、图片仍然在仓库里：
+
+<table>
+<tr>
+<td width="50%"><img src="99-attachments/readme/axis-1-movements.jpg" width="100%"><br><b><a href="10-movements/">画派 · 421</a></b><br><sub>10-movements/ · 名称、七层、配色</sub></td>
+<td width="50%"><img src="99-attachments/readme/axis-2-handraw.jpg" width="100%"><br><b><a href="30-handraw-style/styles_200_reorganized.md">手绘 · 274</a></b><br><sub>30-handraw-style/ · 编号参考图 + 目录</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="99-attachments/readme/axis-3-films.jpg" width="100%"><br><b><a href="40-films/">电影 · 100</a></b><br><sub>40-films/ · 导演 → 电影</sub></td>
+<td width="50%"><img src="99-attachments/readme/axis-4-shots.jpg" width="100%"><br><b><a href="45-shots/">镜头 · 157</a></b><br><sub>45-shots/ · 运镜配方与参数</sub></td>
+</tr>
+</table>
+
+**镜头卡没有消失。** `45-shots/` 仍有 **159 个 Markdown 文件 / 157 张运镜配方**，例如
+[`color-block-step-wipe`](45-shots/transition/color-block-step-wipe.md)、
+[`bubble-swarm-takeover`](45-shots/transition/bubble-swarm-takeover.md)、
+[`line-carry-transition`](45-shots/transition/line-carry-transition.md)。
+
+2.0 没有把这些旧卡重新编号，也没有把它们塞进新的证据统计；它们仍然是 1.0 的**索引与工具箱**。
+2.0 只在其上补了 10 种风格的逐图 L3、权利分层和 UAT。
 
 ## 怎么用
 
