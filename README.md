@@ -11,6 +11,7 @@
 [![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault/stargazers)
 [![License](https://img.shields.io/github/license/YanKaFei/art-aesthetic-vault?style=flat-square)](LICENSE)
 [![Obsidian](https://img.shields.io/badge/Obsidian-vault-7C3AED?style=flat-square&logo=obsidian)](https://obsidian.md)
+[![Release](https://img.shields.io/github/v/release/YanKaFei/art-aesthetic-vault?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault/releases/tag/v2.0.0)
 [![UAT](https://img.shields.io/badge/UAT-waiting%20for%20script-B08D57?style=flat-square)](reports/r8/R8_UAT_TASK.md)
 
 [中文](README.md) ｜ [English](#english) ｜ [10 风格地图](50-knowledge-base/00-navigation/R8第一阶段10风格.md) ｜ [版本审计](reports/r8/R8_RELEASE_AUDIT.md)
@@ -21,11 +22,11 @@
 
 ## 60 秒看完
 
-<a href="docs/media/art-aesthetic-vault-2.0.mp4">
+<a href="https://github.com/YanKaFei/art-aesthetic-vault/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">
   <img src="docs/media/preview.gif" width="100%" alt="60 秒视频预览：10 种风格与使用方式">
 </a>
 
-<p align="center"><sub>▶ 内嵌为 6 秒 GIF 预览；<a href="docs/media/art-aesthetic-vault-2.0.mp4">点此播放完整 60 秒 MP4</a>（GitHub README 不保证内嵌 MP4）。</sub></p>
+<p align="center"><sub>▶ 内嵌为 6 秒 GIF 预览；<a href="https://github.com/YanKaFei/art-aesthetic-vault/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4">点此播放完整 60 秒 MP4</a>（GitHub README 不保证内嵌 MP4）。</sub></p>
 
 ---
 
