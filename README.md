@@ -4,6 +4,18 @@
 
 # 艺术审美风格库 2.0
 
+<p align="center" data-ecosystem-nav="1"><sub><b>视觉生态矩阵</b> · <a href="https://github.com/YanKaFei/Costume-Director-Vault-Starter">Costume</a> · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0">Art</a> · <a href="https://github.com/YanKaFei/ascii-cinema-engine">ASCII Cinema</a> · <a href="https://github.com/YanKaFei/ascii-h3-director">ASCII H3</a> · <a href="https://github.com/YanKaFei/2d-limited-mv-studio">2D MV</a> · <a href="https://github.com/YanKaFei/virtual-heroine-atlas">Virtual Heroine</a> · <a href="https://github.com/YanKaFei/code-animation-design-studio">Code Animation</a> · <a href="https://github.com/YanKaFei/kitten-punch-screenwriting">Kitten Punch</a></sub></p>
+
+<p align="center">
+  <b>中文</b> ·
+  <a href="README.en.md">English</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.fr.md">Français</a>
+</p>
+
+<p align="center"><sub><a href="50-knowledge-base/00-navigation/R8第一阶段10风格.md">10 风格地图</a> ｜ <a href="reports/r8/R8_RELEASE_AUDIT.md">版本审计</a></sub></p>
+
 **不是堆风格词，是把视觉语言拆成可验证、可调用的知识。**
 
 `203 张参考` · `196 件作品` · `80 张 L3 深度研究` · `10 种示范风格` · `172 张提示词卡`
@@ -14,7 +26,6 @@
 [![Release](https://img.shields.io/github/v/release/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/tag/v2.0.0)
 [![UAT](https://img.shields.io/badge/UAT-waiting%20for%20script-B08D57?style=flat-square)](reports/r8/R8_UAT_TASK.md)
 
-[中文](README.md) ｜ [English](README.en.md) ｜ [10 风格地图](50-knowledge-base/00-navigation/R8第一阶段10风格.md) ｜ [版本审计](reports/r8/R8_RELEASE_AUDIT.md)
 
 </div>
 
@@ -310,11 +321,19 @@ README 媒体使用 CC0 / Public Domain 图像，不含私人帧。
 
 ---
 
-## DSH ecosystem
+## 视觉生态矩阵
 
-- [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) — 服装视觉知识库
-- [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) — 艺术风格库
-- [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) — ASCII 电影引擎
-- [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) — ASCII / 动态字体导演
-- [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) — 2D 动画 MV 工坊
-- [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) — 虚拟女主角图鉴
+八个仓库，一条从剧本到成片的视觉生产链。每个仓库可以单独使用，也可以按需拼接；五种语言版本各自独立，中文为主版本。
+
+| 模块 | 简介 |
+|---|---|
+| [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) | 服装视觉知识库：结构、材质、单品与完整造型 |
+| [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) | 艺术风格库：把视觉语言拆成可验证的参考与提示词 |
+| [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) | ASCII 电影引擎：240×120 字符帧与确定性渲染 |
+| [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) | ASCII / 动态字体导演：把一句话编译成变形链 |
+| [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) | 2D 动画 MV 工坊：一张角色图、一首歌、一条成片 |
+| [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) | 虚拟女主角图鉴：132 位角色的设计与传播拆解 |
+| [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | 代码动画设计工坊：MotionIR → Remotion → MP4 |
+| [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | 剧本诊断与编剧强化：14 道证据式 QC |
+
+<p align="center"><sub>视觉生态矩阵 · Visual Ecosystem Matrix</sub></p>

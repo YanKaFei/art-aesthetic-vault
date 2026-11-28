@@ -4,6 +4,17 @@
 
 # Art Aesthetic Vault 2.0
 
+<p align="center" data-ecosystem-nav="1"><sub><b>Visual Ecosystem Matrix</b> · <a href="https://github.com/YanKaFei/Costume-Director-Vault-Starter">Costume</a> · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0">Art</a> · <a href="https://github.com/YanKaFei/ascii-cinema-engine">ASCII Cinema</a> · <a href="https://github.com/YanKaFei/ascii-h3-director">ASCII H3</a> · <a href="https://github.com/YanKaFei/2d-limited-mv-studio">2D MV</a> · <a href="https://github.com/YanKaFei/virtual-heroine-atlas">Virtual Heroine</a> · <a href="https://github.com/YanKaFei/code-animation-design-studio">Code Animation</a> · <a href="https://github.com/YanKaFei/kitten-punch-screenwriting">Kitten Punch</a></sub></p>
+
+<p align="center">
+  <a href="README.md">中文</a> ·
+  <b>English</b> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.fr.md">Français</a>
+</p>
+
+
 **Fewer style names. Better evidence.**
 
 `203 references` · `196 unique works` · `80 L3 image studies` · `10 demonstrated styles` · `172 prompt cards`
@@ -264,11 +275,19 @@ It will not add more style words. It will make “why does it look like that?”
 
 ---
 
-## DSH ecosystem
+## Visual Ecosystem Matrix
 
-- [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) — costume visual knowledge
-- [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) — art style vault
-- [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) — ASCII film engine
-- [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) — ASCII / kinetic type director
-- [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) — 2D animation MV studio
-- [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) — virtual heroine atlas
+Eight repositories, one production chain from script to screen. Each works alone; together they compose. This README set is independent in five languages, with Chinese as the reference edition.
+
+| Module | What it is |
+|---|---|
+| [Costume](https://github.com/YanKaFei/Costume-Director-Vault-Starter) | Costume visual knowledge base: structure, material, garments and full looks |
+| [Art](https://github.com/YanKaFei/art-aesthetic-vault-2.0) | Art style vault: visual language as verifiable references and prompts |
+| [ASCII Cinema](https://github.com/YanKaFei/ascii-cinema-engine) | ASCII cinema engine: 240×120 character frames, deterministic rendering |
+| [ASCII H3](https://github.com/YanKaFei/ascii-h3-director) | ASCII / kinetic-type director: compile one line into a transformation chain |
+| [2D MV](https://github.com/YanKaFei/2d-limited-mv-studio) | 2D anime MV studio: one character image, one song, one finished film |
+| [Virtual Heroine](https://github.com/YanKaFei/virtual-heroine-atlas) | Virtual heroine atlas: 132 characters, design and virality dissected |
+| [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | Code-animation studio: MotionIR → Remotion → MP4 |
+| [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | Screenwriting and script diagnosis: 14 evidence-based QC gates |
+
+<p align="center"><sub>Visual Ecosystem Matrix · Visual Ecosystem Matrix</sub></p>
