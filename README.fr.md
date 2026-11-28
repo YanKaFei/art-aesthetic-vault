@@ -26,7 +26,6 @@
 
 [![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
 [![License](https://img.shields.io/github/license/YanKaFei/art-aesthetic-vault-2.0?style=flat-square)](LICENSE)
-[![Obsidian](https://img.shields.io/badge/Obsidian-vault-7C3AED?style=flat-square&logo=obsidian)](https://obsidian.md)
 [![Release](https://img.shields.io/github/v/release/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/tag/v2.0.0)
 [![UAT](https://img.shields.io/badge/UAT-waiting%20for%20script-B08D57?style=flat-square)](reports/r8/R8_UAT_TASK.md)
 

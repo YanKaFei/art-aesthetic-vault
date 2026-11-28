@@ -11,7 +11,6 @@
 [![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
 [![License](https://img.shields.io/github/license/YanKaFei/art-aesthetic-vault-2.0?style=flat-square)](LICENSE)
 ![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-DSH-4D6BFE?style=flat-square)
-[![Obsidian](https://img.shields.io/badge/Obsidian-vault-7C3AED?style=flat-square&logo=obsidian)](https://obsidian.md)
 [![UAT](https://img.shields.io/badge/UAT-waiting%20for%20script-B08D57?style=flat-square)](reports/r8/R8_UAT_TASK.md)
 
 <p align="center"><a href="#user-content-what">它是什么</a> ｜ <a href="#user-content-evidence">证据</a> ｜ <a href="#user-content-languages">十种语言</a> ｜ <a href="#user-content-ecosystem">生态矩阵</a></p>
