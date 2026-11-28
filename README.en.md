@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="#films"><img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · three reworked films"></a>
+<a href="#user-content-films"><img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · three reworked films"></a>
 
 # Art Aesthetic Vault 2.0
 
@@ -19,7 +19,7 @@
 
 `203 references` · `196 unique works` · `80 L3 image studies` · `10 demonstrated styles` · `172 prompt cards`
 
-<p align="center"><a href="#films"><b>▶ Three films</b></a> ｜ <a href="#languages">10 languages</a> ｜ <a href="#evidence">Evidence</a></p>
+<p align="center"><a href="#user-content-films"><b>▶ Three films</b></a> ｜ <a href="#user-content-languages">10 languages</a> ｜ <a href="#user-content-evidence">Evidence</a></p>
 
 <img src="docs/media/films/stats.png" width="100%" alt="203 references · 196 unique works · 80 L3 · 10 styles" />
 
