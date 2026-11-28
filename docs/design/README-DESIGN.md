@@ -87,7 +87,11 @@ GitHub README 会清洗：
 - [x] 中文标题 Songti、数字 Bodoni、标签 Menlo
 - [ ] 375px 由 GitHub 原生响应式承担；三列表格在窄屏会横向滚动（已避免用于正文）
 
-## 7. 复现
+## 7. 预览
+
+![README preview](readme-preview.jpg)
+
+## 8. 复现
 
 图版生成脚本在仓库外的工作区 `films/design/hero_what.py`；  
 GIF 由三条成片以 640px / 10fps / 48 色生成；  
