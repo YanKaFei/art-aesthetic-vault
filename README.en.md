@@ -58,7 +58,7 @@ The archive as a place: brass rails, suspended plates, dust and warm light. <a h
 
 | L0 | L1 | L2 | **L3** | L4 | L5 | L6 |
 |---|---|---|---|---|---|---|
-| resource | overview / contact sheet | single-image observation | **deep study (region evidence)** | cross-image comparison | transfer | generation |
+| resource | overview | image | **deep** | compare | transfer | generate |
 
 - **80 L3 studies**: read one by one, analysed one by one, traced back one by one.
 - **123 legacy L1 / unmarked**: kept as leads, never promoted to L3.
