@@ -70,7 +70,7 @@ GitHub README 会清洗：
 - `<video>` 标签；
 - `<a name>` 会被重写为 `user-content-*`。
 
-因此：
+因此（README 无按钮、无输入框、无异步列表，UI 状态门不适用）：
 
 - 字体与版式由 **PNG 图版**承载；
 - 影片用 **GIF 自动播放** + MP4 链接；
@@ -85,7 +85,8 @@ GitHub README 会清洗：
 - [x] DeepSeek Harness 在标题、正文、章节、topics 中出现
 - [x] 图版颜色全部来自 tokens；无渐变 / 发光 / 圆角卡片
 - [x] 中文标题 Songti、数字 Bodoni、标签 Menlo
-- [ ] 375px 由 GitHub 原生响应式承担；三列表格在窄屏会横向滚动（已避免用于正文）
+- [x] 375px 由 GitHub 原生响应式承担；两列表格在窄屏可横向滚动（GitHub 原生行为）
+- [x] README 没有按钮/输入框，故 5 态与 error 态不适用；没有用占位文案
 
 ## 7. 预览
 
