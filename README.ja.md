@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · 艺术审美风格库">
+<img src="docs/media/films/plate-01-what-is.png" width="100%" alt="Art Aesthetic Vault 2.0 · 検証できる視覚アーカイブ">
 
 # アート美学スタイル・ライブラリ 2.0
 
@@ -20,6 +20,8 @@
 
 `203 点の参考` · `196 件の作品` · `80 点の L3 深掘り研究` · `10 種の模範スタイル` · `172 枚のプロンプトカード`
 
+<sub>Built with DeepSeek Harness (DSH)</sub>
+
 <img src="docs/media/films/stats.png" width="100%" alt="203 references · 196 unique works · 80 L3 · 10 styles" />
 
 [![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
@@ -33,9 +35,9 @@
 
 ---
 
-## 3本の映像、3つの見方
+## 3本の紹介映像
 
-同じ紙・墨・金・朱印、3つのメディア：空間、タイポグラフィ、巻物。どれも「静的なスライドに少し動きを足した」ものではなく、動きそのものが第一言語です。
+同じ紙・墨・金・朱印を、空間・タイポグラフィ・巻物の3つのメディアに移した紹介映像。「入口」ではなく、このアーカイブが何をするかを示す3本です。
 
 <table>
 <tr>
@@ -65,11 +67,6 @@
 
 <p align="center"><sub>▶ GIF プレビューは自動再生されます。画面または「全編」をクリックすると 1080p の本編が見られます。3本ともオリジナルのサウンドトラック付きです。</sub></p>
 
-<details><summary><sub>旧・60秒の静的スライド映像（代替済み）</sub></summary>
-
-[![60-second preview](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
-
-</details>
 
 ---
 
@@ -135,7 +132,7 @@
 - 「なんとなく似ている」から、再検証できる領域・ライセンス・反例へ；
 - 「すべて完了」から、明示された有限サンプル・BLOCKED・NOT_RUN へ；
 - スタイル名から、人物／動物／屋内／屋外／小道具という 5 類型のプロンプトへ；
-- 静的な文書から、60 秒動画・Release・A/B UAT タスクへ。
+- 静的な文書から、3本の映像・Release・A/B UAT タスクへ。
 
 > 1.0 は規模の索引であり、2.0 は証拠の手本です。両者は置き換えの関係ではなく、2.0 が「なぜそう言えるのか」を補ったものです。
 
@@ -143,7 +140,7 @@
 
 ## 10 種の模範スタイル
 
-<img src="docs/media/styles-grid.png" width="100%" alt="10 种示范风格：墨线水彩、颗粒色块、焦虑线描、清线科幻、水粉、中世纪墨线、超现实空间、新艺术、低调摄影、东方墨线">
+<img src="docs/media/styles-grid-clean.png" width="100%" alt="10 种示范风格：墨线水彩、颗粒色块、焦虑线描、清线科幻、水粉、中世纪墨线、超现实空间、新艺术、低调摄影、东方墨线">
 
 | # | スタイル | 中核 | ひとこと |
 |---:|---|---:|---|
@@ -160,9 +157,7 @@
 
 完全な入口：[R8 第 1 フェーズ 10 スタイル](50-knowledge-base/00-navigation/R8第一阶段10风格.md)
 
-[![10 言語 · 14 秒](docs/media/styles-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/styles-preview.mp4)
 
-<p align="center"><sub>14 秒 · 10 言語 / 9 種が 8 枚の下限に到達 / 1 種は限られたサンプル · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/styles-preview.mp4">MP4</a></sub></p>
 
 ---
 
@@ -189,15 +184,11 @@
 2.0 はこれらの旧カードを採番し直したわけでも、新しい証拠統計に押し込んだわけでもありません。それらは今も 1.0 の**索引であり道具箱**です。
 2.0 はその上に、10 種のスタイルの画像ごとの L3、権利の階層分け、UAT を補っただけです。
 
-[![1.0 は消えていない · 14 秒](docs/media/legacy-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4)
 
-<p align="center"><sub>14 秒 · 421 画派 / 274 手描き / 100 映画 / 157 カメラワーク · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4">MP4</a></sub></p>
 
 ## 使い方
 
-[![使い方 · 17 秒](docs/media/workflow-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4)
 
-<p align="center"><sub>17 秒 · Obsidian / CLI / Skill + 脚本からアセットまで · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4">MP4</a></sub></p>
 
 ### 1. Obsidian の Vault として読む
 
@@ -259,9 +250,7 @@ python3 .repo/kb.py stats
 > **80 枚の L3 は実際に画像を読んだもの；123 枚の旧参考はそうではない。**  
 > この違いは索引に書き込んであり、読者に推測させません。
 
-[![5 層の証拠 · 14 秒](docs/media/evidence-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4)
 
-<p align="center"><sub>14 秒 · 参考画像 → L3 → マトリクス → プロンプト → 制約 · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4">MP4</a></sub></p>
 
 ---
 
@@ -289,7 +278,7 @@ python3 .repo/kb.py stats
   13-prompt-cards/   172 枚のプロンプトカード
   09-film-visual/    映画の静止フレーム研究（非公開）
 reports/r8/          監査、UAT タスク、対照テンプレート
-docs/media/          README 用の画像、60 秒動画
+docs/media/          README 用の画像、3本の映像とプレート
 .repo/kb.py          軽量検索
 ```
 

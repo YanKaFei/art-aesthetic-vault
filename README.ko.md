@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · 예술 심미 스타일 라이브러리">
+<img src="docs/media/films/plate-01-what-is.png" width="100%" alt="Art Aesthetic Vault 2.0 · 검증 가능한 시각 아카이브">
 
 # 예술 심미 스타일 라이브러리 2.0
 
@@ -20,6 +20,8 @@
 
 `레퍼런스 203장` · `작품 196점` · `L3 심층 연구 80장` · `시연 스타일 10종` · `프롬프트 카드 172장`
 
+<sub>Built with DeepSeek Harness (DSH)</sub>
+
 <img src="docs/media/films/stats.png" width="100%" alt="203 references · 196 unique works · 80 L3 · 10 styles" />
 
 [![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
@@ -33,9 +35,9 @@
 
 ---
 
-## 세 편의 영화, 세 가지 방식
+## 세 편의 소개 영상
 
-같은 종이·먹·금·주인(朱印), 세 가지 매체: 공간, 타이포그래피, 두루마리. 세 편 모두 "정지된 슬라이드에 약간의 움직임"이 아니라, 움직임 자체가 첫 번째 언어입니다.
+같은 종이·먹·금·주인(朱印)을 세 가지 매체로 옮긴 소개 영상. "입구"가 아니라, 이 아카이브가 무엇을 하는지 보여주는 세 편입니다.
 
 <table>
 <tr>
@@ -65,11 +67,6 @@
 
 <p align="center"><sub>▶ GIF 미리보기는 자동 재생됩니다; 화면이나 “전체 영상”을 누르면 1080p 원본을 볼 수 있습니다. 세 편 모두 원본 사운드트랙이 있습니다.</sub></p>
 
-<details><summary><sub>이전 60초 정적 슬라이드 영상 (대체됨)</sub></summary>
-
-[![60-second preview](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
-
-</details>
 
 ---
 
@@ -135,7 +132,7 @@
 - "비슷해 보인다"에서 재검토 가능한 영역, 라이선스, 반례로;
 - "전부 완료됐다"에서 명시적인 제한 표본, BLOCKED, NOT_RUN으로;
 - 스타일 이름에서 인물/동물/실내/실외/소품 다섯 갈래 프롬프트로;
-- 정적 문서에서 60초 영상, Release, A/B UAT 과제로.
+- 정적 문서에서 세 편의 영상, Release, A/B UAT 과제로.
 
 > 1.0은 규모의 색인이고, 2.0은 근거의 표본입니다. 둘은 대체 관계가 아니며, 2.0이 "무엇을 근거로"를 채워 넣었습니다.
 
@@ -143,7 +140,7 @@
 
 ## 시연 스타일 10종
 
-<img src="docs/media/styles-grid.png" width="100%" alt="시연 스타일 10종: 잉크 선 수채, 거친 입자 색면, 불안한 선묘, 클린 라인 SF, 구아슈, 중세 잉크 선, 초현실 공간, 아르누보, 로우키 사진, 동양 잉크 선">
+<img src="docs/media/styles-grid-clean.png" width="100%" alt="시연 스타일 10종: 잉크 선 수채, 거친 입자 색면, 불안한 선묘, 클린 라인 SF, 구아슈, 중세 잉크 선, 초현실 공간, 아르누보, 로우키 사진, 동양 잉크 선">
 
 | # | 스타일 | 핵심 | 한 줄 |
 |---:|---|---:|---|
@@ -160,9 +157,7 @@
 
 전체 입구: [R8 1단계 10종 스타일](50-knowledge-base/00-navigation/R8第一阶段10风格.md)
 
-[![10개 언어 · 14초](docs/media/styles-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/styles-preview.mp4)
 
-<p align="center"><sub>14초 · 10개 언어 / 9종은 8장 하한 도달 / 1종 제한 표본 · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/styles-preview.mp4">MP4</a></sub></p>
 
 ---
 
@@ -189,15 +184,11 @@
 2.0은 이 옛 카드들의 번호를 다시 매기지 않았고, 새 근거 통계에 끼워 넣지도 않았습니다. 이 카드들은 여전히 1.0의 **색인과 도구 상자**입니다.
 2.0은 그 위에 10종 스타일의 이미지별 L3, 권리 계층화, UAT만 덧붙였습니다.
 
-[![1.0은 사라지지 않았습니다 · 14초](docs/media/legacy-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4)
 
-<p align="center"><sub>14초 · 화파 421 / 수작업 274 / 영화 100 / 숏 157 · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4">MP4</a></sub></p>
 
 ## 사용법
 
-[![사용법 · 17초](docs/media/workflow-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4)
 
-<p align="center"><sub>17초 · Obsidian / CLI / Skill + 대본에서 에셋까지 · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4">MP4</a></sub></p>
 
 ### 1. Obsidian 보관소로 읽기
 
@@ -259,9 +250,7 @@ python3 .repo/kb.py stats
 > **L3 80장은 실제로 이미지를 읽은 결과이고, 옛 레퍼런스 123장은 그렇지 않습니다.**  
 > 이 차이는 색인에 적혀 있으며, 독자가 짐작할 몫이 아닙니다.
 
-[![다섯 층의 근거 · 14초](docs/media/evidence-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4)
 
-<p align="center"><sub>14초 · 레퍼런스 이미지 → L3 → 매트릭스 → 프롬프트 → 제약 · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4">MP4</a></sub></p>
 
 ---
 
@@ -289,7 +278,7 @@ python3 .repo/kb.py stats
   13-prompt-cards/   프롬프트 카드 172장
   09-film-visual/    영화 정지 프레임 연구(사적)
 reports/r8/          감사, UAT 과제, 대조 템플릿
-docs/media/          README 이미지, 60초 영상
+docs/media/          README 이미지, 세 편의 영상과 플레이트
 .repo/kb.py          경량 검색
 ```
 

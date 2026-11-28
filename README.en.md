@@ -1,8 +1,20 @@
 <div align="center">
 
-<a href="#user-content-films"><img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · three reworked films"></a>
+<a href="#user-content-what"><img src="docs/media/films/plate-01-what-is.png" width="100%" alt="Art Aesthetic Vault 2.0 · an auditable archive of visual language: 203 references → 80 L3 studies → 172 prompt cards"></a>
 
 # Art Aesthetic Vault 2.0
+
+**Turn “what does it look like?” into “what makes it look like that?”**
+
+`203 references` · `196 unique works` · `80 L3 studies` · `10 languages` · `172 prompt cards`
+
+[![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
+[![License](https://img.shields.io/github/license/YanKaFei/art-aesthetic-vault-2.0?style=flat-square)](LICENSE)
+![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-DSH-4D6BFE?style=flat-square)
+[![Obsidian](https://img.shields.io/badge/Obsidian-vault-7C3AED?style=flat-square&logo=obsidian)](https://obsidian.md)
+[![UAT](https://img.shields.io/badge/UAT-waiting%20for%20script-B08D57?style=flat-square)](reports/r8/R8_UAT_TASK.md)
+
+<p align="center"><a href="#user-content-what">What it is</a> ｜ <a href="#user-content-evidence">Evidence</a> ｜ <a href="#user-content-languages">Ten languages</a> ｜ <a href="#user-content-ecosystem">Ecosystem</a></p>
 
 <p align="center" data-ecosystem-nav="1"><sub><b>Visual Ecosystem Matrix</b> · <a href="https://github.com/YanKaFei/Costume-Director-Vault-Starter">Costume</a> · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0">Art</a> · <a href="https://github.com/YanKaFei/ascii-cinema-engine">ASCII Cinema</a> · <a href="https://github.com/YanKaFei/ascii-h3-director">ASCII H3</a> · <a href="https://github.com/YanKaFei/2d-limited-mv-studio">2D MV</a> · <a href="https://github.com/YanKaFei/virtual-heroine-atlas">Virtual Heroine</a> · <a href="https://github.com/YanKaFei/code-animation-design-studio">Code Animation</a> · <a href="https://github.com/YanKaFei/kitten-punch-screenwriting">Kitten Punch</a></sub></p>
 
@@ -14,315 +26,189 @@
   <a href="README.fr.md">Français</a>
 </p>
 
-
-**Fewer style names. Better evidence.**
-
-`203 references` · `196 unique works` · `80 L3 image studies` · `10 demonstrated styles` · `172 prompt cards`
-
-<p align="center"><a href="#user-content-films"><b>▶ Three films</b></a> ｜ <a href="#user-content-languages">10 languages</a> ｜ <a href="#user-content-evidence">Evidence</a></p>
-
-<img src="docs/media/films/stats.png" width="100%" alt="203 references · 196 unique works · 80 L3 · 10 styles" />
-
-[![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
-[![License](https://img.shields.io/github/license/YanKaFei/art-aesthetic-vault-2.0?style=flat-square)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/tag/v2.0.0)
-[![UAT](https://img.shields.io/badge/UAT-waiting%20for%20script-B08D57?style=flat-square)](reports/r8/R8_UAT_TASK.md)
-
-[中文](README.md) ｜ **English** ｜ [10-style map](50-knowledge-base/00-navigation/R8第一阶段10风格.md) ｜ [Release audit](reports/r8/R8_RELEASE_AUDIT.md)
-
 </div>
 
 ---
 
-<a name="films"></a>
+<a name="what"></a>
 
-<sub>01 / FILMS</sub>
+<sub>01 / WHAT IT IS</sub>
 
-## Three ways to move a vault
+## An archive you can audit
 
-Same paper, ink, gold and cinnabar — three media: space, type, and a handscroll. None of these is a slide deck with a little motion added; motion is the first language.
+Most style libraries answer “what does it look like?” This one answers “**what makes it look like that**”, and how to hand that to another model.
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-<a href="docs/media/films/01-the-vault.mp4"><img src="docs/media/films/01-the-vault.gif" width="100%" alt="The Vault · three.js"></a>
-<br><b>01 · THE VAULT</b>
-<br><sub>three.js · 40 s · 1080p30</sub>
-<br><sub>A dark archive, one continuous take</sub>
-<br><a href="docs/media/films/01-the-vault.mp4"><sub>▶ full film</sub></a>
-</td>
-<td width="33%" valign="top" align="center">
-<a href="docs/media/films/02-not-the-name.mp4"><img src="docs/media/films/02-not-the-name.gif" width="100%" alt="Not the Name. · code animation"></a>
-<br><b>02 · NOT THE NAME.</b>
-<br><sub>code-animation-design-studio · 38 s · 1080p30</sub>
-<br><sub>Nine movements, hard cuts, one thesis</sub>
-<br><a href="docs/media/films/02-not-the-name.mp4"><sub>▶ full film</sub></a>
-</td>
-<td width="33%" valign="top" align="center">
-<a href="docs/media/films/03-ten-breaths.mp4"><img src="docs/media/films/03-ten-breaths.gif" width="100%" alt="Ten Breaths · handscroll"></a>
-<br><b>03 · TEN BREATHS</b>
-<br><sub>Python / PIL / numpy · 40 s · 1080p30</sub>
-<br><sub>A 25-metre handscroll, panned by breath</sub>
-<br><a href="docs/media/films/03-ten-breaths.mp4"><sub>▶ full film</sub></a>
-</td>
-</tr>
-</table>
+Every piece of knowledge walks the same five steps: **reference card → per-image observation → cross-image matrix → prompt → evidence level**. Every reference carries source, licence and hash; every L3 study lands on a region of the image; every prompt says whether it is `IMAGE_DERIVED` or `TEMPLATE_DERIVED`.
 
-<p align="center"><sub>▶ GIF previews autoplay; click a frame or “full film” for the 1080p cut. All three have original procedural scores.</sub></p>
+The vault is written and maintained with **DeepSeek Harness (DSH)**: retrieval, audits, README and the three films were produced in one reproducible session. It is not an advertisement for AI; it is a working document an agent can call and a person can check line by line.
 
-<details>
-<summary><sub>Old 60-second static-slide film (superseded)</sub></summary>
+<p align="center"><a href="docs/media/films/01-the-vault.mp4"><img src="docs/media/films/01-the-vault.gif" width="78%" alt="The Vault · three.js · a dark archive in one continuous take"></a></p>
 
-[![60-second preview](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
-
-</details>
-
----
-
-## What this is
-
-Most “style prompt” collections are images plus artist names. They do not tell you which features are shared, which are one-off, or whether anyone actually looked at the image.
-
-This vault makes the knowledge auditable:
-
-- **reference** with source, license, hash;
-- **per-image study** of line, colour, material, space and light;
-- **cross-image matrix** separating shared features from one-offs;
-- **prompts**: pure style, modules, five subjects, limits;
-- **evidence levels**: L0–L6 research depth, S0–S8 maturity;
-- **honest boundaries**: deep study vs. theory vs. limited sample vs. original design.
-
-> The question is not “what does it look like?”
-> It is “**what makes it look like that, and can I hand that to another model?**”
-
----
-
-## Current numbers
-
-| | Count | Note |
-|---|---:|---|
-| Reference cards | **203** | **196 unique works** after dedupe |
-| L3 image studies | **80** | individually read, per-image evidence |
-| Legacy L1 / unmarked | **123** | kept as leads, not promoted to L3 |
-| Prompt cards | **172** | 85 image-derived, 87 template-derived |
-| Demonstrated styles | **10** | 9 reach the 8-image floor; 1 limited |
-| Visual elements | **60** | 40 with region evidence |
-| Narrative / comparison cards | **35 / 20** | emotion, motif, hard/soft light |
-| Motion cards | **5** | DIDACTIC, not real film motion |
-| Style cards | **60** | historical, descriptive, medium, composite |
-
-**Rights are not hand-waved as “open source”:**
-
-- CC0: **183**
-- CC-BY-4.0: **8**
-- CC BY-SA 4.0: **6**
-- Public domain (NASA/NSS): **3**
-- CC BY-NC-SA 3.0: **3** (Derideal, external link only)
-- Private film frames: **8** (low-key research; not published)
-
----
-
-## 1.0 → 2.0
-
-| Dimension | 1.0 (README.v1) | 2.0 (frozen audit) |
-|---|---|---|
-| Organisation | 421 movements · 274 handraw · 100 films · 157 shots · 746 images / 686 notes, name + seven layers | 60 style cards · 10 deep demos · 203 refs · 196 unique works |
-| Depth | images + templates, no per-image evidence | **80 L3** per-image studies; **123 legacy** explicitly downgraded |
-| Prompts | seven-layer template | **172**: 85 IMAGE_DERIVED + 87 TEMPLATE_DERIVED |
-| Rights | mixed, not itemised | CC0 183 · CC-BY 8 · CC BY-SA 6 · PD 3 · NC 3 · private 8 |
-| Verification | no real S6/S7/S8 state | S6 self-review; **S7 BLOCKED; S8 NOT_RUN** |
-| Workflow | style / layer lookup | script → 3–5 proposals → confirmation → assets / 15s / UAT |
-
-1.0 was a scale index. 2.0 is an evidence sample. The point is not more style words; it is “why does it look like that?”
-
-There are **60 style cards** in total; the 10 below are the deep-demo entrances.
-
----
-
-<a name="languages"></a>
-
-## 10 demonstrated styles
-
-<img src="docs/media/styles-grid.png" width="100%" alt="Ten demonstrated styles">
-
-| # | Style | Core | One line |
-|---:|---|---:|---|
-| 1 | [Ink-line watercolour](50-knowledge-base/03-style-dossiers/desc-ink-line-watercolor.md) | 8+3 | line is structure; paper is light |
-| 2 | [Grainy colour block](50-knowledge-base/03-style-dossiers/desc-grainy-colour-block.md) | 8 | lithograph grain vs. pastel tooth |
-| 3 | [Anxious line](50-knowledge-base/03-style-dossiers/desc-anxious-line.md) | 9 | sparse broken line can be tense |
-| 4 | [Clean-line sci-fi](50-knowledge-base/03-style-dossiers/desc-clean-sci-fi.md) | **3+3** | limited sample; G1 FAIL |
-| 5 | [Gouache / opaque layers](50-knowledge-base/03-style-dossiers/desc-gouache-still.md) | 8 | opacity ≠ physical impasto |
-| 6 | [Medieval ink / print](50-knowledge-base/03-style-dossiers/desc-medieval-ink.md) | 8 | woodcut, engraving, manuscript separated |
-| 7 | [Surreal space](50-knowledge-base/03-style-dossiers/demo-surreal-space.md) | 8 | impossible architecture + biomorphic field |
-| 8 | [Art Nouveau language](50-knowledge-base/03-style-dossiers/demo-art-nouveau-core.md) | 8 | curve, plant, woman, gold are optional |
-| 9 | [Low-key photography](50-knowledge-base/60-core-styles/low-key-photo.md) | 8 private | dark ≠ low-key; mean/std alone do not decide |
-| 10 | [East Asian ink / fine line](50-knowledge-base/03-style-dossiers/desc-eastern-wild-ink.md) | 8 | Chinese/Japanese traditions separated |
-
----
-
-## 1.0 is still here: the four axes
-
-2.0 is an **evidence layer**, not a deletion of 1.0. The old directories, cards and images are still in the repo:
-
-<table>
-<tr>
-<td width="50%"><img src="99-attachments/readme/axis-1-movements.jpg" width="100%"><br><b><a href="10-movements/">Movements · 421</a></b><br><sub>names, seven layers, palettes</sub></td>
-<td width="50%"><img src="99-attachments/readme/axis-2-handraw.jpg" width="100%"><br><b><a href="30-handraw-style/styles_200_reorganized.md">Handraw · 274</a></b><br><sub>numbered references + catalogue</sub></td>
-</tr>
-<tr>
-<td width="50%"><img src="99-attachments/readme/axis-3-films.jpg" width="100%"><br><b><a href="40-films/">Films · 100</a></b><br><sub>director → film</sub></td>
-<td width="50%"><img src="99-attachments/readme/axis-4-shots.jpg" width="100%"><br><b><a href="45-shots/">Shots · 157</a></b><br><sub>camera recipes and parameters</sub></td>
-</tr>
-</table>
-
-**The shot cards did not disappear.** `45-shots/` still has **159 Markdown files / 157 camera recipes**, e.g.
-[`color-block-step-wipe`](45-shots/transition/color-block-step-wipe.md),
-[`bubble-swarm-takeover`](45-shots/transition/bubble-swarm-takeover.md),
-[`line-carry-transition`](45-shots/transition/line-carry-transition.md).
-
-2.0 did not renumber them or count them as new evidence; they remain the 1.0 **index and toolbox**. 2.0 adds per-image L3, rights layers and UAT on top.
-
-[![1.0 is still here · 14s](docs/media/legacy-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4)
-
-<p align="center"><sub>14s · 421 movements / 274 handraw / 100 films / 157 shots · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4">MP4</a></sub></p>
-
-## How to use
-
-[![How to use · 17s](docs/media/workflow-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4)
-
-<p align="center"><sub>17s · Obsidian / CLI / Skill + script to assets · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4">MP4</a></sub></p>
-
-### Obsidian
-
-```text
-Open folder as vault → choose this repository
-Start at 50-knowledge-base/00-navigation/R8第一阶段10风格.md
-```
-
-### CLI
-
-```bash
-python3 .repo/kb.py search "ink-line watercolor"
-python3 .repo/kb.py show desc.ink-line-watercolor
-python3 .repo/kb.py stats
-```
-
-### As an AI Skill
-
-```text
-.repo/skill/SKILL.md
-```
-
-The call order is:
-
-```text
-script analysis → 3–5 materially different proposals → user confirmation
-→ visual spec → character / scene / prop / storyboard / 15s prompts
-```
-
-Do not lock a style before the user confirms. Do not call an L1 note L3.
-
-<img src="docs/media/workflow.png" width="100%" alt="Script to assets workflow">
+<p align="center"><sub><b>FIG. 01 — THE VAULT</b> · 40 s · three.js · one continuous take<br>
+The archive as a place: brass rails, suspended plates, dust and warm light. <a href="docs/media/films/01-the-vault.mp4">▶ full film</a></sub></p>
 
 ---
 
 <a name="evidence"></a>
 
-## Evidence, not adjectives
+<sub>02 / EVIDENCE</sub>
 
-| Layer | Meaning |
+## 80 were really read. 123 were not.
+
+<img src="docs/media/films/evidence-bar.png" width="100%" alt="80 L3 studies vs 123 earlier references">
+
+| L0 | L1 | L2 | **L3** | L4 | L5 | L6 |
+|---|---|---|---|---|---|---|
+| resource | overview / contact sheet | single-image observation | **deep study (region evidence)** | cross-image comparison | transfer | generation |
+
+- **80 L3 studies**: read one by one, analysed one by one, traced back one by one.
+- **123 legacy L1 / unmarked**: kept as leads, never promoted to L3.
+- **S6 self-review; S7 BLOCKED; S8 NOT RUN.** What was not done is in the index too.
+
+<p align="center"><a href="docs/media/films/02-not-the-name.mp4"><img src="docs/media/films/02-not-the-name.gif" width="78%" alt="Not the Name. · code animation · evidence as typography"></a></p>
+
+<p align="center"><sub><b>FIG. 02 — NOT THE NAME.</b> · 38 s · code animation<br>
+Evidence as typography: the claim, L0–L6, ten languages, the 9/10 limit. <a href="docs/media/films/02-not-the-name.mp4">▶ full film</a></sub></p>
+
+---
+
+<a name="languages"></a>
+
+<sub>03 / LANGUAGES</sub>
+
+## Not style words: ten visual grammars you can check
+
+<img src="docs/media/styles-grid-clean.png" width="100%" alt="Ten demonstrated styles: ink-line watercolour, grainy colour block, anxious line, clean sci-fi, gouache, medieval ink, surreal space, Art Nouveau, low-key, Eastern ink">
+
+<table>
+<tr>
+<td width="50%"><b>01</b> <a href="50-knowledge-base/03-style-dossiers/desc-ink-line-watercolor.md">Ink-Line Watercolour</a> <sub>8+3</sub><br><sub>line is structure; paper white and wash are the second layer</sub></td>
+<td width="50%"><b>02</b> <a href="50-knowledge-base/03-style-dossiers/desc-grainy-colour-block.md">Grainy Colour Block</a> <sub>8</sub><br><sub>lithograph grain vs pastel tooth: two mechanisms, not one</sub></td>
+</tr>
+<tr>
+<td><b>03</b> <a href="50-knowledge-base/03-style-dossiers/desc-anxious-line.md">Anxious Line</a> <sub>9</sub><br><sub>sparse broken lines can hold tension; more noise is not more anxiety</sub></td>
+<td><b>04</b> <a href="50-knowledge-base/03-style-dossiers/desc-clean-sci-fi.md">Clean-Line Sci-Fi</a> <sub>3+3</sub><br><sub><b>finite sample</b>: same creator, same universe; G1 FAIL</sub></td>
+</tr>
+<tr>
+<td><b>05</b> <a href="50-knowledge-base/03-style-dossiers/desc-gouache-still.md">Gouache</a> <sub>8</sub><br><sub>opaque covering ≠ thick impasto; a still life is not required</sub></td>
+<td><b>06</b> <a href="50-knowledge-base/03-style-dossiers/desc-medieval-ink.md">Medieval Ink</a> <sub>8</sub><br><sub>woodcut, engraving and manuscript are separate; darkness is optional</sub></td>
+</tr>
+<tr>
+<td><b>07</b> <a href="50-knowledge-base/03-style-dossiers/demo-surreal-space.md">Surreal Space</a> <sub>8</sub><br><sub>impossible architecture + biomorphic / cosmic field</sub></td>
+<td><b>08</b> <a href="50-knowledge-base/03-style-dossiers/demo-art-nouveau-core.md">Art Nouveau</a> <sub>8</sub><br><sub>curve, plant, figure and gold are each optional</sub></td>
+</tr>
+<tr>
+<td><b>09</b> <a href="50-knowledge-base/60-core-styles/low-key-photo.md">Low-Key</a> <sub>8 private</sub><br><sub>a dark area is not low-key; mean/std alone do not decide</sub></td>
+<td><b>10</b> <a href="50-knowledge-base/03-style-dossiers/desc-eastern-wild-ink.md">Eastern Ink</a> <sub>8</sub><br><sub>China and Japan are separated; no modern fantasy core in the sample</sub></td>
+</tr>
+</table>
+
+<p align="center"><a href="docs/media/films/03-ten-breaths.mp4"><img src="docs/media/films/03-ten-breaths.gif" width="78%" alt="Ten Breaths · handscroll · ten languages"></a></p>
+
+<p align="center"><sub><b>FIG. 03 — TEN BREATHS</b> · 40 s · handscroll<br>
+Ten languages on one 25-metre scroll; the camera moves by breath. <a href="docs/media/films/03-ten-breaths.mp4">▶ full film</a></sub></p>
+
+---
+
+<sub>04 / LIMITS</sub>
+
+## What was not done is in the index too
+
+| Boundary | Status |
 |---|---|
-| **L0** | resource captured |
-| **L1** | overview / contact-sheet level |
-| **L2** | single-image independent observation |
-| **L3** | deep single-image study with region evidence |
-| **L4** | cross-image comparison |
-| **L5** | creative transfer |
-| **L6** | real generation |
+| 9/10 styles reach the 8-image floor | not the same as passing every gate |
+| Clean-Line Sci-Fi: 3 core + 3 spatial, same creator / universe | **G1 FAIL** |
+| Surreal Space: 4 works by one artist | **G7 PARTIAL** |
+| Low-Key: 8 private film frames | **NOT PUBLISHED** |
+| Eastern Ink: 8 traditional works | modern combination is **COMPOSITE_DESIGNED** |
+| Art Nouveau: 4 sub-types | single sample each |
+| S7 independent call / S8 real generation / real UAT | **BLOCKED / NOT_RUN / NOT_RUN** |
 
-| Maturity | Meaning |
-|---|---|
-| S0–S2 | definition / theory / index |
-| S3–S5 | observation / synthesis / variant |
-| **S6** | cross-subject text audit (`S6_SELF_REVIEW`) |
-| **S7** | independent AI call (**BLOCKED**) |
-| **S8** | real generation (**NOT_RUN**) |
-
-> **80 L3 are real image studies; 123 legacy references are not.**  
-> The difference is in the index, not left to the reader to guess.
-
-[![Five layers · 14s](docs/media/evidence-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4)
-
-<p align="center"><sub>14s · reference → L3 → matrix → prompt → limits · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4">MP4</a></sub></p>
+> **We do not claim “production acceptance”.** 2.0 is an evidence layer, not a full gate pass.
 
 ---
 
-## Honest limits
+<sub>05 / USE</sub>
 
-- 9/10 styles reach the 8-image floor; this is **not** a full gate pass.
-- Clean-line sci-fi has **3 core + 3 space references**, same creator/universe; **G1 FAIL**.
-- Surreal space has a **4-work same-artist cluster**; G7 PARTIAL.
-- Low-key photography uses **8 private film frames**; no frames are published.
-- East Asian ink is **8 traditional works**, no modern fantasy core; modern composite is `COMPOSITE_DESIGNED`.
-- Art Nouveau has four single-sample subtypes.
-- **S7 not run, S8 not run, real UAT not run.**
-- This is not a production acceptance claim.
+## Three ways to open it
 
----
+### 1 · As an Obsidian vault
 
-## UAT: waiting for a real script
+```text
+Open Obsidian → Open folder as vault → choose this repository
+Start from 50-knowledge-base/00-navigation/R8第一阶段10风格.md
+```
 
-This vault does not write its own test script, choose its own proposal, and declare a pass.
+Every style card carries references, per-image study, cross-image matrix, pure-style prompt, five subjects, limits and evidence status.
 
-You provide:
+### 2 · With the CLI
 
-1. a real short script (1–2 pages);
-2. medium, aspect ratio, duration;
-3. model + version, or “no generation”;
-4. permission for a real generation test.
+```bash
+python3 .repo/kb.py search "墨线水彩"
+python3 .repo/kb.py show desc.ink-line-watercolor
+python3 .repo/kb.py stats
+```
 
-Then two independent sessions:
+Output includes `research_depth`, `prompt_evidence` and `evidence_review`; low levels are never displayed as L3.
 
-- **A**: no access to this vault;
-- **B**: only through `kb.py` / the MOC.
+### 3 · As an AI skill
 
-Same script, same output structure, blind numbering; you choose, reject, or combine.  
-Current state: **S6 self-review; S7 BLOCKED; S8 NOT_RUN; UAT NOT_RUN.**
+```text
+.repo/skill/SKILL.md
+```
 
----
+Sequence:
 
-## Rights & credits
+```text
+script analysis → 3–5 materially different proposals → user confirmation → visual spec → characters / sets / props / storyboard / 15s
+```
 
-- **Cleveland Museum of Art Open Access (CC0)**: 183;
-- **MOMus / Europeana (CC BY-SA 4.0)**: 6 surreal-space references;
-- **NASA / NSS 70s space art (Public Domain)**: 3;
-- **Blender open movies / cutout demos (CC-BY-4.0)**: 8;
-- **Derideal (CC BY-NC-SA 3.0)**: 3, external link only;
-- **private film frames**: 8, PRIVATE_RESEARCH, not published.
+**No style-first push. No locking before confirmation. No L1 sold as L3.**
 
-README media uses CC0 / public-domain images only.  
-Code and text: MIT. Image rights follow each work’s reference card; MIT does not cover third-party images.
+<img src="docs/media/workflow.png" width="100%" alt="Five steps from script to assets">
 
 ---
 
-## If this helped
+<sub>06 / LEGACY</sub>
 
-<a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers">
-  <img src="docs/media/star.jpg" width="100%" alt="What makes it look like that? Not the name. The evidence. Star the archive.">
-</a>
+## 2.0 is an evidence layer, not a deletion of 1.0
 
-<div align="center">
+<table>
+<tr>
+<td width="50%"><img src="99-attachments/readme/axis-1-movements.jpg" width="100%"><br><b><a href="10-movements/">Movements · 421</a></b><br><sub>10-movements/ · names, seven layers, palettes</sub></td>
+<td width="50%"><img src="99-attachments/readme/axis-2-handraw.jpg" width="100%"><br><b><a href="30-handraw-style/styles_200_reorganized.md">Handraw · 274</a></b><br><sub>30-handraw-style/ · numbered references + index</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="99-attachments/readme/axis-3-films.jpg" width="100%"><br><b><a href="40-films/">Films · 100</a></b><br><sub>40-films/ · director → film</sub></td>
+<td width="50%"><img src="99-attachments/readme/axis-4-shots.jpg" width="100%"><br><b><a href="45-shots/">Shots · 157</a></b><br><sub>45-shots/ · camera recipes and parameters</sub></td>
+</tr>
+</table>
 
-**Star the archive if you want fewer, better references.**  
-It will not add more style words. It will make “why does it look like that?” checkable.
+`45-shots/` still holds **159 Markdown files / 157 camera recipes**. 2.0 did not renumber or absorb them into the new evidence counts; they remain the 1.0 **index and toolbox**.
 
-</div>
+<details>
+<summary><sub>Full 1.0 → 2.0 comparison (click to expand)</sub></summary>
+
+| Dimension | 1.0 | 2.0 |
+|---|---|---|
+| Organisation | 421 movements · 274 handraw · 100 films · 157 shots · 746 images | 60 style cards · 10 deep demos · 203 refs · 196 works |
+| Depth | names + images + seven layers | **80 L3** per-image studies; **123 legacy** downgraded |
+| Prompts | seven-layer template | **172**: 85 IMAGE_DERIVED + 87 TEMPLATE_DERIVED |
+| Rights | mixed sources | CC0 183 · CC-BY 8 · CC BY-SA 6 · PD 3 · NC 3 · private 8 |
+| Verification | no S6/S7/S8 state | S6 self-review; **S7 BLOCKED; S8 NOT_RUN** |
+| Workflow | style / layer lookup | script → 3–5 proposals → confirmation → assets / 15s / UAT |
+
+</details>
 
 ---
+
+<a name="ecosystem"></a>
+
+<sub>07 / ECOSYSTEM</sub>
 
 ## Visual Ecosystem Matrix
 
-Eight repositories, one production chain from script to screen. Each works alone; together they compose. This README set is independent in five languages, with Chinese as the reference edition.
+Eight repositories, one production chain from script to screen. Each works alone; together they compose.
 
 | Module | What it is |
 |---|---|
@@ -335,4 +221,72 @@ Eight repositories, one production chain from script to screen. Each works alone
 | [Code Animation](https://github.com/YanKaFei/code-animation-design-studio) | Code-animation studio: MotionIR → Remotion → MP4 |
 | [Kitten Punch](https://github.com/YanKaFei/kitten-punch-screenwriting) | Screenwriting and script diagnosis: 14 evidence-based QC gates |
 
-<p align="center"><sub>Visual Ecosystem Matrix · Visual Ecosystem Matrix</sub></p>
+<p align="center"><sub>Visual Ecosystem Matrix · eight repositories, each works alone, together they compose.</sub></p>
+
+---
+
+<a name="dsh"></a>
+
+<sub>08 / MADE WITH DSH</sub>
+
+## Built with DeepSeek Harness
+
+The retrieval, audits, README and all three film renders were produced with **DeepSeek Harness (DSH)**. DSH keeps an agent's reading, writing, rendering and review in one reproducible session — which is why every claim can be traced to a file, a frame and a hash.
+
+- Knowledge base: Markdown + Obsidian, searchable through `.repo/kb.py`;
+- Films: three independent pipelines — three.js, code-animation-design-studio, Python;
+- Review: per-frame stills, repeated seeks, pixel-consistency checks.
+
+If you use DSH, you can treat `.repo/` as a callable art-direction knowledge tool.
+
+---
+
+<details>
+<summary><sub>Repository map</sub></summary>
+
+```text
+50-knowledge-base/
+  00-navigation/     10-style map and indexes
+  03-style-dossiers/ deep style cards
+  11-references/     203 reference cards (licence, hash)
+  12-image-analysis/ per-image analysis (L3)
+  13-prompt-cards/   172 prompt cards
+  09-film-visual/    private film-frame studies
+reports/r8/          audits, UAT tasks, scorecards
+docs/media/films/    three films + GIFs + plates
+docs/design/         README typography and plate spec
+.repo/kb.py          lightweight search
+```
+
+README design system: [docs/design/README-DESIGN.md](docs/design/README-DESIGN.md)
+
+</details>
+
+---
+
+## Rights & credits
+
+This vault only puts verifiable images into the public reference set:
+
+- **Cleveland Museum of Art Open Access (CC0)**: 183;
+- **MOMus / Europeana (CC BY-SA 4.0)**: 6 surreal-space references;
+- **NASA / NSS 70s space art (Public Domain)**: 3 sci-fi space references;
+- **Blender open movies / cutout demos (CC-BY-4.0)**: 8;
+- **Derideal (CC BY-NC-SA 3.0)**: 3, external link only;
+- **private film frames**: 8, PRIVATE_RESEARCH, not published.
+
+The three films use this vault's CC0 / public-domain references and a self-drawn “PRIVATE RESEARCH” plate; no private film frames are reproduced.  
+Code and text: MIT. Image rights follow each work's reference card; MIT does not cover third-party images.
+
+---
+
+<a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers">
+  <img src="docs/media/star.jpg" width="100%" alt="What makes it look like that? Not the name. The evidence. Star the archive.">
+</a>
+
+<div align="center">
+
+**Star the archive if you want fewer, better references.**  
+It will not add more style words. It will make “why does it look like that?” checkable.
+
+</div>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · 艺术审美风格库">
+<img src="docs/media/films/plate-01-what-is.png" width="100%" alt="Art Aesthetic Vault 2.0 · une archive visuelle vérifiable">
 
 # Bibliothèque d'esthétiques artistiques 2.0
 
@@ -20,6 +20,8 @@
 
 `203 références` · `196 œuvres` · `80 études L3 approfondies` · `10 styles de démonstration` · `172 fiches de prompts`
 
+<sub>Built with DeepSeek Harness (DSH)</sub>
+
 <img src="docs/media/films/stats.png" width="100%" alt="203 references · 196 unique works · 80 L3 · 10 styles" />
 
 [![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
@@ -33,9 +35,9 @@
 
 ---
 
-## Trois films, trois façons d’entrer
+## Trois films d’introduction
 
-Même papier, encre, or et cinabre — trois médias : l’espace, la typographie, un rouleau. Aucun n’est « un diaporama avec un peu de mouvement » : le mouvement est la première langue.
+Même papier, encre, or et cinabre, portés par trois médias : l’espace, la typographie, un rouleau. Ce ne sont pas des « portes d’entrée », mais trois films qui montrent ce que fait cette archive.
 
 <table>
 <tr>
@@ -65,11 +67,6 @@ Même papier, encre, or et cinabre — trois médias : l’espace, la typographi
 
 <p align="center"><sub>▶ Les GIF se lisent automatiquement ; cliquez sur l’image ou « film complet » pour la version 1080p. Les trois ont une bande-son originale.</sub></p>
 
-<details><summary><sub>Ancien film de 60 s (remplacé)</sub></summary>
-
-[![60-second preview](docs/media/preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/art-aesthetic-vault-2.0.mp4)
-
-</details>
 
 ---
 
@@ -135,7 +132,7 @@ Il décompose un langage visuel en éléments vérifiables un par un :
 - de « ça ressemble » à des zones vérifiables, des licences, des contre-exemples ;
 - de « tout est terminé » à des échantillons limités assumés, des BLOCKED, des NOT_RUN ;
 - du nom de style à cinq familles de prompts : personnage / animal / intérieur / extérieur / accessoire ;
-- du document statique à une vidéo de 60 secondes, une Release, une tâche d'UAT A/B.
+- du document statique à trois films, une Release, une tâche d'UAT A/B.
 
 > La 1.0 est un index du volume ; la 2.0 est un modèle de preuve. L'une ne remplace pas l'autre : la 2.0 ajoute le « sur quoi cela repose ».
 
@@ -143,7 +140,7 @@ Le dépôt compte au total **60 fiches de style** ; les 10 ci-dessous sont les e
 
 ## 10 styles de démonstration
 
-<img src="docs/media/styles-grid.png" width="100%" alt="10 种示范风格：墨线水彩、颗粒色块、焦虑线描、清线科幻、水粉、中世纪墨线、超现实空间、新艺术、低调摄影、东方墨线">
+<img src="docs/media/styles-grid-clean.png" width="100%" alt="10 种示范风格：墨线水彩、颗粒色块、焦虑线描、清线科幻、水粉、中世纪墨线、超现实空间、新艺术、低调摄影、东方墨线">
 
 | # | Style | Cœur | En une phrase |
 |---:|---|---:|---|
@@ -160,9 +157,7 @@ Le dépôt compte au total **60 fiches de style** ; les 10 ci-dessous sont les e
 
 Entrée complète : [R8 phase 1 · les 10 styles](50-knowledge-base/00-navigation/R8第一阶段10风格.md)
 
-[![10 种语言 · 14 秒](docs/media/styles-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/styles-preview.mp4)
 
-<p align="center"><sub>14 s · 10 langues / 9 styles atteignent le seuil de 8 images / 1 échantillon limité · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/styles-preview.mp4">MP4</a></sub></p>
 
 ---
 
@@ -189,15 +184,11 @@ La 2.0 est une **couche de preuve** ; elle ne supprime pas la 1.0. Les anciens r
 La 2.0 ne renumérote pas ces anciennes fiches et ne les fond pas dans les nouvelles statistiques de preuve ; elles restent l'**index et la boîte à outils** de la 1.0.
 La 2.0 y ajoute seulement, pour 10 styles, des L3 image par image, une stratification des droits et une UAT.
 
-[![1.0 没有消失 · 14 秒](docs/media/legacy-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4)
 
-<p align="center"><sub>14 s · 421 courants / 274 dessins / 100 films / 157 mouvements de caméra · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/legacy-preview.mp4">MP4</a></sub></p>
 
 ## Comment l'utiliser
 
-[![怎么用 · 17 秒](docs/media/workflow-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4)
 
-<p align="center"><sub>17 s · Obsidian / CLI / Skill + du scénario aux assets · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/workflow-preview.mp4">MP4</a></sub></p>
 
 ### 1. Le lire comme vault Obsidian
 
@@ -259,9 +250,7 @@ analyse du scénario → 3–5 propositions réellement différentes → validat
 > **Les 80 L3 correspondent à une lecture réelle des images ; les 123 anciennes références, non.**  
 > Cette distinction est écrite dans l'index ; on ne demande pas au lecteur de la deviner.
 
-[![五层证据 · 14 秒](docs/media/evidence-preview.gif)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4)
 
-<p align="center"><sub>14 s · images de référence → L3 → matrice → prompts → contraintes · <a href="https://github.com/YanKaFei/art-aesthetic-vault-2.0/releases/download/v2.0.0/evidence-preview.mp4">MP4</a></sub></p>
 
 ---
 
@@ -289,7 +278,7 @@ analyse du scénario → 3–5 propositions réellement différentes → validat
   13-prompt-cards/   172 fiches de prompts
   09-film-visual/    étude de photogrammes de films (privé)
 reports/r8/           audit, tâche UAT, gabarits de comparaison
-docs/media/           images du README, vidéo de 60 secondes
+docs/media/           images du README, trois films et plaques
 .repo/kb.py           recherche légère
 ```
 
