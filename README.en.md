@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · three reworked films">
+<a href="#films"><img src="docs/media/films/triptych.jpg" width="100%" alt="Art Aesthetic Vault 2.0 · three reworked films"></a>
 
 # Art Aesthetic Vault 2.0
 
@@ -19,6 +19,8 @@
 
 `203 references` · `196 unique works` · `80 L3 image studies` · `10 demonstrated styles` · `172 prompt cards`
 
+<p align="center"><a href="#films"><b>▶ Three films</b></a> ｜ <a href="#languages">10 languages</a> ｜ <a href="#evidence">Evidence</a></p>
+
 <img src="docs/media/films/stats.png" width="100%" alt="203 references · 196 unique works · 80 L3 · 10 styles" />
 
 [![Stars](https://img.shields.io/github/stars/YanKaFei/art-aesthetic-vault-2.0?style=flat-square&color=C6A460)](https://github.com/YanKaFei/art-aesthetic-vault-2.0/stargazers)
@@ -31,6 +33,8 @@
 </div>
 
 ---
+
+<a name="films"></a>
 
 <sub>01 / FILMS</sub>
 
@@ -135,6 +139,8 @@ There are **60 style cards** in total; the 10 below are the deep-demo entrances.
 
 ---
 
+<a name="languages"></a>
+
 ## 10 demonstrated styles
 
 <img src="docs/media/styles-grid.png" width="100%" alt="Ten demonstrated styles">
@@ -219,6 +225,8 @@ Do not lock a style before the user confirms. Do not call an L1 note L3.
 <img src="docs/media/workflow.png" width="100%" alt="Script to assets workflow">
 
 ---
+
+<a name="evidence"></a>
 
 ## Evidence, not adjectives
 
